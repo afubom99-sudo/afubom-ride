@@ -1,7 +1,11 @@
 from datetime import datetime, timedelta, timezone
+import hashlib
+import secrets
+
+import httpx
 
 from fastapi import APIRouter, Depends, HTTPException, status
-from sqlalchemy import select
+from sqlalchemy import or_, select
 from sqlalchemy.orm import Session
 
 from backend.app.api.dependencies import get_current_user
@@ -14,11 +18,37 @@ from backend.app.core.security import (
     verify_password,
 )
 from backend.app.db.session import get_db
-from backend.app.models import RefreshToken, User
-from backend.app.schemas import LoginRequest, RefreshRequest, RegisterRequest, TokenResponse, UserResponse
+from backend.app.models import PasswordResetCode, RefreshToken, User
+from backend.app.schemas import (
+    ForgotPasswordRequest,
+    LoginRequest,
+    RefreshRequest,
+    RegisterRequest,
+    ResetPasswordRequest,
+    TokenResponse,
+    UserResponse,
+)
 
 
 router = APIRouter(prefix="/auth", tags=["Authentication"])
+
+
+def send_reset_code(email: str, code: str) -> bool:
+    settings = get_settings()
+    if not settings.resend_api_key:
+        return False
+    response = httpx.post(
+        "https://api.resend.com/emails",
+        headers={"Authorization": f"Bearer {settings.resend_api_key.get_secret_value()}"},
+        json={
+            "from": settings.email_from,
+            "to": [email],
+            "subject": "Your Afubom Ride password reset code",
+            "text": f"Your password reset code is {code}. It expires in 15 minutes.",
+        },
+        timeout=10,
+    )
+    return response.is_success
 
 
 @router.post("/register", response_model=UserResponse, status_code=status.HTTP_201_CREATED)
@@ -41,7 +71,8 @@ def register(payload: RegisterRequest, db: Session = Depends(get_db)):
 
 @router.post("/login", response_model=TokenResponse)
 def login(payload: LoginRequest, db: Session = Depends(get_db)):
-    user = db.scalar(select(User).where(User.phone == payload.phone))
+    identifier = payload.phone.strip()
+    user = db.scalar(select(User).where(or_(User.phone == identifier, User.email == identifier)))
     if not user or not verify_password(payload.password, user.password_hash):
         raise HTTPException(status_code=401, detail="Incorrect phone number or password")
     settings = get_settings()
@@ -54,6 +85,50 @@ def login(payload: LoginRequest, db: Session = Depends(get_db)):
     ))
     db.commit()
     return TokenResponse(access_token=access, refresh_token=refresh)
+
+
+@router.post("/forgot-password")
+def forgot_password(payload: ForgotPasswordRequest, db: Session = Depends(get_db)):
+    identifier = payload.identifier.strip()
+    user = db.scalar(select(User).where(or_(User.phone == identifier, User.email == identifier)))
+    if user and user.email:
+        db.execute(
+            PasswordResetCode.__table__.update()
+            .where(PasswordResetCode.user_id == user.id, PasswordResetCode.used.is_(False))
+            .values(used=True)
+        )
+        code = f"{secrets.randbelow(1000000):06d}"
+        db.add(PasswordResetCode(
+            user_id=user.id,
+            code_hash=hashlib.sha256(code.encode()).hexdigest(),
+            expires_at=datetime.now(timezone.utc) + timedelta(minutes=15),
+        ))
+        db.commit()
+        send_reset_code(user.email, code)
+    return {"message": "If an account matches, a reset code has been sent."}
+
+
+@router.post("/reset-password")
+def reset_password(payload: ResetPasswordRequest, db: Session = Depends(get_db)):
+    identifier = payload.identifier.strip()
+    user = db.scalar(select(User).where(or_(User.phone == identifier, User.email == identifier)))
+    if not user:
+        raise HTTPException(status_code=400, detail="Invalid reset request")
+    code_hash = hashlib.sha256(payload.code.encode()).hexdigest()
+    reset = db.scalar(select(PasswordResetCode).where(
+        PasswordResetCode.user_id == user.id,
+        PasswordResetCode.code_hash == code_hash,
+        PasswordResetCode.used.is_(False),
+    ))
+    expires_at = reset.expires_at if reset else None
+    if expires_at and expires_at.tzinfo is None:
+        expires_at = expires_at.replace(tzinfo=timezone.utc)
+    if not reset or expires_at <= datetime.now(timezone.utc):
+        raise HTTPException(status_code=400, detail="Reset code is invalid or expired")
+    user.password_hash = hash_password(payload.new_password)
+    reset.used = True
+    db.commit()
+    return {"message": "Password updated successfully. Sign in with your new password."}
 
 
 @router.post("/refresh", response_model=TokenResponse)

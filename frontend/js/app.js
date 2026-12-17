@@ -368,26 +368,43 @@ function authPage(showRegister = location.hash === "#auth/register") {
             <input id="full-name" autocomplete="name" maxlength="120" />
           </div>
           <div class="field">
-            <label for="phone">Phone number</label>
-            <input id="phone" autocomplete="tel" placeholder="+237 6XX XXX XXX" required />
+            <label for="phone">Phone number or email</label>
+            <input id="phone" autocomplete="username" placeholder="+237 6XX XXX XXX or email" required />
           </div>
           <div class="field register-only" hidden>
             <label for="email">Email (optional)</label>
             <input id="email" type="email" autocomplete="email" />
           </div>
-          <div class="field">
+          <div class="field" id="password-field">
             <label for="password">Password</label>
-            <input id="password" type="password" autocomplete="current-password" minlength="12" required />
+            <input id="password" type="password" autocomplete="current-password" minlength="12" />
+          </div>
+          <div class="field reset-only" hidden>
+            <label for="reset-code">6-digit reset code</label>
+            <input id="reset-code" inputmode="numeric" pattern="[0-9]{6}" minlength="6" maxlength="6" />
+          </div>
+          <div class="field reset-only" hidden>
+            <label for="new-password">New password</label>
+            <input id="new-password" type="password" autocomplete="new-password" minlength="12" />
           </div>
           <button class="button" id="auth-submit" type="submit">Sign in</button>
+          <button class="button secondary" id="forgot-password" type="button">Forgot password?</button>
         </form>
         <p><button class="button secondary" id="auth-toggle" type="button">Create an account</button></p>
       </section>
     </main>`;
 
   let register = false;
+  let forgot = false;
+  let resetReady = false;
   document.querySelector("#auth-toggle").addEventListener("click", () => {
     register = !register;
+    forgot = false;
+    resetReady = false;
+    document.querySelector("#password-field").hidden = false;
+    document.querySelector("#password").required = true;
+    document.querySelectorAll(".reset-only").forEach((field) => { field.hidden = true; });
+    document.querySelector("#forgot-password").hidden = false;
     document.querySelector("#auth-title").textContent = register ? "Create your account" : "Welcome back";
     document.querySelector("#auth-copy").textContent = register
       ? "Use a Cameroon phone number to get started."
@@ -398,6 +415,22 @@ function authPage(showRegister = location.hash === "#auth/register") {
     document.querySelector("#full-name").required = register;
   });
   if (showRegister) document.querySelector("#auth-toggle").click();
+
+  document.querySelector("#forgot-password").addEventListener("click", () => {
+    forgot = true;
+    register = false;
+    resetReady = false;
+    document.querySelectorAll(".register-only").forEach((field) => { field.hidden = true; });
+    document.querySelector("#full-name").required = false;
+    document.querySelector("#auth-toggle").hidden = true;
+    document.querySelectorAll(".reset-only").forEach((field) => { field.hidden = true; });
+    document.querySelector("#auth-title").textContent = "Reset your password";
+    document.querySelector("#auth-copy").textContent = "Enter your phone number or email to receive a reset code.";
+    document.querySelector("#password-field").hidden = true;
+    document.querySelector("#password").required = false;
+    document.querySelector("#auth-submit").textContent = "Send reset code";
+    document.querySelector("#forgot-password").hidden = true;
+  });
 
   document.querySelector("#auth-form").addEventListener("submit", async (event) => {
     event.preventEvent?.();
@@ -410,7 +443,31 @@ function authPage(showRegister = location.hash === "#auth/register") {
     try {
       const phone = document.querySelector("#phone").value.trim();
       const password = document.querySelector("#password").value;
-      if (register) {
+      if (forgot && !resetReady) {
+        await api("/auth/forgot-password", {
+          method: "POST",
+          body: JSON.stringify({ identifier: phone }),
+        });
+        resetReady = true;
+        document.querySelector("#auth-copy").textContent = "Enter the 6-digit code and choose a new password.";
+        document.querySelector("#auth-submit").textContent = "Reset password";
+        document.querySelectorAll(".reset-only").forEach((field) => { field.hidden = false; });
+        document.querySelector("#reset-code").required = true;
+        document.querySelector("#new-password").required = true;
+        toast("If an account matches, a reset code has been sent.");
+      } else if (forgot && resetReady) {
+        await api("/auth/reset-password", {
+          method: "POST",
+          body: JSON.stringify({
+            identifier: phone,
+            code: document.querySelector("#reset-code").value,
+            new_password: document.querySelector("#new-password").value,
+          }),
+        });
+        toast("Password updated. Sign in with your new password.");
+        window.location.hash = "#auth";
+        location.reload();
+      } else if (register) {
         await api("/auth/register", {
           method: "POST",
           body: JSON.stringify({

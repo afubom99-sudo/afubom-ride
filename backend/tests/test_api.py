@@ -1,16 +1,33 @@
+import os
+import tempfile
+from pathlib import Path
+
 import pytest
 from fastapi.testclient import TestClient
 from pydantic import ValidationError
 from sqlalchemy.exc import OperationalError
 from sqlalchemy.pool import NullPool
 
-import app.main as main_module
-from core.config import Settings
-from db.session import Base, create_database_engine, engine
-from app.main import app
+_test_database = tempfile.TemporaryDirectory(prefix="afubom-ride-tests-")
+_test_database_path = Path(_test_database.name) / "test.sqlite3"
+os.environ["APP_ENV"] = "test"
+os.environ["DATABASE_URL"] = f"sqlite:///{_test_database_path.as_posix()}"
+
+import backend.app.main as main_module
+import backend.app.api.v1.auth as auth_module
+from backend.app.core.config import Settings
+from backend.app.db.session import Base, create_database_engine, engine
+from backend.app.main import app
 
 
 client = TestClient(app)
+
+
+@pytest.fixture(scope="session", autouse=True)
+def cleanup_test_database():
+    yield
+    engine.dispose()
+    _test_database.cleanup()
 
 
 def setup_function():
@@ -131,6 +148,53 @@ def test_serverless_engine_uses_null_pool():
         assert isinstance(test_engine.pool, NullPool)
     finally:
         test_engine.dispose()
+
+
+def test_password_reset_updates_password(monkeypatch):
+    response = client.post("/api/v1/auth/register", json={
+        "full_name": "Reset User",
+        "phone": "+237600000098",
+        "email": "reset-user@example.com",
+        "password": "OldPassword123!",
+    })
+    assert response.status_code == 201, response.text
+
+    monkeypatch.setattr(auth_module.secrets, "randbelow", lambda _: 123456)
+    monkeypatch.setattr(auth_module, "send_reset_code", lambda email, code: True)
+
+    response = client.post("/api/v1/auth/forgot-password", json={
+        "identifier": "reset-user@example.com",
+    })
+    assert response.status_code == 200, response.text
+
+    response = client.post("/api/v1/auth/reset-password", json={
+        "identifier": "reset-user@example.com",
+        "code": "123456",
+        "new_password": "NewPassword123!",
+    })
+    assert response.status_code == 200, response.text
+
+    response = client.post("/api/v1/auth/login", json={
+        "phone": "reset-user@example.com",
+        "password": "NewPassword123!",
+    })
+    assert response.status_code == 200, response.text
+
+
+def test_login_accepts_registered_email():
+    response = client.post("/api/v1/auth/register", json={
+        "full_name": "Email User",
+        "phone": "+237600000099",
+        "email": "email-user@example.com",
+        "password": "StrongPassword123!",
+    })
+    assert response.status_code == 201, response.text
+
+    response = client.post("/api/v1/auth/login", json={
+        "phone": "email-user@example.com",
+        "password": "StrongPassword123!",
+    })
+    assert response.status_code == 200, response.text
 
 
 def test_registration_login_and_object_authorization():

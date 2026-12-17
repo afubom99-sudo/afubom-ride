@@ -1,4 +1,3 @@
-import logging
 from pathlib import Path
 
 from fastapi import FastAPI, Request
@@ -23,7 +22,6 @@ from backend.app.models import (
 
 
 settings = get_settings()
-logger = logging.getLogger(__name__)
 app = FastAPI(
     title="Afubom ride",
     version="0.1.0",
@@ -64,7 +62,7 @@ async def safe_exception_handler(request: Request, exc: Exception):
     )
 
 
-if settings.app_env != "production":
+if engine is not None:
     Base.metadata.create_all(bind=engine)
 
 app.include_router(auth.router, prefix="/api/v1")
@@ -89,8 +87,7 @@ def health():
     try:
         with engine.connect() as connection:
             connection.execute(text("SELECT 1"))
-    except SQLAlchemyError as exc:
-        logger.error("Database health check failed (%s)", type(exc).__name__)
+    except SQLAlchemyError:
         return JSONResponse(
             status_code=503,
             content={"status": "unhealthy", "database": "unavailable"},
