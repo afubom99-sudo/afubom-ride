@@ -1,4 +1,5 @@
 from datetime import datetime
+from typing import Literal
 
 from pydantic import BaseModel, EmailStr, Field
 
@@ -15,6 +16,17 @@ class RegisterRequest(BaseModel):
 class LoginRequest(BaseModel):
     phone: str
     password: str
+
+
+class GoogleAuthRequest(BaseModel):
+    credential: str = Field(min_length=20, max_length=8192)
+    flow: Literal["login", "register"]
+    phone: str | None = Field(default=None, min_length=9, max_length=24, pattern=r"^\+?[0-9]{9,15}$")
+
+
+class GoogleLinkRequest(BaseModel):
+    credential: str = Field(min_length=20, max_length=8192)
+    password: str = Field(min_length=1, max_length=128)
 
 
 class TokenResponse(BaseModel):

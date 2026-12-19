@@ -500,6 +500,11 @@ td { font-size: 14px; line-height: 20px; }
 .auth-card > h1 { margin: 16px 0 8px; font-size: 36px; line-height: 40px; font-weight: 600; letter-spacing: -0.03em; }
 .auth-card > #auth-copy { margin-top: 0; line-height: 24px; }
 .auth-card > p:last-child { align-self: end; margin-bottom: 0; }
+.auth-card > #google-auth-container { grid-column: 1; display: grid; justify-items: center; gap: 8px; color: var(--muted); font-size: 13px; }
+.auth-card > #google-auth-container[hidden] { display: none; }
+.google-button-slot { min-height: 40px; }
+.google-link-password-field { margin-top: 18px; }
+.google-link-button { display: flex; justify-content: flex-start; margin-top: 12px; }
 .auth-illustration {
   grid-column: 2;
   grid-row: 1 / 5;

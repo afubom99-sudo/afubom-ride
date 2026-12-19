@@ -72,6 +72,20 @@ class User(Base):
     rider_profile: Mapped["RiderProfile | None"] = relationship(back_populates="user", uselist=False)
 
 
+class FederatedIdentity(Base):
+    __tablename__ = "federated_identities"
+    __table_args__ = (
+        UniqueConstraint("issuer", "subject", name="uq_federated_identity_issuer_subject"),
+    )
+
+    id: Mapped[str] = mapped_column(String(36), primary_key=True, default=lambda: str(uuid.uuid4()))
+    user_id: Mapped[str] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
+    issuer: Mapped[str] = mapped_column(String(255), nullable=False)
+    subject: Mapped[str] = mapped_column(String(255), nullable=False)
+    email: Mapped[str] = mapped_column(String(254), nullable=False)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utc_now)
+
+
 class PasswordResetCode(Base):
     __tablename__ = "password_reset_codes"
 

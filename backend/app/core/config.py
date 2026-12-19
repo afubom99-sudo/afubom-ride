@@ -25,6 +25,7 @@ class Settings(BaseSettings):
     allowed_origins: str | None = None
     location_retention_days: int = 7
     google_maps_browser_key: str = ""
+    google_oauth_client_id: str = ""
     resend_api_key: SecretStr | None = None
     email_from: str = "Afubom Ride <onboarding@resend.dev>"
 

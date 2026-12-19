@@ -197,6 +197,93 @@ def test_login_accepts_registered_email():
     assert response.status_code == 200, response.text
 
 
+def test_google_registration_and_login(monkeypatch):
+    claims = {
+        "iss": "https://accounts.google.com",
+        "sub": "google-subject-001",
+        "email": "google-user@example.com",
+        "email_verified": True,
+        "name": "Google User",
+    }
+    monkeypatch.setattr(auth_module, "verify_google_credential", lambda credential: claims)
+
+    registered = client.post("/api/v1/auth/google", json={
+        "credential": "test-google-credential-value",
+        "flow": "register",
+        "phone": "+237600000091",
+    })
+    assert registered.status_code == 200, registered.text
+    user_response = client.get("/api/v1/auth/me", headers=auth_headers(registered.json()))
+    assert user_response.status_code == 200
+    assert user_response.json()["email"] == "google-user@example.com"
+    assert user_response.json()["full_name"] == "Google User"
+
+    logged_in = client.post("/api/v1/auth/google", json={
+        "credential": "test-google-credential-value",
+        "flow": "login",
+    })
+    assert logged_in.status_code == 200, logged_in.text
+    assert client.get("/api/v1/auth/me", headers=auth_headers(logged_in.json())).json()["id"] == user_response.json()["id"]
+
+
+def test_google_does_not_auto_link_existing_email(monkeypatch):
+    response = client.post("/api/v1/auth/register", json={
+        "full_name": "Existing User",
+        "phone": "+237600000092",
+        "email": "existing-user@example.com",
+        "password": "StrongPassword123!",
+    })
+    assert response.status_code == 201, response.text
+    claims = {
+        "iss": "https://accounts.google.com",
+        "sub": "google-subject-002",
+        "email": "existing-user@example.com",
+        "email_verified": True,
+        "name": "Existing User",
+    }
+    monkeypatch.setattr(auth_module, "verify_google_credential", lambda credential: claims)
+
+    response = client.post("/api/v1/auth/google", json={
+        "credential": "test-google-credential-value",
+        "flow": "register",
+        "phone": "+237600000093",
+    })
+    assert response.status_code == 409
+    assert "Sign in with that account" in response.json()["detail"]
+
+
+def test_google_identity_can_be_linked_after_password_reauthentication(monkeypatch):
+    registered = client.post("/api/v1/auth/register", json={
+        "full_name": "Link User",
+        "phone": "+237600000094",
+        "email": "link-user@example.com",
+        "password": "StrongPassword123!",
+    })
+    assert registered.status_code == 201, registered.text
+    tokens = login("+237600000094")
+    claims = {
+        "iss": "accounts.google.com",
+        "sub": "google-subject-003",
+        "email": "link-user@example.com",
+        "email_verified": True,
+        "name": "Link User",
+    }
+    monkeypatch.setattr(auth_module, "verify_google_credential", lambda credential: claims)
+
+    linked = client.post("/api/v1/auth/google/link", headers=auth_headers(tokens), json={
+        "credential": "test-google-credential-value",
+        "password": "StrongPassword123!",
+    })
+    assert linked.status_code == 200, linked.text
+
+    google_login = client.post("/api/v1/auth/google", json={
+        "credential": "test-google-credential-value",
+        "flow": "login",
+    })
+    assert google_login.status_code == 200, google_login.text
+    assert client.get("/api/v1/auth/me", headers=auth_headers(google_login.json())).json()["id"] == registered.json()["id"]
+
+
 def test_registration_login_and_object_authorization():
     customer = register("+237600000001")
     other = register("+237600000002")

@@ -99,6 +99,7 @@ def health():
 def public_config():
     return {
         "google_maps_browser_key": settings.google_maps_browser_key or None,
+        "google_oauth_client_id": settings.google_oauth_client_id or None,
     }
 
 

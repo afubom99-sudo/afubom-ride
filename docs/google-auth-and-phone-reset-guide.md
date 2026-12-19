@@ -1,6 +1,6 @@
 # Google Sign-In and Phone Password Reset Implementation Guide
 
-This document describes how to extend the existing Afubom ride application with Google registration/sign-in and SMS password recovery. It is an implementation guide, not a record that these features are already implemented.
+This document records the Google registration/sign-in implementation and remains the step-by-step plan for SMS phone verification and password recovery.
 
 ## 1. Current Project State
 
@@ -9,6 +9,8 @@ The project is a FastAPI + SQLAlchemy + Alembic backend and a plain JavaScript s
 Already implemented:
 
 - Phone-and-password registration and login. Login also accepts email in the phone field.
+- Google sign-in and registration through Google Identity Services, with provider identities keyed by issuer and subject.
+- Authenticated Google account linking after password reauthentication.
 - Argon2 password hashing and Afubom-issued access/refresh JWTs.
 - Email password reset with a six-digit, hashed, expiring, single-use code.
 - Refresh-token records in the database.
@@ -16,14 +18,13 @@ Already implemented:
 
 Not implemented yet:
 
-- Google sign-in or federated identity records.
 - SMS delivery or phone ownership verification.
 - Phone-based password recovery. The existing forgot-password route accepts a phone-shaped identifier but only sends mail when the account has an email.
 
 Security and rollout implications:
 
-- `User.phone` is required and unique, but currently is not verified. Add a verification timestamp and do not send password-reset SMS to unverified numbers.
-- `User.password_hash` is currently required. It must become nullable if Google-only users can register without creating a local password.
+- `User.phone` is required and unique. Google registration collects it, but the phone is not verified; do not enable SMS recovery until phone verification is implemented.
+- Google registrations receive an unguessable random Argon2 password hash, so password login is unavailable until the user completes the existing email reset process and chooses a password.
 - Password reset currently does not revoke existing refresh tokens. Revoke them after either email or SMS reset.
 - Existing users must not be marked phone-verified just because their phone is present in the database.
 - The frontend stores access and refresh tokens in `localStorage`. Keep the existing token response format for this project change, but treat the current storage model as a separate security-hardening item; JavaScript-accessible tokens are exposed if an XSS bug occurs.

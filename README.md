@@ -40,6 +40,9 @@ Set these variables for the Vercel Production environment. Keep credentials in V
 - `DATABASE_URL` set to the connection URL for a managed PostgreSQL database
 - `JWT_SECRET` set to a unique random value of at least 32 characters
 - `ALLOWED_ORIGINS` set to the production frontend origin, such as `https://afubom-ride.vercel.app`
+- `GOOGLE_OAUTH_CLIENT_ID` set to the Google OAuth **Web application** client ID (public configuration, not a secret)
+
+To enable Google sign-in, create a Web application OAuth client in Google Cloud and add the exact local and production origins under **Authorized JavaScript origins** (for example `http://127.0.0.1:8000` and `https://afubom-ride.vercel.app`). Set `GOOGLE_OAUTH_CLIENT_ID` in the local backend environment and Vercel. Do not add a Google client secret to this GIS flow. New Google accounts must also provide the phone number required by Afubom ride; Google sign-in does not verify phone ownership.
 
 The production app refuses SQLite and missing secrets. It does not create tables at startup. Vercel uses a no-pool SQLAlchemy engine to avoid retaining connections between serverless invocations; other PostgreSQL environments use a small bounded pool.
 

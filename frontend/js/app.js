@@ -3,6 +3,47 @@ import { api, clearSession, getToken, saveSession } from "./api.js";
 const app = document.querySelector("#app");
 const mapLibraryPromises = {};
 const BAMENDA_CENTER = { lat: 5.9631, lng: 10.159 };
+let googleIdentityScriptPromise;
+
+async function loadGoogleIdentityScript() {
+  if (window.google?.accounts?.id) return;
+  if (!googleIdentityScriptPromise) {
+    googleIdentityScriptPromise = new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      script.src = "https://accounts.google.com/gsi/client";
+      script.async = true;
+      script.onload = resolve;
+      script.onerror = () => reject(new Error("Google sign-in could not be loaded."));
+      document.head.appendChild(script);
+    });
+  }
+  await googleIdentityScriptPromise;
+}
+
+async function mountGoogleButton(container, onCredential) {
+  try {
+    const config = await api("/public/config");
+    if (!config.google_oauth_client_id) {
+      container.hidden = true;
+      return;
+    }
+    await loadGoogleIdentityScript();
+    window.google.accounts.id.initialize({
+      client_id: config.google_oauth_client_id,
+      callback: ({ credential }) => onCredential(credential),
+    });
+    window.google.accounts.id.renderButton(container.querySelector(".google-button-slot"), {
+      theme: "outline",
+      size: "large",
+      shape: "rectangular",
+      text: "continue_with",
+      width: 320,
+    });
+  } catch (error) {
+    container.hidden = true;
+    toast(error.message, "error");
+  }
+}
 
 function escapeHtml(value) {
   const element = document.createElement("div");
@@ -390,6 +431,10 @@ function authPage(showRegister = location.hash === "#auth/register") {
           <button class="button" id="auth-submit" type="submit">Sign in</button>
           <button class="button secondary" id="forgot-password" type="button">Forgot password?</button>
         </form>
+        <div class="auth-google" id="google-auth-container">
+          <span>Or continue with</span>
+          <div class="google-button-slot"></div>
+        </div>
         <p><button class="button secondary" id="auth-toggle" type="button">Create an account</button></p>
       </section>
     </main>`;
@@ -411,6 +456,9 @@ function authPage(showRegister = location.hash === "#auth/register") {
       : "Sign in to book a ride or manage deliveries.";
     document.querySelector("#auth-submit").textContent = register ? "Create account" : "Sign in";
     document.querySelector("#auth-toggle").textContent = register ? "Already have an account?" : "Create an account";
+    document.querySelector("#google-auth-container").hidden = false;
+    document.querySelector("label[for='phone']").textContent = register ? "Phone number" : "Phone number or email";
+    document.querySelector("#phone").placeholder = register ? "+237 6XX XXX XXX" : "+237 6XX XXX XXX or email";
     document.querySelectorAll(".register-only").forEach((field) => { field.hidden = !register; });
     document.querySelector("#full-name").required = register;
   });
@@ -423,6 +471,7 @@ function authPage(showRegister = location.hash === "#auth/register") {
     document.querySelectorAll(".register-only").forEach((field) => { field.hidden = true; });
     document.querySelector("#full-name").required = false;
     document.querySelector("#auth-toggle").hidden = true;
+    document.querySelector("#google-auth-container").hidden = true;
     document.querySelectorAll(".reset-only").forEach((field) => { field.hidden = true; });
     document.querySelector("#auth-title").textContent = "Reset your password";
     document.querySelector("#auth-copy").textContent = "Enter your phone number or email to receive a reset code.";
@@ -488,6 +537,33 @@ function authPage(showRegister = location.hash === "#auth/register") {
         const user = await getMe();
         routeByRole(user);
       }
+    } catch (error) {
+      toast(error.message, "error");
+    } finally {
+      submit.disabled = false;
+    }
+  });
+
+  mountGoogleButton(document.querySelector("#google-auth-container"), async (credential) => {
+    const phone = document.querySelector("#phone").value.trim();
+    if (register && !document.querySelector("#phone").checkValidity()) {
+      document.querySelector("#phone").reportValidity();
+      return;
+    }
+    const submit = document.querySelector("#auth-submit");
+    submit.disabled = true;
+    try {
+      const session = await api("/auth/google", {
+        method: "POST",
+        body: JSON.stringify({
+          credential,
+          flow: register ? "register" : "login",
+          ...(register ? { phone } : {}),
+        }),
+      });
+      saveSession(session);
+      const user = await getMe();
+      routeByRole(user);
     } catch (error) {
       toast(error.message, "error");
     } finally {
@@ -1276,8 +1352,31 @@ async function profilePage(role) {
             <div><dt>Account type</dt><dd>${escapeHtml(user.role)}</dd></div>
           </dl>
         </article>
+        <article class="profile-card">
+          <div class="profile-card-heading"><span class="profile-section-icon"><i class="ph ph-google-logo" aria-hidden="true"></i></span><div><h2>Google sign-in</h2><p>Connect Google to sign in to this Afubom account.</p></div></div>
+          <div class="field google-link-password-field"><label for="google-link-password">Current password</label><input id="google-link-password" type="password" autocomplete="current-password" required /></div>
+          <div class="google-link-button" id="google-link-container"><div class="google-button-slot"></div></div>
+        </article>
       </section>
     </div>`);
+
+  mountGoogleButton(document.querySelector("#google-link-container"), async (credential) => {
+    const password = document.querySelector("#google-link-password");
+    if (!password.value) {
+      password.reportValidity();
+      return;
+    }
+    try {
+      await api("/auth/google/link", {
+        method: "POST",
+        body: JSON.stringify({ credential, password: password.value }),
+      });
+      password.value = "";
+      toast("Google sign-in connected.");
+    } catch (error) {
+      toast(error.message, "error");
+    }
+  });
 }
 
 async function riderDashboard() {
