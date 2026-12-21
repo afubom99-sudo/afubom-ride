@@ -4,6 +4,13 @@ const app = document.querySelector("#app");
 const mapLibraryPromises = {};
 const BAMENDA_CENTER = { lat: 5.9631, lng: 10.159 };
 let googleIdentityScriptPromise;
+const BAMENDA_RECOMMENDATIONS = [
+  { name: "Commercial Avenue", detail: "Town centre" },
+  { name: "Up Station", detail: "Central Bamenda" },
+  { name: "Nkwen", detail: "Neighbourhood" },
+  { name: "Mile 4", detail: "Neighbourhood" },
+  { name: "City Chemist", detail: "Local landmark" },
+];
 
 async function loadGoogleIdentityScript() {
   if (window.google?.accounts?.id) return;
@@ -60,8 +67,10 @@ function toast(message, type = "") {
   setTimeout(() => item.remove(), 4200);
 }
 
-function shell(title, role, content) {
-  const links = role === "admin"
+function shell(title, role, content, publicBooking = false) {
+  const links = publicBooking
+    ? [["Home", "#home", "ph-house"], ["New booking", "#customer/book", "ph-plus-circle"]]
+    : role === "admin"
     ? [
         ["Overview", "#admin", "ph-squares-four"],
         ["Rider applications", "#admin/riders", "ph-motorcycle"],
@@ -80,7 +89,7 @@ function shell(title, role, content) {
           ["Profile", "#customer/profile", "ph-user-circle"],
         ];
   const currentHash = (location.hash || (role === "admin" ? "#admin" : role === "rider" ? "#rider" : "#customer")).split("?")[0];
-  const homeHref = role === "admin" ? "#admin" : role === "rider" ? "#rider" : "#customer";
+  const homeHref = publicBooking ? "#home" : role === "admin" ? "#admin" : role === "rider" ? "#rider" : "#customer";
   const linkMarkup = links.map(([label, href, icon]) => {
     const isActive = currentHash === href;
     return `<a href="${href}" class="${isActive ? "active" : ""}" ${isActive ? 'aria-current="page"' : ""}><i class="ph ${icon}" aria-hidden="true"></i><span>${label}</span></a>`;
@@ -91,8 +100,8 @@ function shell(title, role, content) {
       <header class="workspace-topbar">
         <a class="workspace-brand" href="${homeHref}"><img class="brand-mark" src="/assets/brand-mark.svg" alt="" /><span>Afubom ride</span></a>
         <div class="workspace-topbar-actions">
-          <div class="workspace-page-context"><span>${role === "admin" ? "ADMIN WORKSPACE" : role === "rider" ? "RIDER WORKSPACE" : "CUSTOMER WORKSPACE"}</span><strong>${escapeHtml(title)}</strong></div>
-          <button class="button secondary workspace-logout" type="button" data-action="logout"><i class="ph ph-sign-out" aria-hidden="true"></i><span>Sign out</span></button>
+          <div class="workspace-page-context"><span>${publicBooking ? "NO ACCOUNT NEEDED" : role === "admin" ? "ADMIN WORKSPACE" : role === "rider" ? "RIDER WORKSPACE" : "CUSTOMER WORKSPACE"}</span><strong>${escapeHtml(title)}</strong></div>
+          ${publicBooking ? '<a class="button secondary workspace-logout" href="tel:+237681497411"><i class="ph ph-phone" aria-hidden="true"></i><span>Call us</span></a>' : '<button class="button secondary workspace-logout" type="button" data-action="logout"><i class="ph ph-sign-out" aria-hidden="true"></i><span>Sign out</span></button>'}
         </div>
       </header>
       <div class="workspace-layout">
@@ -128,8 +137,8 @@ function landingPage() {
     ["What can I book?", "You can request a motorcycle ride or a delivery for a parcel, document, food, or groceries."],
     ["How do I get a fare estimate?", "Enter your pickup and destination, choose a service, then select “Estimate fare”. The estimate appears before you confirm."],
     ["Can I choose a location if it is not in search results?", "Yes. Choose a point on the map, use your current location with permission, or enter coordinates manually."],
-    ["Do I need an account to book?", "Yes. Sign in or create an account to continue to booking and view your bookings."],
-    ["How do I check a booking?", "Sign in and open Trips to see your bookings and their current status."],
+    ["Do I need an account to book?", "No account is needed. Share your trip details with us on WhatsApp or by phone."],
+    ["How do I check a booking?", "Contact us on WhatsApp or by phone for updates about your request."],
   ];
   const benefitCards = benefits.map(([number, title, copy, icon]) => `
     <article class="landing-benefit reveal">
@@ -156,11 +165,10 @@ function landingPage() {
           <span></span><span></span>
         </button>
         <nav class="landing-nav" id="landing-nav" aria-label="Main navigation">
-          <a class="landing-nav-link" href="#services">Services</a>
-          <a class="landing-nav-link" href="#how-it-works">How it works</a>
-          <a class="landing-nav-link" href="#faq">FAQs</a>
-          <a class="nav-signin" href="#auth">Sign in</a>
-          <a class="button landing-nav-cta" href="#auth">Book a ride <i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
+          <a class="landing-nav-link" href="#services"><i class="ph ph-squares-four" aria-hidden="true"></i><span>Services</span></a>
+          <a class="landing-nav-link" href="#how-it-works"><i class="ph ph-path" aria-hidden="true"></i><span>How it works</span></a>
+          <a class="landing-nav-link" href="#faq"><i class="ph ph-question" aria-hidden="true"></i><span>FAQs</span></a>
+          <a class="button landing-nav-cta" href="#customer/book">Book a ride <i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
         </nav>
       </header>
 
@@ -171,7 +179,7 @@ function landingPage() {
             <h1 class="heading-1"><span class="hero-title-line">Get there.</span><span class="hero-title-line hero-title-accent">Send it.</span></h1>
             <p class="landing-hero-lede">Book a motorcycle ride or send a local delivery. Choose your locations and see a fare estimate before you confirm.</p>
             <div class="landing-hero-actions">
-              <a class="button landing-primary" href="${whatsappLink("ride")}" target="_blank" rel="noopener">WhatsApp <i class="ph ph-whatsapp-logo" aria-hidden="true"></i></a>
+              <a class="button landing-primary" href="#customer/book">Plan a ride <i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
               <a class="landing-text-link" href="tel:+237681497411"><i class="ph ph-phone" aria-hidden="true"></i> Call +237 681 497 411</a>
               <a class="landing-text-link" href="#how-it-works">See how it works <i class="ph ph-arrow-down-right" aria-hidden="true"></i></a>
             </div>
@@ -204,7 +212,7 @@ function landingPage() {
                 <span class="service-tag"><i class="ph ph-motorcycle" aria-hidden="true"></i> Motorcycle rides</span>
                 <h3 class="heading-5">Make the city feel closer.</h3>
                 <p>Set your pickup and destination, check the fare estimate, and request a ride.</p>
-                <a href="${whatsappLink("ride")}" target="_blank" rel="noopener" class="service-action">Request a ride <i class="ph ph-whatsapp-logo" aria-hidden="true"></i></a>
+                <a href="#customer/book?type=ride" class="service-action">Request a ride <i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
               </div>
             </article>
             <article class="landing-service delivery-service reveal">
@@ -213,7 +221,7 @@ function landingPage() {
                 <span class="service-tag"><i class="ph ph-package" aria-hidden="true"></i> Local delivery</span>
                 <h3 class="heading-5">Send it where it needs to go.</h3>
                 <p>Request delivery for parcels, documents, food, or groceries around Bamenda.</p>
-                <a href="${whatsappLink("delivery")}" target="_blank" rel="noopener" class="service-action">Send a delivery <i class="ph ph-whatsapp-logo" aria-hidden="true"></i></a>
+                <a href="#customer/book?type=delivery" class="service-action">Send a delivery <i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
               </div>
             </article>
           </div>
@@ -242,7 +250,7 @@ function landingPage() {
             <p class="section-kicker">How it works</p>
             <h2 class="heading-3">A few steps.<br />A clearer trip.</h2>
             <p>Make your request with the information you need to decide.</p>
-            <a class="button landing-primary" href="#auth">Get started <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+            <a class="button landing-primary" href="#customer/book">Get started <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
           </div>
           <ol class="steps-list">
             <li class="step-item reveal">
@@ -269,7 +277,7 @@ function landingPage() {
               <p class="section-kicker">Local by design</p>
               <h2 class="heading-4">Built around Bamenda streets and landmarks.</h2>
               <p>Find a place by name, choose a point on the map, or use coordinates when an address is hard to describe.</p>
-              <a class="local-link" href="#auth">Plan a route <i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
+              <a class="local-link" href="#customer/book">Plan a route <i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
             </div>
             <div class="local-map-art" aria-hidden="true">
               <div class="map-grid"></div>
@@ -294,9 +302,9 @@ function landingPage() {
 
         <section class="final-cta-section">
           <div class="final-cta reveal">
-            <div><p class="section-kicker">Your next journey starts here</p><h2 class="heading-3">Where to in Bamenda?</h2><p>Sign in to book a ride or arrange a delivery.</p></div>
+            <div><p class="section-kicker">Your next journey starts here</p><h2 class="heading-3">Where to in Bamenda?</h2><p>Share your pickup and destination. No account needed.</p></div>
             <div class="final-cta-actions">
-              <a class="button landing-primary" href="${whatsappLink("ride")}" target="_blank" rel="noopener">WhatsApp ride <i class="ph ph-whatsapp-logo" aria-hidden="true"></i></a>
+              <a class="button landing-primary" href="#customer/book">Plan a trip <i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
               <a class="button landing-primary final-cta-call" href="tel:+237681497411"><i class="ph ph-phone" aria-hidden="true"></i> Call now</a>
               <img class="app-qr" id="app-qr" alt="QR code for this Afubom ride app" width="112" height="112" />
             </div>
@@ -316,13 +324,13 @@ function landingPage() {
             <span class="footer-location"><i class="ph ph-map-pin" aria-hidden="true"></i> Bamenda, Cameroon</span>
           </div>
           <div class="footer-links-col"><h3>Explore</h3><a href="#services">Services</a><a href="#how-it-works">How it works</a><a href="#faq">FAQs</a></div>
-          <div class="footer-links-col"><h3>Your account</h3><a href="#auth">Sign in</a><a href="#auth/register">Create an account</a><a href="#auth">Book a ride</a></div>
+          <div class="footer-links-col"><h3>Get in touch</h3><a href="${whatsappLink("ride")}" target="_blank" rel="noopener">Request a ride on WhatsApp</a><a href="${whatsappLink("delivery")}" target="_blank" rel="noopener">Request a delivery</a><a href="tel:+237681497411">Call +237 681 497 411</a></div>
           <div class="footer-links-col"><h3>Service area</h3><span>Bamenda</span><span>Northwest Region</span><span>Cameroon</span></div>
         </div>
         <div class="footer-policy-grid">
           <section class="footer-policy" id="privacy-information">
             <h3>Privacy information</h3>
-            <p>To create an account or booking, the app requests your name, phone number, optional email, locations, and any instructions you provide. Location searches go to the configured search provider, and pickup and destination coordinates go to the routing provider to draw the route (the default is the public OSRM demo service). Map tiles are requested from the selected map provider. Full privacy terms and data retention details are not yet published.</p>
+            <p>If you contact Afubom ride to request a service, share only the contact and trip details needed to arrange it. Location searches go to the configured search provider, and map tiles are requested from the selected map provider. Full privacy terms and data retention details are not yet published.</p>
           </section>
           <section class="footer-policy" id="terms-information">
             <h3>Service terms</h3>
@@ -692,7 +700,7 @@ async function customerBook() {
           <section class="booking-side-note"><i class="ph ph-map-trifold" aria-hidden="true"></i><div><strong>Need help with a location?</strong><p>Search a landmark, use your current location, or choose a point on the map.</p></div></section>
         </aside>
       </section>
-    </div>`);
+    </div>`, !getToken());
 
   initializeLocationPicker();
   let estimate = null;
@@ -756,6 +764,22 @@ async function customerBook() {
   document.querySelector("#booking-form").addEventListener("submit", async (event) => {
     event.preventDefault();
     if (!estimate) return;
+    if (!getToken()) {
+      const pickup = document.querySelector("#pickup").value.trim();
+      const destination = document.querySelector("#destination").value.trim();
+      const instructions = document.querySelector("#instructions").value.trim();
+      const service = document.querySelector("#booking-type").value;
+      const message = [
+        `Hello Afubom ride, I would like to request a ${service}.`,
+        `Pickup: ${pickup}`,
+        `Destination: ${destination}`,
+        `Estimated fare: ${Number(estimate.total).toLocaleString()} XAF`,
+        instructions ? `Instructions: ${instructions}` : "",
+      ].filter(Boolean).join("\n");
+      window.open(`https://wa.me/237681497411?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
+      toast("Your trip details are ready in WhatsApp.");
+      return;
+    }
     confirmButton.disabled = true;
     confirmButton.querySelector("span").textContent = "Creating booking…";
     try {
@@ -1085,6 +1109,55 @@ async function initializeLocationPicker() {
     }
   }
 
+  function showRecommendedLocations(type, query = "") {
+    const normalizedQuery = query.toLowerCase();
+    const matches = BAMENDA_RECOMMENDATIONS.filter(({ name, detail }) =>
+      `${name} ${detail}`.toLowerCase().includes(normalizedQuery));
+    const list = suggestions[type];
+    list.replaceChildren();
+    if (!matches.length) {
+      closeSuggestions(type);
+      return;
+    }
+
+    const heading = document.createElement("div");
+    heading.className = "suggestion-heading";
+    heading.textContent = "Popular around Bamenda";
+    list.appendChild(heading);
+    for (const recommendation of matches) {
+      const button = document.createElement("button");
+      button.className = "suggestion-item recommendation-item";
+      button.type = "button";
+      button.setAttribute("role", "option");
+      const icon = document.createElement("i");
+      icon.className = "ph ph-map-pin";
+      icon.setAttribute("aria-hidden", "true");
+      const copy = document.createElement("span");
+      copy.className = "suggestion-copy";
+      const name = document.createElement("strong");
+      name.textContent = recommendation.name;
+      const detail = document.createElement("small");
+      detail.textContent = recommendation.detail;
+      copy.append(name, detail);
+      button.append(icon, copy);
+      button.addEventListener("click", () => {
+        state.locationSelected[type] = false;
+        cancelRouteTrace();
+        removeMarker(type);
+        inputs[type].value = recommendation.name;
+        setActiveLocation(type);
+        setStatus(`Searching for ${recommendation.name}…`);
+        searchOpenStreetMap(type, recommendation.name)
+          .then(() => setStatus("Choose a search result or tap the map."))
+          .catch((error) => {
+            if (error.name !== "AbortError") setStatus(error.message);
+          });
+      });
+      list.appendChild(button);
+    }
+    list.hidden = false;
+  }
+
   async function searchOpenStreetMap(type, query) {
     if (searchController) searchController.abort();
     searchController = new AbortController();
@@ -1219,7 +1292,10 @@ async function initializeLocationPicker() {
   }
 
   for (const type of ["pickup", "destination"]) {
-    inputs[type].addEventListener("focus", () => setActiveLocation(type));
+    inputs[type].addEventListener("focus", () => {
+      setActiveLocation(type);
+      if (inputs[type].value.trim().length < 3) showRecommendedLocations(type, inputs[type].value.trim());
+    });
     inputs[type].addEventListener("input", () => {
       state.locationSelected[type] = false;
       cancelRouteTrace();
@@ -1228,11 +1304,12 @@ async function initializeLocationPicker() {
       setActiveLocation(type);
       const query = inputs[type].value.trim();
       clearTimeout(searchTimer);
-      if (state.provider === "Google Maps" || query.length < 3) {
+      if (query.length < 3) {
+        showRecommendedLocations(type, query);
+        return;
+      }
+      if (state.provider === "Google Maps") {
         closeSuggestions(type);
-        if (state.provider !== "Google Maps" && query.length >= 3) {
-          setStatus("Searching Bamenda streets and landmarks…");
-        }
         return;
       }
       setStatus("Searching Bamenda streets and landmarks…");
@@ -1352,31 +1429,8 @@ async function profilePage(role) {
             <div><dt>Account type</dt><dd>${escapeHtml(user.role)}</dd></div>
           </dl>
         </article>
-        <article class="profile-card">
-          <div class="profile-card-heading"><span class="profile-section-icon"><i class="ph ph-google-logo" aria-hidden="true"></i></span><div><h2>Google sign-in</h2><p>Connect Google to sign in to this Afubom account.</p></div></div>
-          <div class="field google-link-password-field"><label for="google-link-password">Current password</label><input id="google-link-password" type="password" autocomplete="current-password" required /></div>
-          <div class="google-link-button" id="google-link-container"><div class="google-button-slot"></div></div>
-        </article>
       </section>
     </div>`);
-
-  mountGoogleButton(document.querySelector("#google-link-container"), async (credential) => {
-    const password = document.querySelector("#google-link-password");
-    if (!password.value) {
-      password.reportValidity();
-      return;
-    }
-    try {
-      await api("/auth/google/link", {
-        method: "POST",
-        body: JSON.stringify({ credential, password: password.value }),
-      });
-      password.value = "";
-      toast("Google sign-in connected.");
-    } catch (error) {
-      toast(error.message, "error");
-    }
-  });
 }
 
 async function riderDashboard() {
@@ -1583,10 +1637,12 @@ function routeByRole(user) {
 
 async function route() {
   if (!getToken()) {
-    if (location.hash.startsWith("#auth")) {
-      authPage();
+    if (location.hash.split("?")[0] === "#customer/book") {
+      window.scrollTo(0, 0);
+      await customerBook();
       return;
     }
+    if (location.hash.startsWith("#auth")) location.hash = "#home";
     if (!app.querySelector(".landing-page")) landingPage();
     return;
   }
@@ -1596,7 +1652,7 @@ async function route() {
     user = await getMe();
   } catch {
     clearSession();
-    authPage();
+    landingPage();
     return;
   }
   const hash = location.hash;
@@ -1621,7 +1677,7 @@ document.addEventListener("click", (event) => {
   if (event.target.closest("[data-action='logout']")) {
     clearSession();
     location.hash = "";
-    authPage();
+    landingPage();
   }
 });
 
