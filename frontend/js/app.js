@@ -165,38 +165,59 @@ function landingPage() {
           <span></span><span></span>
         </button>
         <nav class="landing-nav" id="landing-nav" aria-label="Main navigation">
+          <a class="landing-nav-link" href="#home"><i class="ph ph-house" aria-hidden="true"></i><span>Home</span></a>
           <a class="landing-nav-link" href="#services"><i class="ph ph-squares-four" aria-hidden="true"></i><span>Services</span></a>
           <a class="landing-nav-link" href="#how-it-works"><i class="ph ph-path" aria-hidden="true"></i><span>How it works</span></a>
-          <a class="landing-nav-link" href="#faq"><i class="ph ph-question" aria-hidden="true"></i><span>FAQs</span></a>
-          <a class="button landing-nav-cta" href="#customer/book">Book a ride <i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
+          <a class="landing-nav-link" href="#about"><i class="ph ph-map-pin" aria-hidden="true"></i><span>About us</span></a>
+          <a class="landing-login" href="#auth">Log in</a>
         </nav>
       </header>
 
       <main id="main-content">
         <section class="landing-hero" id="home">
+          <img class="landing-hero-background" src="/bamenda/images.jpg" alt="Bamenda city" fetchpriority="high" />
           <div class="landing-hero-copy">
-            <p class="landing-kicker">Rides and delivery, made simple</p>
-            <h1 class="heading-1"><span class="hero-title-line">Get there.</span><span class="hero-title-line hero-title-accent">Send it.</span></h1>
-            <p class="landing-hero-lede">Book a motorcycle ride or send a local delivery. Choose your locations and see a fare estimate before you confirm.</p>
+            <p class="landing-kicker">Your city. Your ride.</p>
+            <h1 class="heading-1"><span class="hero-title-line">Ride Bamenda.</span><span class="hero-title-line hero-title-accent">Deliver Anywhere.</span></h1>
+            <p class="landing-hero-lede">Book motorcycle rides and send parcels, food and documents across Bamenda with Afubom Ride.</p>
             <div class="landing-hero-actions">
-              <a class="button landing-primary" href="#customer/book">Plan a ride <i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
-              <a class="landing-text-link" href="tel:+237681497411"><i class="ph ph-phone" aria-hidden="true"></i> Call +237 681 497 411</a>
-              <a class="landing-text-link" href="#how-it-works">See how it works <i class="ph ph-arrow-down-right" aria-hidden="true"></i></a>
-            </div>
-            <div class="landing-hero-note"><i class="ph ph-map-pin-line" aria-hidden="true"></i><span>Easy rides and local deliveries, all in one place</span></div>
-          </div>
-          <div class="landing-hero-visual">
-            <span class="visual-label visual-label-top"><i class="ph ph-map-pin" aria-hidden="true"></i> Local rides &amp; delivery</span>
-            <img class="landing-ride-art" src="/assets/Teal%20Courier%20Rider%20on%20Chrome%20Motorcycle.png" alt="Courier riding a motorcycle" fetchpriority="high" />
-            <div class="visual-route-card">
-              <span class="route-start"><i class="ph ph-circle" aria-hidden="true"></i></span>
-              <span class="route-line"></span>
-              <span class="route-end"><i class="ph ph-map-pin" aria-hidden="true"></i></span>
-              <span class="route-copy"><strong>One trip, made simple</strong><small>Set a pickup. Choose where to go.</small></span>
-              <i class="ph ph-arrow-up-right route-arrow" aria-hidden="true"></i>
+              <a class="button landing-primary" href="#customer/book?type=ride">Book a Ride <i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
+              <a class="button landing-secondary" href="#customer/book?type=delivery"><i class="ph ph-package" aria-hidden="true"></i> Send a Parcel</a>
             </div>
           </div>
-          <a class="hero-scroll" href="#services" aria-label="Scroll to services"><i class="ph ph-arrow-down" aria-hidden="true"></i></a>
+          <aside class="hero-booking-widget" aria-label="Start a booking">
+            <span class="widget-eyebrow"><i class="ph ph-navigation-arrow" aria-hidden="true"></i> Bamenda, Cameroon</span>
+            <h2>Where are you headed?</h2>
+            <p>Choose how you’d like to move today.</p>
+            <div class="booking-choice-group" role="group" aria-label="Choose a service">
+              <button class="booking-choice is-selected" type="button" data-booking-type="ride" aria-pressed="true"><i class="ph ph-motorcycle" aria-hidden="true"></i><span>Ride</span></button>
+              <button class="booking-choice" type="button" data-booking-type="delivery" aria-pressed="false"><i class="ph ph-package" aria-hidden="true"></i><span>Delivery</span></button>
+            </div>
+            <a class="button widget-submit" href="#customer/book?type=ride">Continue to booking <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+            <span class="widget-footnote"><i class="ph ph-check-circle" aria-hidden="true"></i> Fare estimate before you confirm</span>
+          </aside>
+        </section>
+
+        <section class="city-gallery landing-section" id="about">
+          <div class="city-gallery-heading reveal">
+            <p class="section-kicker">Made for these streets</p>
+            <h2 class="heading-3">Built for Bamenda.</h2>
+            <p>Local rides and deliveries, shaped around the city we call home.</p>
+          </div>
+          <div class="city-gallery-grid">
+            <figure class="city-gallery-item gallery-bamenda reveal">
+              <img src="/bamenda/images%20(1).jpg" alt="A view of Bamenda and its surrounding hills" loading="lazy" />
+              <figcaption><span>Built for Bamenda</span><i class="ph ph-map-pin" aria-hidden="true"></i></figcaption>
+            </figure>
+            <figure class="city-gallery-item gallery-city-one reveal">
+              <img src="/bamenda/images%20(2).jpg" alt="Street life in Bamenda" loading="lazy" />
+              <figcaption><span>City life, closer</span><i class="ph ph-arrow-up-right" aria-hidden="true"></i></figcaption>
+            </figure>
+            <figure class="city-gallery-item gallery-city-two reveal">
+              <img src="/bamenda/images%20(3).jpg" alt="A neighborhood scene in Bamenda" loading="lazy" />
+              <figcaption><span>Every corner connected</span><i class="ph ph-arrow-up-right" aria-hidden="true"></i></figcaption>
+            </figure>
+          </div>
         </section>
 
         <section class="service-section landing-section" id="services">
@@ -365,6 +386,17 @@ function landingPage() {
   nav.querySelectorAll("a").forEach((link, index) => {
     link.style.setProperty("--menu-order", String(Math.min(index, 6)));
     link.addEventListener("click", closeMenu);
+  });
+  document.querySelectorAll("[data-booking-type]").forEach((choice) => {
+    choice.addEventListener("click", () => {
+      const selectedType = choice.dataset.bookingType;
+      document.querySelectorAll("[data-booking-type]").forEach((option) => {
+        const selected = option === choice;
+        option.classList.toggle("is-selected", selected);
+        option.setAttribute("aria-pressed", String(selected));
+      });
+      document.querySelector(".widget-submit").href = `#customer/book?type=${selectedType}`;
+    });
   });
   const revealObserver = "IntersectionObserver" in window
     ? new IntersectionObserver((entries, observer) => {
@@ -1642,7 +1674,10 @@ async function route() {
       await customerBook();
       return;
     }
-    if (location.hash.startsWith("#auth")) location.hash = "#home";
+    if (location.hash.startsWith("#auth")) {
+      authPage(location.hash === "#auth/register");
+      return;
+    }
     if (!app.querySelector(".landing-page")) landingPage();
     return;
   }
