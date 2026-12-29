@@ -1,0 +1,1 @@
+c:\Users\Afubom\Desktop\bamenda\images (1).jpg c:\Users\Afubom\Desktop\bamenda\images (2).jpg c:\Users\Afubom\Desktop\bamenda\images (3).jpg c:\Users\Afubom\Desktop\bamenda\images.jpg

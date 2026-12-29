@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/\n*.py[cod]
+.pytest_cache/
+.venv*/
+
+# Local runtime
+*.db
+.env
+.env.*
+
+# Generated outputs
+reports/evaluation.md

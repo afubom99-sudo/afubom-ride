@@ -1212,6 +1212,53 @@ async function initializeLocationPicker() {
       return countryCode === "cm" || country === "cameroon";
     });
     suggestions[type].replaceChildren();
+
+    try {
+      const resolverResponse = await fetch("/api/locations/resolve", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ query, limit: 5 }),
+      });
+      if (resolverResponse.ok) {
+        const resolved = await resolverResponse.json();
+        const resolverItems = resolved.canonical ? [resolved.canonical, ...(resolved.alternatives || [])] : (resolved.alternatives || []);
+        for (const item of resolverItems.slice(0, 5)) {
+          const button = document.createElement("button");
+          button.className = "suggestion-item";
+          button.type = "button";
+          button.setAttribute("role", "option");
+          const copy = document.createElement("span");
+          copy.className = "suggestion-copy";
+          const title = document.createElement("strong");
+          title.textContent = item.name;
+          const detail = document.createElement("small");
+          const confidence = Math.round(Number(item.confidence || 0) * 100);
+          detail.textContent = `${item.quarter || "Bamenda"} · ${confidence}% · ${resolved.status}`;
+          copy.append(title, detail);
+          button.append(copy);
+          button.addEventListener("click", () => {
+            if (resolved.status !== "resolved" || resolved.needs_pin_confirmation) {
+              setStatus("Choose the exact pickup point on the map. This result is a landmark reference, not a confirmed pin.");
+              setActiveLocation(type);
+              inputs[type].value = item.name;
+              if (item.latitude != null && item.longitude != null) {
+                updateMarker(type, { lat: Number(item.latitude), lng: Number(item.longitude) });
+              }
+              return;
+            }
+            selectLocation(type, { lat: Number(item.latitude), lng: Number(item.longitude) }, item.name);
+          });
+          suggestions[type].appendChild(button);
+        }
+        if (resolverItems.length) {
+          suggestions[type].hidden = false;
+          return;
+        }
+      }
+    } catch (error) {
+      console.warn("Bamenda resolver unavailable; using external map search.", error);
+    }
+
     if (!features.length) {
       const empty = document.createElement("div");
       empty.className = "suggestion-empty";

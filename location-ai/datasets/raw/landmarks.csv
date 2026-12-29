@@ -1,0 +1,320 @@
+id,name,neighborhood,category,latitude,longitude,description,verification_status,source_url,coordinate_source,plus_code,active
+BAM-0001,Center Bold,Nkwen,landmark,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0002,Mile 3 Guinness,Mile 3,business,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0003,Foncha Junction,Foncha,junction,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0004,Laliga Mile 4,Mile 4,landmark,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0005,City Chemist,Commercial Avenue,business,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0006,Mile 4 Nkwen,Mile 4 Nkwen,neighborhood,5.9805,10.1812,"Major junction, market, and commercial center in Bamenda III",name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0007,Mile 3 Nkwen,Mile 3,neighborhood,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0008,Mile 6,Mile 6,neighborhood,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0009,Nkwen Junction,Nkwen,junction,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0010,Full Gospel Mission Mile 4,Mile 4,church,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0011,Mile 2 Junction,Mile 2,junction,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0012,Mile 4 Junction,Mile 4,junction,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0013,Mile 5 Junction,Mile 5,junction,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0014,Finance Junction,Commercial Avenue,junction,5.9628,10.1465,Busy commercial junction near banks,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0015,Ntambesi Junction,Ntambesi,junction,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0016,Ngeng Junction,Up Station,junction,5.9535,10.148,Key junction linking Up Station hill to downtown,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0017,St Paul Junction,Bamenda,junction,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0018,Governor Junction,Bamenda,junction,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0019,Governor's Junction,Bamenda,junction,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0020,Noble Man Junction,Bamenda,junction,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0021,Alakuma Junction,Alakuma,junction,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0022,Council Junction,Bamenda,junction,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0023,Cow Boy Junction,Bamenda,junction,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0024,Brasseries Junction,Bamenda,junction,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0025,Hospital Roundabout,Mankon,junction,5.9591,10.1425,"Major junction connecting Hospital, Mankon, and Commercial Ave",name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0026,Pork Meat Junction,Bamenda,junction,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0027,Rendezvous Junction,Bamenda,junction,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0028,Nghomgham Junction,Nghomgham,junction,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0029,Nanga Junction,Nanga,junction,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0030,Starlight College Junction,Bamenda,junction,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0031,Customs Junction,Bamenda,junction,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0032,Nacho Junction,Bamenda,junction,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0033,Pastoral Junction,Bamenda,junction,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0034,T-Junction,Bamenda,junction,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0035,Nkwen Park,Nkwen,transport_park,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0036,Mbengwi Park,Bamenda,transport_park,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0037,Bali Motor Park,Bali,transport_park,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0038,Mile 8 Motor Park,Mile 8,transport_park,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0039,Muwatsu Park,Mile 8,transport_park,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0040,Amour Mezam,Bamenda,landmark,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0041,Bamenda Main Market,Bamenda,market,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0042,Mile 4 Market,Mile 4,market,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0043,Nkwen Main Market,Nkwen,market,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0044,Foncha Market,Foncha,market,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0045,Foncha Junction Market,Foncha,market,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0046,Below Foncha Market,Below Foncha,market,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0047,Ntarinkon Market,Ntarinkon,market,5.9682,10.1362,Major neighborhood market in Bamenda II,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0048,Food Market,Ntarinkon,market,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0049,Pork Market,Bamenda,market,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0050,Cattle Market,Bamenda,market,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0051,Mutangoh Market Square,Mutangoh,market,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0052,Blue Moon,Bamenda,business,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0053,Moyo Corner,Bamenda,landmark,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0054,"Hot Spot, Ntenefor",Ntenefor,business,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0055,Mobile Nkwen,Nkwen,business,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0056,Nkwen,Nkwen,neighborhood,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0057,Foncha,Foncha,neighborhood,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0058,Below Foncha,Below Foncha,neighborhood,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0059,Mankon,Mankon,neighborhood,5.975,10.125,Major suburb hosting Mankon Fon's Palace and historic colleges,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0060,Mile 8 Mankon,Mile 8,neighborhood,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0061,Ntarikon,Ntarikon,neighborhood,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0062,Ntarinkon,Ntarinkon,neighborhood,5.9685,10.1355,Known for Ntarinkon Market and Ntarinkon Cooperative Credit Union,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0063,Up Station,Up Station,neighborhood,5.9515,10.1535,"Elevated administrative center above escarpment; Governor's Office, Ayaba Hotel",name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0064,Commercial Avenue,Commercial Avenue,road,5.9602,10.1462,2.5 km primary commercial corridor in front of Main Market,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0065,Bujong,Bujong,neighborhood,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0066,Bangshie,Bangshie,neighborhood,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0067,Ntaghang,Ntaghang,neighborhood,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0068,Akumbelle,Akumbelle,neighborhood,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0069,Abangoh,Abangoh,neighborhood,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0070,Menka,Menka,neighborhood,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0071,Hausa Quarter,Bamenda,neighborhood,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0072,Meta Quarter,Bamenda,neighborhood,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0073,Welcome to Bamenda,Bamenda,landmark,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0074,Saint Joseph Metropolitan Cathedral,Bamenda,church,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0075,Bamenda III Municipal Council,Mankon,public_institution,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0076,Bamenda Congress Hall,Bamenda,public_institution,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0077,PMI District Hospital,Bamenda,hospital,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0078,Bamenda Regional Hospital,Hospital Roundabout,hospital,5.9585,10.1432,Primary referral hospital for the Northwest Region,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0079,St Louis Hospital Nkwen,Nkwen,hospital,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0080,St John the Baptist Church,Bamenda,church,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0081,Ringland Medical,Bamenda,hospital,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0082,Baptist Center Nkwen,Nkwen,church,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0083,St Francis of Assisi Hospital,Bamenda,hospital,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0084,GBHS Bayelle-Nkwen,Nkwen,school,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0085,Nkwen Baptist Church,Nkwen,church,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0086,GTHS Nkwen,Nkwen,school,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0087,Baptist Comprehensive High School Nkwen,Nkwen,school,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0088,Bayelle All Saints Parish,Bayelle,church,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0089,St Paul's Catholic Church,Bamenda,church,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0090,Bamenda Grandstand,Bamenda,landmark,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0091,Starlight College,Bamenda,school,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0092,Catholic University of Cameroon,Bamenda,university,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0093,Angwafo Street,Mankon,road,5.966,10.138,Named street in Mankon/Bamenda urban grid,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0094,Awanwu Street,Bamenda Central,road,5.964,10.144,Urban street in central Bamenda,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0095,Azire Street,Azire,road,5.962,10.1395,Main access street through Azire quarter,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0096,Cantre Street,Bamenda,road,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0097,Fomukong Street,Bamenda,road,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0098,Food Market Road,Ntarinkon,road,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0099,Fundzon Street,Bamenda,road,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0100,Ghana Street,Bamenda,road,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0101,Longla Street,Nkwen,road,5.9688,10.1602,2.1 km connecting street in central Bamenda,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0102,Mafo Street,Nkwen,road,5.9675,10.159,1.1 km residential street,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0103,Mallam Baba Street,Bamenda,road,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0104,Mamcho Street,Bamenda,road,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0105,Mulang Street,Bamenda,road,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0106,Ndefru Street,Bamenda,road,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0107,Ngwafang Street,Bamenda,road,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0108,Takobatam Street,Bamenda,road,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0109,Tangwani Street,Bamenda,road,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0110,Treasury Street,Bamenda,road,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0111,Unification Street,Bamenda,road,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0112,Vicky Street,Bamenda,road,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0113,Wum Road,Bamenda,road,,,Candidate landmark from supplied Bamenda reference list,unverified,,,,1
+BAM-0114,Foncha Street,Nkwen,road,5.9698,10.1615,1.9 km major Nkwen access street,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0115,Bamenda,Bamenda,landmark,5.9614117,10.1516505,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/247717281,OpenStreetMap public listing,,1
+BAM-0116,VATICAN EXPRESS,Bamenda,transport_park,5.9614336,10.1522772,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/1082848060,OpenStreetMap public listing,,1
+BAM-0117,Bamenda Nkwen Post Office,Bamenda,public_institution,5.959514,10.1673217,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/1126567565,OpenStreetMap public listing,,1
+BAM-0118,Mezam Clinic,Bamenda,landmark,5.948886,10.1451702,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/1340257742,OpenStreetMap public listing,,1
+BAM-0119,Presbook,Bamenda,landmark,5.9565849,10.1512385,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/1744082610,OpenStreetMap public listing,,1
+BAM-0120,Prescraft,Bamenda,landmark,5.9566479,10.1512399,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/1744082615,OpenStreetMap public listing,,1
+BAM-0121,Prescafé,Bamenda,business,5.9567146,10.1512369,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/1744082633,OpenStreetMap public listing,,1
+BAM-0122,Masjidun Nou,Bamenda,church,5.9574377,10.1544584,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/1749635553,OpenStreetMap public listing,,1
+BAM-0123,3rd District Police Station,Bamenda,public_institution,5.9542097,10.1484395,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/1749635568,OpenStreetMap public listing,,1
+BAM-0124,Islamic Nursery and Primary School,Bamenda,school,5.9575284,10.1542962,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/1749635575,OpenStreetMap public listing,,1
+BAM-0125,Bamenda Handicraft Cooperative Shop,Bamenda,landmark,5.9564613,10.1679392,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/1749650300,OpenStreetMap public listing,,1
+BAM-0126,Bamenda Handicraft Cooperative Restaurant,Bamenda,business,5.956472,10.1677246,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/1749650301,OpenStreetMap public listing,,1
+BAM-0127,Musang,Musang,neighborhood,5.9605,10.136,Residential quarter near Bamenda II Council area,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0128,Mulang,Mulang,neighborhood,5.968,10.1415,Residential quarter bordering Ntarinkon and Mile 90,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0129,Bamendankwe,Bamendankwe,neighborhood,5.942,10.168,Historic Bamendankwe fondom and residential hillside quarter,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0130,Ntamulung,Ntamulung,neighborhood,5.9648,10.1425,Dense residential zone near Hospital Roundabout and Azire,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0131,Nitop,Nitop,neighborhood,5.971,10.145,Quiet residential area inside Mankon/Bamenda II,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0132,Presbitarian Church Musang,Bamenda,church,5.9701239,10.1497715,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/1749827748,OpenStreetMap public listing,,1
+BAM-0133,Fullgospel Mission,Bamenda,church,5.9729781,10.1457801,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/1749827851,OpenStreetMap public listing,,1
+BAM-0134,Nursery Primary School,Bamenda,school,5.9672959,10.1471373,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/1749831844,OpenStreetMap public listing,,1
+BAM-0135,CBC School Musang,Bamenda,school,5.967472,10.1470032,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/1749831849,OpenStreetMap public listing,,1
+BAM-0136,Mbengwi Car Park,Bamenda,landmark,5.9556215,10.130609,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/1749950094,OpenStreetMap public listing,,1
+BAM-0137,Mawa Hotel,Bamenda,business,6.0020845,10.2069531,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/2176526696,OpenStreetMap public listing,,1
+BAM-0138,Bafreng,Bamenda,neighborhood,5.9736063,10.1831113,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/2461015804,OpenStreetMap public listing,,1
+BAM-0139,Balewa,Bamenda,neighborhood,6.0165864,10.1974985,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/2461015822,OpenStreetMap public listing,,1
+BAM-0140,Chomba,Bamenda,neighborhood,5.911435,10.095975,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/2461016086,OpenStreetMap public listing,,1
+BAM-0141,Mboutou,Bamenda,neighborhood,5.9031932,10.1311734,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/2461016639,OpenStreetMap public listing,,1
+BAM-0142,Nsongwa,Bamenda,neighborhood,5.9292011,10.1245098,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/2461016995,OpenStreetMap public listing,,1
+BAM-0143,Nangah Junction,Nkwen,junction,5.975,10.174,Known landmark junction along Nkwen corridor,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0144,Admiralty Serviced Apartments,Bamenda,business,5.9507246,10.1720135,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/3784973444,OpenStreetMap public listing,,1
+BAM-0145,Bayele,Bamenda,neighborhood,5.9735678,10.1694713,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/3966435270,OpenStreetMap public listing,,1
+BAM-0146,Museum,Bamenda,landmark,6.0031518,10.1046988,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4043824357,OpenStreetMap public listing,,1
+BAM-0147,Veterinary junction,Nkwen,junction,5.9718,10.1695,Well-known Nkwen landmark junction,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0148,Total,Bamenda,business,5.9543583,10.1466441,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4258349443,OpenStreetMap public listing,,1
+BAM-0149,MRS,Bamenda,business,5.9543965,10.1473163,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4258349444,OpenStreetMap public listing,,1
+BAM-0150,Nchoubu Junction,Bamenda,neighborhood,5.9735196,10.1279791,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4258419311,OpenStreetMap public listing,,1
+BAM-0151,Amour Mezam Company Ltd,Bamenda,transport_park,5.9677802,10.1715808,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4307618291,OpenStreetMap public listing,,1
+BAM-0152,Ambit Hotel,Bamenda,business,5.9561254,10.1474565,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4307703196,OpenStreetMap public listing,,1
+BAM-0153,Express Union,Bamenda,business,5.9632644,10.1680745,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4451532018,OpenStreetMap public listing,,1
+BAM-0154,Black & White Snack Bar,Bamenda,business,5.9631216,10.1677697,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4451532019,OpenStreetMap public listing,,1
+BAM-0155,PMUC,Bamenda,landmark,5.9534659,10.1519716,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4451625388,OpenStreetMap public listing,,1
+BAM-0156,La Clé des Châteaux,Bamenda,landmark,5.9546885,10.151683,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4451625408,OpenStreetMap public listing,,1
+BAM-0157,Tecno,Bamenda,landmark,5.9549393,10.1516763,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4451625409,OpenStreetMap public listing,,1
+BAM-0158,Afriland First Bank,Bamenda,business,5.957286,10.1517933,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4451630830,OpenStreetMap public listing,,1
+BAM-0159,SCB Cameroun,Bamenda,business,5.9574767,10.1517772,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4451630837,OpenStreetMap public listing,,1
+BAM-0160,UBC,Bamenda,business,5.9587087,10.1514027,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4451666492,OpenStreetMap public listing,,1
+BAM-0161,Ecobank,Bamenda,business,5.9586955,10.1517871,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4451666503,OpenStreetMap public listing,,1
+BAM-0162,La régionale,Bamenda,landmark,5.9588009,10.1517915,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4451666504,OpenStreetMap public listing,,1
+BAM-0163,NFC Bank,Bamenda,business,5.9600462,10.1513896,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4451690743,OpenStreetMap public listing,,1
+BAM-0164,Ntasen,Bamenda,neighborhood,5.9932541,10.1618982,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4494583917,OpenStreetMap public listing,,1
+BAM-0165,New Century,Bamenda,business,5.9586915,10.150987,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4580826893,OpenStreetMap public listing,,1
+BAM-0166,NWT Head Office,Bamenda,business,5.9520147,10.152319,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4683855891,OpenStreetMap public listing,,1
+BAM-0167,St Louis Clinic,Bamenda,hospital,5.9811709,10.1794409,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4725674089,OpenStreetMap public listing,,1
+BAM-0168,Metropole Restaurant,Bamenda,business,5.9752633,10.17766,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4780946423,OpenStreetMap public listing,,1
+BAM-0169,Doctor Azang,Bamenda,hospital,5.9836417,10.135345,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4780959821,OpenStreetMap public listing,,1
+BAM-0170,Ebua's Residence,Bamenda,landmark,5.9631059,10.1501485,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4780959921,OpenStreetMap public listing,,1
+BAM-0171,"My house Bamenda, Nitob 1",Bamenda,business,5.957205,10.1338002,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4809437925,OpenStreetMap public listing,,1
+BAM-0172,"Alatakoh, Bamenda",Bamenda,landmark,5.9634115,10.0959108,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4809781322,OpenStreetMap public listing,,1
+BAM-0173,Desmarc & Co. Ent.,Bamenda,landmark,5.978082,10.1419063,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/4988940723,OpenStreetMap public listing,,1
+BAM-0174,North-West Region Governor's Office,Bamenda,public_institution,5.9522187,10.1673248,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/5223993528,OpenStreetMap public listing,,1
+BAM-0175,Y'G,Bamenda,landmark,5.9668446,10.1677105,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/5293767121,OpenStreetMap public listing,,1
+BAM-0176,Fru Raoul Grandma,Bamenda,landmark,6.0073039,10.213397,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/5405457922,OpenStreetMap public listing,,1
+BAM-0177,Psalms 23,Bamenda,transport_park,5.9819398,10.1799683,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/5487627321,OpenStreetMap public listing,,1
+BAM-0178,Mr Baker,Bamenda,landmark,5.9686115,10.1727887,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/5487635822,OpenStreetMap public listing,,1
+BAM-0179,NJEIFORBI,Bamenda,landmark,5.9691935,10.1750197,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/5487641021,OpenStreetMap public listing,,1
+BAM-0180,Mother Care Cafe Restaurant,Bamenda,business,5.9634366,10.144201,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/5514318821,OpenStreetMap public listing,,1
+BAM-0181,Hotel Blue Pearl,Bamenda,business,5.9721663,10.1764869,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/5613484233,OpenStreetMap public listing,,1
+BAM-0182,École primaire privée St Agnes,Bamenda,school,5.9581321,10.1586294,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/5723073380,OpenStreetMap public listing,,1
+BAM-0183,Ambuscarde,Bamenda,landmark,6.0257189,10.1818059,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/6474128788,OpenStreetMap public listing,,1
+BAM-0184,Kanchi,Bamenda,landmark,5.9725262,10.1336528,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/7066038293,OpenStreetMap public listing,,1
+BAM-0185,DeGrace,Bamenda,landmark,5.9703109,10.1679094,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/7474927401,OpenStreetMap public listing,,1
+BAM-0186,Pa Ngo Residence,Bamenda,landmark,5.971304,10.1444022,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/7572001085,OpenStreetMap public listing,,1
+BAM-0187,Agence Mondial Express - Motel,Bamenda,landmark,5.9620437,10.1510627,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/8325733717,OpenStreetMap public listing,,1
+BAM-0188,United Nations Office for the Coordination of Humanitarian Affairs,Bamenda,landmark,5.9554772,10.1761886,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/8375418468,OpenStreetMap public listing,,1
+BAM-0189,Good News College,Bamenda,school,5.9891176,10.1787229,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/11252733638,OpenStreetMap public listing,,1
+BAM-0190,MISSIO Community Baptist Church,Bamenda,landmark,5.9900254,10.1796927,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/11252750137,OpenStreetMap public listing,,1
+BAM-0191,The Place Lounge,Bamenda,business,5.9537196,10.1552361,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/11383855468,OpenStreetMap public listing,,1
+BAM-0192,A & A Rooftop Lounge,Bamenda,landmark,5.9528327,10.1521686,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/12074007862,OpenStreetMap public listing,,1
+BAM-0193,Nkwenti Smart Store,Bamenda,landmark,5.9545766,10.1518301,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/12955267166,OpenStreetMap public listing,,1
+BAM-0194,Skyline Rooftop,Bamenda,business,5.9530568,10.1524227,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/13530050898,OpenStreetMap public listing,,1
+BAM-0195,Déchargement N2,Bamenda,landmark,5.9567216,10.1549762,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/node/14167354001,OpenStreetMap public listing,,1
+BAM-0196,Cow Street,Bamenda,road,5.9626537,10.1651861,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/48801964,OpenStreetMap public listing,,1
+BAM-0197,Savannah Street,Bamenda,road,5.9532812,10.1550515,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/93387546,OpenStreetMap public listing,,1
+BAM-0198,GGTC Road,Bamenda,road,5.9698935,10.1774005,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/93391986,OpenStreetMap public listing,,1
+BAM-0199,Banja-Bambili-Babanki,Bamenda,road,5.97797,10.2420985,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/95647223,OpenStreetMap public listing,,1
+BAM-0200,St Pauls Road,Bamenda,road,5.9744312,10.1803075,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/95647235,OpenStreetMap public listing,,1
+BAM-0201,Ndamukong Street,Nkwen,road,5.9695,10.163,2.1 km urban connector road,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0202,Road to Bafut,Bamenda,road,5.9924605,10.1850606,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/115106988,OpenStreetMap public listing,,1
+BAM-0203,Towards Foncha street,Bamenda,road,5.9926212,10.1728862,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/115106989,OpenStreetMap public listing,,1
+BAM-0204,Munwitingoro Street,Bamenda,road,5.9670635,10.1462767,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/163009672,OpenStreetMap public listing,,1
+BAM-0205,Bamenda City Main Market,Bamenda,market,5.9538261,10.1509023,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/163214645,OpenStreetMap public listing,,1
+BAM-0206,Nyiamgoh Street,Bamenda,road,5.9715519,10.1439046,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/163240494,OpenStreetMap public listing,,1
+BAM-0207,Rue Tangwani,Bamenda,road,5.9716733,10.1501481,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/163240505,OpenStreetMap public listing,,1
+BAM-0208,Council Street,Bamenda,road,5.9750631,10.1382213,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/163248071,OpenStreetMap public listing,,1
+BAM-0209,Nurses Quarter,Bamenda,road,5.9581266,10.1438453,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/163248072,OpenStreetMap public listing,,1
+BAM-0210,Délégation MINEPAT,Bamenda,public_institution,5.9499708,10.1666979,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/279093479,OpenStreetMap public listing,,1
+BAM-0211,La Baleine Snack Bar,Bamenda,business,5.9598574,10.1510751,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/280728163,OpenStreetMap public listing,,1
+BAM-0212,Church Center,Bamenda,road,5.9657572,10.1531794,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/284507666,OpenStreetMap public listing,,1
+BAM-0213,Mbengwi Road,Bamenda,road,5.9645198,10.1115022,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/303172214,OpenStreetMap public listing,,1
+BAM-0214,New Access Road,Up Station / Nkwen,road,5.956,10.16,6.5 km bypass/access corridor,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0215,Airport Road,Bamenda,road,6.0207787,10.1242756,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/312618059,OpenStreetMap public listing,,1
+BAM-0216,Banja Street,Bamenda,road,5.963248,10.1726336,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/321919191,OpenStreetMap public listing,,1
+BAM-0217,Nacho Street,Bamenda,road,5.9455069,10.1490706,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/322709435,OpenStreetMap public listing,,1
+BAM-0218,Alakuma Street,Bamenda,road,5.9622197,10.1287723,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/322709448,OpenStreetMap public listing,,1
+BAM-0219,Buea Bamenda Street,Bamenda,road,5.9484643,10.1484085,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/322709546,OpenStreetMap public listing,,1
+BAM-0220,Wangla Street,Bamenda,road,5.973768,10.1400255,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/322727534,OpenStreetMap public listing,,1
+BAM-0221,Rue Mulang,Bamenda,road,5.9721971,10.1520664,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/322727551,OpenStreetMap public listing,,1
+BAM-0222,New Layout Mbinfibieh,Bamenda,road,5.9704394,10.1222424,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/322727564,OpenStreetMap public listing,,1
+BAM-0223,Mekwebu Street,Bamenda,road,5.9787781,10.1250194,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/322727565,OpenStreetMap public listing,,1
+BAM-0224,Musang Street,Bamenda,road,5.9680619,10.1460125,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/322727566,OpenStreetMap public listing,,1
+BAM-0225,Alabukam Street,Bamenda,road,5.9751075,10.1209873,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/322727598,OpenStreetMap public listing,,1
+BAM-0226,PCC Ntamulung,Bamenda,church,5.9588588,10.1593004,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/401949492,OpenStreetMap public listing,,1
+BAM-0227,Central Mosque,Bamenda,church,5.9562496,10.1568503,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/401949917,OpenStreetMap public listing,,1
+BAM-0228,Musang Baptist Church,Bamenda,church,5.968077,10.1473394,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/401949918,OpenStreetMap public listing,,1
+BAM-0229,Longla Comprehensive College,Bamenda,school,5.970804,10.1465774,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/401951706,OpenStreetMap public listing,,1
+BAM-0230,Mankon Palace,Bamenda,landmark,6.0027764,10.1043212,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/401973528,OpenStreetMap public listing,,1
+BAM-0231,Our Lady Queen of Peace,Bamenda,church,5.9396735,10.1393899,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/401975243,OpenStreetMap public listing,,1
+BAM-0232,National Polytechnic Bamenda,Bamenda,school,6.008045,10.2170954,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/403265413,OpenStreetMap public listing,,1
+BAM-0233,Bamenda food market,Bamenda,market,5.9576644,10.1475504,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/403273772,OpenStreetMap public listing,,1
+BAM-0234,Bamenda III Townhall,Bamenda,public_institution,5.9801289,10.1894796,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/403278278,OpenStreetMap public listing,,1
+BAM-0235,St Michael's Parish,Bamenda,church,5.9950659,10.1955124,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/403281966,OpenStreetMap public listing,,1
+BAM-0236,GBHS Bamenda,Bamenda,school,5.9691594,10.15725,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/426128758,OpenStreetMap public listing,,1
+BAM-0237,Ngomgham Street,Bamenda,road,5.9813152,10.1356054,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/426138922,OpenStreetMap public listing,,1
+BAM-0238,Bamenda Urban Council,Bamenda,public_institution,5.9735599,10.1364346,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/426138924,OpenStreetMap public listing,,1
+BAM-0239,Sacred Heart College Mankon,Mankon,school,5.9731,10.1258,Prominent Catholic boys' boarding college,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0240,Ayaba Street,Bamenda,road,5.9522932,10.1554154,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/426299790,OpenStreetMap public listing,,1
+BAM-0241,Cameroun Baptist Convention,Bamenda,landmark,5.9594957,10.1664093,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/426299793,OpenStreetMap public listing,,1
+BAM-0242,PCC Azire,Bamenda,church,5.9505251,10.1460102,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/426545617,OpenStreetMap public listing,,1
+BAM-0243,Presbyterian Secondary School,Bamenda,school,5.9445365,10.1451004,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/426553454,OpenStreetMap public listing,,1
+BAM-0244,Nacho Bilingual Comprehensive High School,Bamenda,school,5.9423871,10.1501858,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/426553455,OpenStreetMap public listing,,1
+BAM-0245,Nangah Street,Bamenda,road,5.9393832,10.1408386,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/426553456,OpenStreetMap public listing,,1
+BAM-0246,Bali Park Street,Bamenda,road,5.9441199,10.1359886,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/426553457,OpenStreetMap public listing,,1
+BAM-0247,Ntaturu Street,Bamenda,road,5.9521457,10.1294716,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/426553458,OpenStreetMap public listing,,1
+BAM-0248,Chinde Street,Bamenda,road,5.9586911,10.1294624,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/426553459,OpenStreetMap public listing,,1
+BAM-0249,Akohkikang Street,Bamenda,road,5.9642217,10.1258149,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/426553461,OpenStreetMap public listing,,1
+BAM-0250,Nchoubu Street,Bamenda,road,5.9706275,10.1276006,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/426553462,OpenStreetMap public listing,,1
+BAM-0251,Taniform University Bamenda,Bamenda,school,5.9823191,10.2001801,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/433068150,OpenStreetMap public listing,,1
+BAM-0252,PC Ngomgham,Bamenda,church,5.974248,10.1291737,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/435928429,OpenStreetMap public listing,,1
+BAM-0253,Nkwen Market,Bamenda,market,5.961388,10.1690991,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/436071427,OpenStreetMap public listing,,1
+BAM-0254,Mondial Hotel,Bamenda,business,5.9560069,10.160806,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/448093918,OpenStreetMap public listing,,1
+BAM-0255,CRTV,Bamenda,landmark,5.9502934,10.1672594,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/448096982,OpenStreetMap public listing,,1
+BAM-0256,Court of Appeal,Bamenda,landmark,5.9495272,10.1674998,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/448100447,OpenStreetMap public listing,,1
+BAM-0257,Oilibya,Bamenda,business,5.9622193,10.1680385,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/448102810,OpenStreetMap public listing,,1
+BAM-0258,Total Nkwen,Bamenda,business,5.9628371,10.1681274,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/448106800,OpenStreetMap public listing,,1
+BAM-0259,Bonjour,Bamenda,landmark,5.9627629,10.1680659,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/448106802,OpenStreetMap public listing,,1
+BAM-0260,Congelcam,Bamenda,landmark,5.9626746,10.1679301,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/448106803,OpenStreetMap public listing,,1
+BAM-0261,Top Star Hôtel,Bamenda,business,5.9637323,10.1629796,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/448106806,OpenStreetMap public listing,,1
+BAM-0262,Quifeurou,Bamenda,landmark,5.9584566,10.1582619,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/448107945,OpenStreetMap public listing,,1
+BAM-0263,Mansfield Plaza Hôtel,Bamenda,business,5.9569482,10.1586464,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/448108868,OpenStreetMap public listing,,1
+BAM-0264,Hôtel Ayaba,Bamenda,business,5.9513883,10.1585223,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/448112904,OpenStreetMap public listing,,1
+BAM-0265,Jubilee Gospel Centre,Bamenda,church,5.9523951,10.1594563,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/448112912,OpenStreetMap public listing,,1
+BAM-0266,Saint Joseph's Cathedral,Bamenda,church,5.9477247,10.1566214,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/448115898,OpenStreetMap public listing,,1
+BAM-0267,BICEC,Bamenda,business,5.9576745,10.1513672,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/448120735,OpenStreetMap public listing,,1
+BAM-0268,COGENI,Bamenda,landmark,5.9570768,10.1511286,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/448133845,OpenStreetMap public listing,,1
+BAM-0269,Camoco,Bamenda,business,5.9323179,10.1582035,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/449511749,OpenStreetMap public listing,,1
+BAM-0270,All Saints Parish Bayelle,Bamenda,church,5.9644146,10.1705229,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/449522140,OpenStreetMap public listing,,1
+BAM-0271,Presbyterian Secondary School Nkwen,Bamenda,school,5.9964378,10.1613175,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/452710594,OpenStreetMap public listing,,1
+BAM-0272,Gratitude Bilingaul Nursery and Primary School,Bamenda,school,5.9818765,10.1776866,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/474828799,OpenStreetMap public listing,,1
+BAM-0273,St Louis University Institute of Health and Biomedical Sciences,Bamenda,university,5.9814898,10.1789343,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/479474890,OpenStreetMap public listing,,1
+BAM-0274,Bamenda-Mamfe,Bamenda,road,5.9491078,10.1469383,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/607087795,OpenStreetMap public listing,,1
+BAM-0275,Bamenda Polyclinic,Bamenda,hospital,5.9459002,10.1393678,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/786152738,OpenStreetMap public listing,,1
+BAM-0276,United Nations Common Office,Bamenda,landmark,5.9554264,10.1761899,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/901610177,OpenStreetMap public listing,,1
+BAM-0277,Upstation,Bamenda,neighborhood,5.9476115,10.1734268,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/905731922,OpenStreetMap public listing,,1
+BAM-0278,Jua Hotel,Bamenda,business,5.9553337,10.1684594,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/1359306760,OpenStreetMap public listing,,1
+BAM-0279,Skyline,Bamenda,business,5.9491542,10.1631715,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/way/1494360766,OpenStreetMap public listing,,1
+BAM-0280,Full Gospel Mission,Bamenda,church,5.9905859,10.184505,Imported from OpenStreetMap; identity and safe pickup point still require local review.,name_verified,https://www.openstreetmap.org/relation/6045268,OpenStreetMap public listing,,1
+BAM-0281,Old Town,Old Town,neighborhood,5.9635,10.152,Historic neighborhood with strong Muslim community and central mosque,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0282,Azire,Azire,neighborhood,5.9618,10.139,Home to Azire Cooperative Credit Union and residential compounds,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0283,Mile 90,Mile 90,neighborhood,5.9742,10.1365,"Major transit hub connecting Bafut, Wum, and Batibo routes",name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0284,Nkwen (Mile 2 - Mile 4),Nkwen,neighborhood,5.972,10.172,Fast-growing corridor along the Ring Road toward Bambili,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0285,Bayelle,Bayelle,neighborhood,5.9735,10.165,Notable for Bayelle Catholic Church and residential streets,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0286,Ndobo / Mile 7 Nkwen,Mile 7 Nkwen,neighborhood,6.001,10.201,Student housing and technical university corridor,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0287,Bambili,Bambili,neighborhood,6.0125,10.2581,University of Bamenda hub; dense student hostels and commercial strip,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0288,Sonac Street,Commercial Avenue,road,5.9615,10.1475,Connects toward Food Market and Main Market,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0289,Savana Street,Commercial Avenue,road,5.962,10.1488,Parallel commercial street near Main Market,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0290,St. Paul's Road,Nkwen,road,5.9712,10.166,1.3 km road serving St. Paul's area in Nkwen,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0291,Road to Bafut (Mankon-Bafut Axis),Mile 90 / Mankon,road,5.978,10.134,5.5 km urban stretch leading north toward Bafut,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0292,Military Hospital Up Station,Up Station,hospital,5.951,10.1518,Historic military medical facility in Up Station,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0293,Nkwen Baptist Health Centre,Nkwen,hospital,5.9728,10.1715,CBC Health Services clinic in Nkwen,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0294,Mbingo / St. Mary Soledad Hospital (Nkwen),Nkwen,hospital,5.979,10.178,Major faith-based hospital facility,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0295,City Chemist Pharmacy,City Chemist,hospital,5.9612,10.1495,Iconic landmark pharmacy at City Chemist Roundabout,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0296,University of Bamenda (UBa),Bambili,school,6.0125,10.2581,Main public university serving the Northwest Region,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0297,National Polytechnic University Institute (NPUI),Mile 7 Nkwen,school,6.0012,10.2015,Major private higher education institute,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0298,Bamenda University of Science and Technology (BUST),Nkwen,school,5.9775,10.1755,Private university operational since 1998,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0299,GBHS Bamenda (Up Station),Up Station,school,5.9488,10.1552,Government Bilingual High School,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0300,Our Lady of Lourdes College Mankon,Mankon,school,5.9665,10.1302,Prominent Catholic girls' boarding college,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0301,PS Ntamulung (Presbyterian School),Ntamulung,school,5.9652,10.1418,Historic primary school in Ntamulung,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0302,Government Primary School Old Town,Old Town,school,5.9638,10.1515,Well-known historic government primary school,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0303,St. Joseph's Metropolitan Cathedral,Big Mankon,church,5.9702,10.1325,Seat of the Roman Catholic Archdiocese of Bamenda,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0304,Bayelle Catholic Church,Bayelle,church,5.9738,10.1652,Popular Catholic church notable for its adjacent cemetery,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0305,Presbyterian Church (PC) Ntamulung,Ntamulung,church,5.9645,10.1412,Historic PCC congregation with bell tower and hall,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0306,Cameroon Baptist Convention (CBC) Church Center Nkwen,Nkwen,church,5.9705,10.167,CBC administrative and worship center,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0307,Full Gospel Mission Bamenda,Nkwen,church,5.969,10.1645,Major Pentecostal congregation,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0308,Bamenda Central Mosque (Old Town),Old Town,church,5.9632,10.1528,Primary mosque serving Old Town's Muslim community,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0309,Commercial Avenue Roundabout,Commercial Avenue,junction,5.9597,10.1459,Central transit and dispatch landmark,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0310,City Chemist Roundabout,City Chemist,junction,5.9612,10.1495,Core downtown junction and motorcycle pickup hub,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0311,Mile 2 Junction (Nkwen Park),Mile 2 Nkwen,transport_park,5.9682,10.1688,Key intercity park and dispatch hub,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0312,Mile 4 Nkwen Junction,Mile 4 Nkwen,junction,5.9805,10.1812,Major transit junction in Bamenda III,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0313,Mile 1 Junction Up Station,Up Station,junction,5.9525,10.151,Gateway junction at the top of Station Hill,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0314,Governor's Junction Up Station,Up Station,public_institution,5.9501,10.1539,Near Northwest Regional Governor's Office,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0315,Bamenda Main Market / Food Market,Food Market,market,5.9634,10.1481,Primary retail and food market in Bamenda,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0316,Ayaba Hotel,Up Station,hospital,5.9522,10.1528,Iconic hillside hotel overlooking the city,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0317,Mankon Fon's Palace,Mankon,landmark,5.9845,10.1211,Traditional palace and museum,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0318,Bafut / Mile 90 Motor Park,Mile 90,transport_park,5.9742,10.1365,Intercity transport hub,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1
+BAM-0319,NTACCUL (Up Station),Up Station,business,5.9508,10.1532,Ntarinkon Cooperative Credit Union HQ building / landmark,name_verified,User-supplied bamenda_geospatial_dataset.csv,Supplied geospatial dataset,,1

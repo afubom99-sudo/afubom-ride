@@ -1,0 +1,749 @@
+query_id,query,expected_landmark_id,pickup_landmark_id,destination_landmark_id,intent,language,neighborhood,directional_relation,expected_action,group_id,example_type,synthetic
+Q1494,I want go Bamenda Handicraft Cooperative Shop,BAM-0125,,BAM-0125,destination,english,Bamenda,at,suggest_landmark,G-BAM-0125,destination,true
+Q1495,Go to Bamenda Handicraft Cooperative Shop,BAM-0125,,BAM-0125,destination,english,Bamenda,at,suggest_landmark,G-BAM-0125,destination,true
+Q1496,Drop me for Bamenda Handicraft Cooperative Shop,BAM-0125,,BAM-0125,destination,english,Bamenda,at,suggest_landmark,G-BAM-0125,destination,true
+Q1486,I dey for Bamenda Handicraft Cooperative Shop,BAM-0125,BAM-0125,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0125,pickup,true
+Q1487,Come pick me for Bamenda Handicraft Cooperative Shop,BAM-0125,BAM-0125,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0125,pickup,true
+Q1491,Pick me up at Bamenda Handicraft Cooperative Shop,BAM-0125,BAM-0125,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0125,pickup,true
+Q1493,Drop me at Bamenda Handicraft Cooperative Shop,BAM-0125,,BAM-0125,destination,english,Bamenda,at,suggest_landmark,G-BAM-0125,destination,true
+Q1488,Come carry me for Bamenda Handicraft Cooperative Shop,BAM-0125,BAM-0125,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0125,pickup,true
+Q1490,I dey near Bamenda Handicraft Cooperative Shop,BAM-0125,BAM-0125,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0125,pickup,true
+Q1492,Take me to Bamenda Handicraft Cooperative Shop,BAM-0125,,BAM-0125,destination,english,Bamenda,at,suggest_landmark,G-BAM-0125,destination,true
+Q1489,My pickup is at Bamenda Handicraft Cooperative Shop,BAM-0125,BAM-0125,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0125,pickup,true
+Q2856,Take me to Akohkikang Street,BAM-0249,,BAM-0249,destination,english,Bamenda,at,suggest_landmark,G-BAM-0249,destination,true
+Q2858,I want go Akohkikang Street,BAM-0249,,BAM-0249,destination,english,Bamenda,at,suggest_landmark,G-BAM-0249,destination,true
+Q2855,Pick me up at Akohkikang Street,BAM-0249,BAM-0249,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0249,pickup,true
+Q2853,My pickup is at Akohkikang Street,BAM-0249,BAM-0249,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0249,pickup,true
+Q2852,Come carry me for Akohkikang Street,BAM-0249,BAM-0249,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0249,pickup,true
+Q2851,Come pick me for Akohkikang Street,BAM-0249,BAM-0249,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0249,pickup,true
+Q2860,Drop me for Akohkikang Street,BAM-0249,,BAM-0249,destination,english,Bamenda,at,suggest_landmark,G-BAM-0249,destination,true
+Q2850,I dey for Akohkikang Street,BAM-0249,BAM-0249,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0249,pickup,true
+Q2854,I dey near Akohkikang Street,BAM-0249,BAM-0249,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0249,pickup,true
+Q2859,Go to Akohkikang Street,BAM-0249,,BAM-0249,destination,english,Bamenda,at,suggest_landmark,G-BAM-0249,destination,true
+Q2857,Drop me at Akohkikang Street,BAM-0249,,BAM-0249,destination,english,Bamenda,at,suggest_landmark,G-BAM-0249,destination,true
+Q2946,I want go Oilibya,BAM-0257,,BAM-0257,destination,english,Bamenda,at,suggest_landmark,G-BAM-0257,destination,true
+Q2938,I dey for Oilibya,BAM-0257,BAM-0257,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0257,pickup,true
+Q2941,My pickup is at Oilibya,BAM-0257,BAM-0257,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0257,pickup,true
+Q2948,Drop me for Oilibya,BAM-0257,,BAM-0257,destination,english,Bamenda,at,suggest_landmark,G-BAM-0257,destination,true
+Q2945,Drop me at Oilibya,BAM-0257,,BAM-0257,destination,english,Bamenda,at,suggest_landmark,G-BAM-0257,destination,true
+Q2944,Take me to Oilibya,BAM-0257,,BAM-0257,destination,english,Bamenda,at,suggest_landmark,G-BAM-0257,destination,true
+Q2947,Go to Oilibya,BAM-0257,,BAM-0257,destination,english,Bamenda,at,suggest_landmark,G-BAM-0257,destination,true
+Q2942,I dey near Oilibya,BAM-0257,BAM-0257,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0257,pickup,true
+Q2939,Come pick me for Oilibya,BAM-0257,BAM-0257,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0257,pickup,true
+Q2943,Pick me up at Oilibya,BAM-0257,BAM-0257,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0257,pickup,true
+Q2940,Come carry me for Oilibya,BAM-0257,BAM-0257,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0257,pickup,true
+Q1960,Come pick me for Metropole Restaurant,BAM-0168,BAM-0168,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0168,pickup,true
+Q1962,My pickup is at Metropole Restaurant,BAM-0168,BAM-0168,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0168,pickup,true
+Q1965,Take me to Metropole Restaurant,BAM-0168,,BAM-0168,destination,english,Bamenda,at,suggest_landmark,G-BAM-0168,destination,true
+Q1968,Go to Metropole Restaurant,BAM-0168,,BAM-0168,destination,english,Bamenda,at,suggest_landmark,G-BAM-0168,destination,true
+Q1969,Drop me for Metropole Restaurant,BAM-0168,,BAM-0168,destination,english,Bamenda,at,suggest_landmark,G-BAM-0168,destination,true
+Q1959,I dey for Metropole Restaurant,BAM-0168,BAM-0168,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0168,pickup,true
+Q1963,I dey near Metropole Restaurant,BAM-0168,BAM-0168,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0168,pickup,true
+Q1966,Drop me at Metropole Restaurant,BAM-0168,,BAM-0168,destination,english,Bamenda,at,suggest_landmark,G-BAM-0168,destination,true
+Q1967,I want go Metropole Restaurant,BAM-0168,,BAM-0168,destination,english,Bamenda,at,suggest_landmark,G-BAM-0168,destination,true
+Q1961,Come carry me for Metropole Restaurant,BAM-0168,BAM-0168,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0168,pickup,true
+Q1964,Pick me up at Metropole Restaurant,BAM-0168,BAM-0168,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0168,pickup,true
+Q0898,Take me to Hausa Quarter,BAM-0071,,BAM-0071,destination,english,Bamenda,at,suggest_landmark,G-BAM-0071,destination,true
+Q0896,I dey near Hausa Quarter,BAM-0071,BAM-0071,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0071,pickup,true
+Q0893,Come pick me for Hausa Quarter,BAM-0071,BAM-0071,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0071,pickup,true
+Q0902,Drop me for Hausa Quarter,BAM-0071,,BAM-0071,destination,english,Bamenda,at,suggest_landmark,G-BAM-0071,destination,true
+Q0892,I dey for Hausa Quarter,BAM-0071,BAM-0071,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0071,pickup,true
+Q0901,Go to Hausa Quarter,BAM-0071,,BAM-0071,destination,english,Bamenda,at,suggest_landmark,G-BAM-0071,destination,true
+Q0899,Drop me at Hausa Quarter,BAM-0071,,BAM-0071,destination,english,Bamenda,at,suggest_landmark,G-BAM-0071,destination,true
+Q0897,Pick me up at Hausa Quarter,BAM-0071,BAM-0071,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0071,pickup,true
+Q0894,Come carry me for Hausa Quarter,BAM-0071,BAM-0071,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0071,pickup,true
+Q0895,My pickup is at Hausa Quarter,BAM-0071,BAM-0071,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0071,pickup,true
+Q0900,I want go Hausa Quarter,BAM-0071,,BAM-0071,destination,english,Bamenda,at,suggest_landmark,G-BAM-0071,destination,true
+Q1175,I want go Cantre Street,BAM-0096,,BAM-0096,destination,english,Bamenda,at,suggest_landmark,G-BAM-0096,destination,true
+Q1167,I dey for Cantre Street,BAM-0096,BAM-0096,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0096,pickup,true
+Q1176,Go to Cantre Street,BAM-0096,,BAM-0096,destination,english,Bamenda,at,suggest_landmark,G-BAM-0096,destination,true
+Q1169,Come carry me for Cantre Street,BAM-0096,BAM-0096,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0096,pickup,true
+Q1173,Take me to Cantre Street,BAM-0096,,BAM-0096,destination,english,Bamenda,at,suggest_landmark,G-BAM-0096,destination,true
+Q1177,Drop me for Cantre Street,BAM-0096,,BAM-0096,destination,english,Bamenda,at,suggest_landmark,G-BAM-0096,destination,true
+Q1172,Pick me up at Cantre Street,BAM-0096,BAM-0096,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0096,pickup,true
+Q1174,Drop me at Cantre Street,BAM-0096,,BAM-0096,destination,english,Bamenda,at,suggest_landmark,G-BAM-0096,destination,true
+Q1170,My pickup is at Cantre Street,BAM-0096,BAM-0096,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0096,pickup,true
+Q1168,Come pick me for Cantre Street,BAM-0096,BAM-0096,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0096,pickup,true
+Q1171,I dey near Cantre Street,BAM-0096,BAM-0096,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0096,pickup,true
+Q2436,I dey near La Baleine Snack Bar,BAM-0211,BAM-0211,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0211,pickup,true
+Q2435,My pickup is at La Baleine Snack Bar,BAM-0211,BAM-0211,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0211,pickup,true
+Q2441,Go to La Baleine Snack Bar,BAM-0211,,BAM-0211,destination,english,Bamenda,at,suggest_landmark,G-BAM-0211,destination,true
+Q2434,Come carry me for La Baleine Snack Bar,BAM-0211,BAM-0211,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0211,pickup,true
+Q2433,Come pick me for La Baleine Snack Bar,BAM-0211,BAM-0211,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0211,pickup,true
+Q2438,Take me to La Baleine Snack Bar,BAM-0211,,BAM-0211,destination,english,Bamenda,at,suggest_landmark,G-BAM-0211,destination,true
+Q2442,Drop me for La Baleine Snack Bar,BAM-0211,,BAM-0211,destination,english,Bamenda,at,suggest_landmark,G-BAM-0211,destination,true
+Q2440,I want go La Baleine Snack Bar,BAM-0211,,BAM-0211,destination,english,Bamenda,at,suggest_landmark,G-BAM-0211,destination,true
+Q2432,I dey for La Baleine Snack Bar,BAM-0211,BAM-0211,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0211,pickup,true
+Q2437,Pick me up at La Baleine Snack Bar,BAM-0211,BAM-0211,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0211,pickup,true
+Q2439,Drop me at La Baleine Snack Bar,BAM-0211,,BAM-0211,destination,english,Bamenda,at,suggest_landmark,G-BAM-0211,destination,true
+Q2635,Pick me up at Longla Comprehensive College,BAM-0229,BAM-0229,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0229,pickup,true
+Q2640,Drop me for Longla Comprehensive College,BAM-0229,,BAM-0229,destination,english,Bamenda,at,suggest_landmark,G-BAM-0229,destination,true
+Q2639,Go to Longla Comprehensive College,BAM-0229,,BAM-0229,destination,english,Bamenda,at,suggest_landmark,G-BAM-0229,destination,true
+Q2638,I want go Longla Comprehensive College,BAM-0229,,BAM-0229,destination,english,Bamenda,at,suggest_landmark,G-BAM-0229,destination,true
+Q2633,My pickup is at Longla Comprehensive College,BAM-0229,BAM-0229,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0229,pickup,true
+Q2634,I dey near Longla Comprehensive College,BAM-0229,BAM-0229,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0229,pickup,true
+Q2632,Come carry me for Longla Comprehensive College,BAM-0229,BAM-0229,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0229,pickup,true
+Q2630,I dey for Longla Comprehensive College,BAM-0229,BAM-0229,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0229,pickup,true
+Q2636,Take me to Longla Comprehensive College,BAM-0229,,BAM-0229,destination,english,Bamenda,at,suggest_landmark,G-BAM-0229,destination,true
+Q2631,Come pick me for Longla Comprehensive College,BAM-0229,BAM-0229,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0229,pickup,true
+Q2637,Drop me at Longla Comprehensive College,BAM-0229,,BAM-0229,destination,english,Bamenda,at,suggest_landmark,G-BAM-0229,destination,true
+Q1570,Drop me at Presbitarian Church Musang,BAM-0132,,BAM-0132,destination,english,Bamenda,at,suggest_landmark,G-BAM-0132,destination,true
+Q1573,Drop me for Presbitarian Church Musang,BAM-0132,,BAM-0132,destination,english,Bamenda,at,suggest_landmark,G-BAM-0132,destination,true
+Q1566,My pickup is at Presbitarian Church Musang,BAM-0132,BAM-0132,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0132,pickup,true
+Q1571,I want go Presbitarian Church Musang,BAM-0132,,BAM-0132,destination,english,Bamenda,at,suggest_landmark,G-BAM-0132,destination,true
+Q1565,Come carry me for Presbitarian Church Musang,BAM-0132,BAM-0132,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0132,pickup,true
+Q1563,I dey for Presbitarian Church Musang,BAM-0132,BAM-0132,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0132,pickup,true
+Q1568,Pick me up at Presbitarian Church Musang,BAM-0132,BAM-0132,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0132,pickup,true
+Q1569,Take me to Presbitarian Church Musang,BAM-0132,,BAM-0132,destination,english,Bamenda,at,suggest_landmark,G-BAM-0132,destination,true
+Q1564,Come pick me for Presbitarian Church Musang,BAM-0132,BAM-0132,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0132,pickup,true
+Q1567,I dey near Presbitarian Church Musang,BAM-0132,BAM-0132,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0132,pickup,true
+Q1572,Go to Presbitarian Church Musang,BAM-0132,,BAM-0132,destination,english,Bamenda,at,suggest_landmark,G-BAM-0132,destination,true
+Q0090,Come pick me for Laliga M4,BAM-0004,BAM-0004,,pickup,pidgin,Mile 4,at,suggest_landmark,G-BAM-0004,pickup,true
+Q0069,Come carry me for Laliga Mile 4,BAM-0004,BAM-0004,,pickup,pidgin,Mile 4,at,suggest_landmark,G-BAM-0004,pickup,true
+Q0082,I dey near La Liga Mile 4,BAM-0004,BAM-0004,,pickup,pidgin,Mile 4,near,suggest_landmark,G-BAM-0004,pickup,true
+Q0091,Come carry me for Laliga M4,BAM-0004,BAM-0004,,pickup,pidgin,Mile 4,at,suggest_landmark,G-BAM-0004,pickup,true
+Q0075,I want go Laliga Mile 4,BAM-0004,,BAM-0004,destination,english,Mile 4,at,suggest_landmark,G-BAM-0004,destination,true
+Q0072,Pick me up at Laliga Mile 4,BAM-0004,BAM-0004,,pickup,english,Mile 4,at,suggest_landmark,G-BAM-0004,pickup,true
+Q0089,I dey for Laliga M4,BAM-0004,BAM-0004,,pickup,pidgin,Mile 4,at,suggest_landmark,G-BAM-0004,pickup,true
+Q0080,Come carry me for La Liga Mile 4,BAM-0004,BAM-0004,,pickup,pidgin,Mile 4,at,suggest_landmark,G-BAM-0004,pickup,true
+Q0093,I dey near Laliga M4,BAM-0004,BAM-0004,,pickup,pidgin,Mile 4,near,suggest_landmark,G-BAM-0004,pickup,true
+Q0086,I want go La Liga Mile 4,BAM-0004,,BAM-0004,destination,english,Mile 4,at,suggest_landmark,G-BAM-0004,destination,true
+Q0077,Drop me for Laliga Mile 4,BAM-0004,,BAM-0004,destination,english,Mile 4,at,suggest_landmark,G-BAM-0004,destination,true
+Q0085,Drop me at La Liga Mile 4,BAM-0004,,BAM-0004,destination,english,Mile 4,at,suggest_landmark,G-BAM-0004,destination,true
+Q0095,Take me to Laliga M4,BAM-0004,,BAM-0004,destination,english,Mile 4,at,suggest_landmark,G-BAM-0004,destination,true
+Q0097,I want go Laliga M4,BAM-0004,,BAM-0004,destination,english,Mile 4,at,suggest_landmark,G-BAM-0004,destination,true
+Q0087,Go to La Liga Mile 4,BAM-0004,,BAM-0004,destination,english,Mile 4,at,suggest_landmark,G-BAM-0004,destination,true
+Q0083,Pick me up at La Liga Mile 4,BAM-0004,BAM-0004,,pickup,english,Mile 4,at,suggest_landmark,G-BAM-0004,pickup,true
+Q0084,Take me to La Liga Mile 4,BAM-0004,,BAM-0004,destination,english,Mile 4,at,suggest_landmark,G-BAM-0004,destination,true
+Q0098,Go to Laliga M4,BAM-0004,,BAM-0004,destination,english,Mile 4,at,suggest_landmark,G-BAM-0004,destination,true
+Q0067,I dey for Laliga Mile 4,BAM-0004,BAM-0004,,pickup,pidgin,Mile 4,at,suggest_landmark,G-BAM-0004,pickup,true
+Q0076,Go to Laliga Mile 4,BAM-0004,,BAM-0004,destination,english,Mile 4,at,suggest_landmark,G-BAM-0004,destination,true
+Q0078,I dey for La Liga Mile 4,BAM-0004,BAM-0004,,pickup,pidgin,Mile 4,at,suggest_landmark,G-BAM-0004,pickup,true
+Q0071,I dey near Laliga Mile 4,BAM-0004,BAM-0004,,pickup,pidgin,Mile 4,near,suggest_landmark,G-BAM-0004,pickup,true
+Q0099,Drop me for Laliga M4,BAM-0004,,BAM-0004,destination,english,Mile 4,at,suggest_landmark,G-BAM-0004,destination,true
+Q0073,Take me to Laliga Mile 4,BAM-0004,,BAM-0004,destination,english,Mile 4,at,suggest_landmark,G-BAM-0004,destination,true
+Q0096,Drop me at Laliga M4,BAM-0004,,BAM-0004,destination,english,Mile 4,at,suggest_landmark,G-BAM-0004,destination,true
+Q0094,Pick me up at Laliga M4,BAM-0004,BAM-0004,,pickup,english,Mile 4,at,suggest_landmark,G-BAM-0004,pickup,true
+Q0079,Come pick me for La Liga Mile 4,BAM-0004,BAM-0004,,pickup,pidgin,Mile 4,at,suggest_landmark,G-BAM-0004,pickup,true
+Q0092,My pickup is at Laliga M4,BAM-0004,BAM-0004,,pickup,english,Mile 4,at,suggest_landmark,G-BAM-0004,pickup,true
+Q0088,Drop me for La Liga Mile 4,BAM-0004,,BAM-0004,destination,english,Mile 4,at,suggest_landmark,G-BAM-0004,destination,true
+Q0074,Drop me at Laliga Mile 4,BAM-0004,,BAM-0004,destination,english,Mile 4,at,suggest_landmark,G-BAM-0004,destination,true
+Q0068,Come pick me for Laliga Mile 4,BAM-0004,BAM-0004,,pickup,pidgin,Mile 4,at,suggest_landmark,G-BAM-0004,pickup,true
+Q0081,My pickup is at La Liga Mile 4,BAM-0004,BAM-0004,,pickup,english,Mile 4,at,suggest_landmark,G-BAM-0004,pickup,true
+Q0070,My pickup is at Laliga Mile 4,BAM-0004,BAM-0004,,pickup,english,Mile 4,at,suggest_landmark,G-BAM-0004,pickup,true
+Q3481,I dey near Cameroon Baptist Convention (CBC) Church Center Nkwen,BAM-0306,BAM-0306,,pickup,pidgin,Nkwen,near,suggest_landmark,G-BAM-0306,pickup,true
+Q3487,Drop me for Cameroon Baptist Convention (CBC) Church Center Nkwen,BAM-0306,,BAM-0306,destination,english,Nkwen,at,suggest_landmark,G-BAM-0306,destination,true
+Q3477,I dey for Cameroon Baptist Convention (CBC) Church Center Nkwen,BAM-0306,BAM-0306,,pickup,pidgin,Nkwen,at,suggest_landmark,G-BAM-0306,pickup,true
+Q3479,Come carry me for Cameroon Baptist Convention (CBC) Church Center Nkwen,BAM-0306,BAM-0306,,pickup,pidgin,Nkwen,at,suggest_landmark,G-BAM-0306,pickup,true
+Q3484,Drop me at Cameroon Baptist Convention (CBC) Church Center Nkwen,BAM-0306,,BAM-0306,destination,english,Nkwen,at,suggest_landmark,G-BAM-0306,destination,true
+Q3485,I want go Cameroon Baptist Convention (CBC) Church Center Nkwen,BAM-0306,,BAM-0306,destination,english,Nkwen,at,suggest_landmark,G-BAM-0306,destination,true
+Q3483,Take me to Cameroon Baptist Convention (CBC) Church Center Nkwen,BAM-0306,,BAM-0306,destination,english,Nkwen,at,suggest_landmark,G-BAM-0306,destination,true
+Q3486,Go to Cameroon Baptist Convention (CBC) Church Center Nkwen,BAM-0306,,BAM-0306,destination,english,Nkwen,at,suggest_landmark,G-BAM-0306,destination,true
+Q3482,Pick me up at Cameroon Baptist Convention (CBC) Church Center Nkwen,BAM-0306,BAM-0306,,pickup,english,Nkwen,at,suggest_landmark,G-BAM-0306,pickup,true
+Q3480,My pickup is at Cameroon Baptist Convention (CBC) Church Center Nkwen,BAM-0306,BAM-0306,,pickup,english,Nkwen,at,suggest_landmark,G-BAM-0306,pickup,true
+Q3478,Come pick me for Cameroon Baptist Convention (CBC) Church Center Nkwen,BAM-0306,BAM-0306,,pickup,pidgin,Nkwen,at,suggest_landmark,G-BAM-0306,pickup,true
+Q1228,Take me to Longla Street,BAM-0101,,BAM-0101,destination,english,Nkwen,at,suggest_landmark,G-BAM-0101,destination,true
+Q1224,Come carry me for Longla Street,BAM-0101,BAM-0101,,pickup,pidgin,Nkwen,at,suggest_landmark,G-BAM-0101,pickup,true
+Q1230,I want go Longla Street,BAM-0101,,BAM-0101,destination,english,Nkwen,at,suggest_landmark,G-BAM-0101,destination,true
+Q1227,Pick me up at Longla Street,BAM-0101,BAM-0101,,pickup,english,Nkwen,at,suggest_landmark,G-BAM-0101,pickup,true
+Q1229,Drop me at Longla Street,BAM-0101,,BAM-0101,destination,english,Nkwen,at,suggest_landmark,G-BAM-0101,destination,true
+Q1232,Drop me for Longla Street,BAM-0101,,BAM-0101,destination,english,Nkwen,at,suggest_landmark,G-BAM-0101,destination,true
+Q1231,Go to Longla Street,BAM-0101,,BAM-0101,destination,english,Nkwen,at,suggest_landmark,G-BAM-0101,destination,true
+Q1226,I dey near Longla Street,BAM-0101,BAM-0101,,pickup,pidgin,Nkwen,near,suggest_landmark,G-BAM-0101,pickup,true
+Q1223,Come pick me for Longla Street,BAM-0101,BAM-0101,,pickup,pidgin,Nkwen,at,suggest_landmark,G-BAM-0101,pickup,true
+Q1222,I dey for Longla Street,BAM-0101,BAM-0101,,pickup,pidgin,Nkwen,at,suggest_landmark,G-BAM-0101,pickup,true
+Q1225,My pickup is at Longla Street,BAM-0101,BAM-0101,,pickup,english,Nkwen,at,suggest_landmark,G-BAM-0101,pickup,true
+Q3046,Go to Saint Joseph's Cathedral,BAM-0266,,BAM-0266,destination,english,Bamenda,at,suggest_landmark,G-BAM-0266,destination,true
+Q3045,I want go Saint Joseph's Cathedral,BAM-0266,,BAM-0266,destination,english,Bamenda,at,suggest_landmark,G-BAM-0266,destination,true
+Q3039,Come carry me for Saint Joseph's Cathedral,BAM-0266,BAM-0266,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0266,pickup,true
+Q3038,Come pick me for Saint Joseph's Cathedral,BAM-0266,BAM-0266,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0266,pickup,true
+Q3047,Drop me for Saint Joseph's Cathedral,BAM-0266,,BAM-0266,destination,english,Bamenda,at,suggest_landmark,G-BAM-0266,destination,true
+Q3042,Pick me up at Saint Joseph's Cathedral,BAM-0266,BAM-0266,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0266,pickup,true
+Q3040,My pickup is at Saint Joseph's Cathedral,BAM-0266,BAM-0266,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0266,pickup,true
+Q3037,I dey for Saint Joseph's Cathedral,BAM-0266,BAM-0266,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0266,pickup,true
+Q3041,I dey near Saint Joseph's Cathedral,BAM-0266,BAM-0266,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0266,pickup,true
+Q3043,Take me to Saint Joseph's Cathedral,BAM-0266,,BAM-0266,destination,english,Bamenda,at,suggest_landmark,G-BAM-0266,destination,true
+Q3044,Drop me at Saint Joseph's Cathedral,BAM-0266,,BAM-0266,destination,english,Bamenda,at,suggest_landmark,G-BAM-0266,destination,true
+Q3380,Come carry me for National Polytechnic University Institute (NPUI),BAM-0297,BAM-0297,,pickup,pidgin,Mile 7 Nkwen,at,suggest_landmark,G-BAM-0297,pickup,true
+Q3386,I want go National Polytechnic University Institute (NPUI),BAM-0297,,BAM-0297,destination,english,Mile 7 Nkwen,at,suggest_landmark,G-BAM-0297,destination,true
+Q3378,I dey for National Polytechnic University Institute (NPUI),BAM-0297,BAM-0297,,pickup,pidgin,Mile 7 Nkwen,at,suggest_landmark,G-BAM-0297,pickup,true
+Q3384,Take me to National Polytechnic University Institute (NPUI),BAM-0297,,BAM-0297,destination,english,Mile 7 Nkwen,at,suggest_landmark,G-BAM-0297,destination,true
+Q3383,Pick me up at National Polytechnic University Institute (NPUI),BAM-0297,BAM-0297,,pickup,english,Mile 7 Nkwen,at,suggest_landmark,G-BAM-0297,pickup,true
+Q3387,Go to National Polytechnic University Institute (NPUI),BAM-0297,,BAM-0297,destination,english,Mile 7 Nkwen,at,suggest_landmark,G-BAM-0297,destination,true
+Q3382,I dey near National Polytechnic University Institute (NPUI),BAM-0297,BAM-0297,,pickup,pidgin,Mile 7 Nkwen,near,suggest_landmark,G-BAM-0297,pickup,true
+Q3388,Drop me for National Polytechnic University Institute (NPUI),BAM-0297,,BAM-0297,destination,english,Mile 7 Nkwen,at,suggest_landmark,G-BAM-0297,destination,true
+Q3385,Drop me at National Polytechnic University Institute (NPUI),BAM-0297,,BAM-0297,destination,english,Mile 7 Nkwen,at,suggest_landmark,G-BAM-0297,destination,true
+Q3381,My pickup is at National Polytechnic University Institute (NPUI),BAM-0297,BAM-0297,,pickup,english,Mile 7 Nkwen,at,suggest_landmark,G-BAM-0297,pickup,true
+Q3379,Come pick me for National Polytechnic University Institute (NPUI),BAM-0297,BAM-0297,,pickup,pidgin,Mile 7 Nkwen,at,suggest_landmark,G-BAM-0297,pickup,true
+Q0781,Drop me for Mile 8 Mankon,BAM-0060,,BAM-0060,destination,english,Mile 8,at,suggest_landmark,G-BAM-0060,destination,true
+Q0776,Pick me up at Mile 8 Mankon,BAM-0060,BAM-0060,,pickup,english,Mile 8,at,suggest_landmark,G-BAM-0060,pickup,true
+Q0771,I dey for Mile 8 Mankon,BAM-0060,BAM-0060,,pickup,pidgin,Mile 8,at,suggest_landmark,G-BAM-0060,pickup,true
+Q0774,My pickup is at Mile 8 Mankon,BAM-0060,BAM-0060,,pickup,english,Mile 8,at,suggest_landmark,G-BAM-0060,pickup,true
+Q0773,Come carry me for Mile 8 Mankon,BAM-0060,BAM-0060,,pickup,pidgin,Mile 8,at,suggest_landmark,G-BAM-0060,pickup,true
+Q0779,I want go Mile 8 Mankon,BAM-0060,,BAM-0060,destination,english,Mile 8,at,suggest_landmark,G-BAM-0060,destination,true
+Q0777,Take me to Mile 8 Mankon,BAM-0060,,BAM-0060,destination,english,Mile 8,at,suggest_landmark,G-BAM-0060,destination,true
+Q0775,I dey near Mile 8 Mankon,BAM-0060,BAM-0060,,pickup,pidgin,Mile 8,near,suggest_landmark,G-BAM-0060,pickup,true
+Q0772,Come pick me for Mile 8 Mankon,BAM-0060,BAM-0060,,pickup,pidgin,Mile 8,at,suggest_landmark,G-BAM-0060,pickup,true
+Q0780,Go to Mile 8 Mankon,BAM-0060,,BAM-0060,destination,english,Mile 8,at,suggest_landmark,G-BAM-0060,destination,true
+Q0778,Drop me at Mile 8 Mankon,BAM-0060,,BAM-0060,destination,english,Mile 8,at,suggest_landmark,G-BAM-0060,destination,true
+Q0717,Come pick me for Mobile Nkwen,BAM-0055,BAM-0055,,pickup,pidgin,Nkwen,at,suggest_landmark,G-BAM-0055,pickup,true
+Q0725,Go to Mobile Nkwen,BAM-0055,,BAM-0055,destination,english,Nkwen,at,suggest_landmark,G-BAM-0055,destination,true
+Q0716,I dey for Mobile Nkwen,BAM-0055,BAM-0055,,pickup,pidgin,Nkwen,at,suggest_landmark,G-BAM-0055,pickup,true
+Q0721,Pick me up at Mobile Nkwen,BAM-0055,BAM-0055,,pickup,english,Nkwen,at,suggest_landmark,G-BAM-0055,pickup,true
+Q0723,Drop me at Mobile Nkwen,BAM-0055,,BAM-0055,destination,english,Nkwen,at,suggest_landmark,G-BAM-0055,destination,true
+Q0718,Come carry me for Mobile Nkwen,BAM-0055,BAM-0055,,pickup,pidgin,Nkwen,at,suggest_landmark,G-BAM-0055,pickup,true
+Q0726,Drop me for Mobile Nkwen,BAM-0055,,BAM-0055,destination,english,Nkwen,at,suggest_landmark,G-BAM-0055,destination,true
+Q0720,I dey near Mobile Nkwen,BAM-0055,BAM-0055,,pickup,pidgin,Nkwen,near,suggest_landmark,G-BAM-0055,pickup,true
+Q0724,I want go Mobile Nkwen,BAM-0055,,BAM-0055,destination,english,Nkwen,at,suggest_landmark,G-BAM-0055,destination,true
+Q0722,Take me to Mobile Nkwen,BAM-0055,,BAM-0055,destination,english,Nkwen,at,suggest_landmark,G-BAM-0055,destination,true
+Q0719,My pickup is at Mobile Nkwen,BAM-0055,BAM-0055,,pickup,english,Nkwen,at,suggest_landmark,G-BAM-0055,pickup,true
+Q1685,Come pick me for Nangah Junction,BAM-0143,BAM-0143,,pickup,pidgin,Nkwen,at,suggest_landmark,G-BAM-0143,pickup,true
+Q1690,Take me to Nangah Junction,BAM-0143,,BAM-0143,destination,english,Nkwen,at,suggest_landmark,G-BAM-0143,destination,true
+Q1691,Drop me at Nangah Junction,BAM-0143,,BAM-0143,destination,english,Nkwen,at,suggest_landmark,G-BAM-0143,destination,true
+Q1692,I want go Nangah Junction,BAM-0143,,BAM-0143,destination,english,Nkwen,at,suggest_landmark,G-BAM-0143,destination,true
+Q1687,My pickup is at Nangah Junction,BAM-0143,BAM-0143,,pickup,english,Nkwen,at,suggest_landmark,G-BAM-0143,pickup,true
+Q1688,I dey near Nangah Junction,BAM-0143,BAM-0143,,pickup,pidgin,Nkwen,near,suggest_landmark,G-BAM-0143,pickup,true
+Q1689,Pick me up at Nangah Junction,BAM-0143,BAM-0143,,pickup,english,Nkwen,at,suggest_landmark,G-BAM-0143,pickup,true
+Q1693,Go to Nangah Junction,BAM-0143,,BAM-0143,destination,english,Nkwen,at,suggest_landmark,G-BAM-0143,destination,true
+Q1694,Drop me for Nangah Junction,BAM-0143,,BAM-0143,destination,english,Nkwen,at,suggest_landmark,G-BAM-0143,destination,true
+Q1684,I dey for Nangah Junction,BAM-0143,BAM-0143,,pickup,pidgin,Nkwen,at,suggest_landmark,G-BAM-0143,pickup,true
+Q1686,Come carry me for Nangah Junction,BAM-0143,BAM-0143,,pickup,pidgin,Nkwen,at,suggest_landmark,G-BAM-0143,pickup,true
+Q0393,Drop me at Rendezvous Junction,BAM-0027,,BAM-0027,destination,english,Bamenda,at,suggest_landmark,G-BAM-0027,destination,true
+Q0396,Drop me for Rendezvous Junction,BAM-0027,,BAM-0027,destination,english,Bamenda,at,suggest_landmark,G-BAM-0027,destination,true
+Q0388,Come carry me for Rendezvous Junction,BAM-0027,BAM-0027,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0027,pickup,true
+Q0392,Take me to Rendezvous Junction,BAM-0027,,BAM-0027,destination,english,Bamenda,at,suggest_landmark,G-BAM-0027,destination,true
+Q0390,I dey near Rendezvous Junction,BAM-0027,BAM-0027,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0027,pickup,true
+Q0395,Go to Rendezvous Junction,BAM-0027,,BAM-0027,destination,english,Bamenda,at,suggest_landmark,G-BAM-0027,destination,true
+Q0387,Come pick me for Rendezvous Junction,BAM-0027,BAM-0027,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0027,pickup,true
+Q0389,My pickup is at Rendezvous Junction,BAM-0027,BAM-0027,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0027,pickup,true
+Q0391,Pick me up at Rendezvous Junction,BAM-0027,BAM-0027,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0027,pickup,true
+Q0394,I want go Rendezvous Junction,BAM-0027,,BAM-0027,destination,english,Bamenda,at,suggest_landmark,G-BAM-0027,destination,true
+Q0386,I dey for Rendezvous Junction,BAM-0027,BAM-0027,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0027,pickup,true
+Q1788,Pick me up at Ambit Hotel,BAM-0152,BAM-0152,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0152,pickup,true
+Q1783,I dey for Ambit Hotel,BAM-0152,BAM-0152,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0152,pickup,true
+Q1793,Drop me for Ambit Hotel,BAM-0152,,BAM-0152,destination,english,Bamenda,at,suggest_landmark,G-BAM-0152,destination,true
+Q1791,I want go Ambit Hotel,BAM-0152,,BAM-0152,destination,english,Bamenda,at,suggest_landmark,G-BAM-0152,destination,true
+Q1789,Take me to Ambit Hotel,BAM-0152,,BAM-0152,destination,english,Bamenda,at,suggest_landmark,G-BAM-0152,destination,true
+Q1792,Go to Ambit Hotel,BAM-0152,,BAM-0152,destination,english,Bamenda,at,suggest_landmark,G-BAM-0152,destination,true
+Q1787,I dey near Ambit Hotel,BAM-0152,BAM-0152,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0152,pickup,true
+Q1786,My pickup is at Ambit Hotel,BAM-0152,BAM-0152,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0152,pickup,true
+Q1784,Come pick me for Ambit Hotel,BAM-0152,BAM-0152,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0152,pickup,true
+Q1785,Come carry me for Ambit Hotel,BAM-0152,BAM-0152,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0152,pickup,true
+Q1790,Drop me at Ambit Hotel,BAM-0152,,BAM-0152,destination,english,Bamenda,at,suggest_landmark,G-BAM-0152,destination,true
+Q2070,Come pick me for Mr Baker,BAM-0178,BAM-0178,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0178,pickup,true
+Q2074,Pick me up at Mr Baker,BAM-0178,BAM-0178,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0178,pickup,true
+Q2078,Go to Mr Baker,BAM-0178,,BAM-0178,destination,english,Bamenda,at,suggest_landmark,G-BAM-0178,destination,true
+Q2076,Drop me at Mr Baker,BAM-0178,,BAM-0178,destination,english,Bamenda,at,suggest_landmark,G-BAM-0178,destination,true
+Q2075,Take me to Mr Baker,BAM-0178,,BAM-0178,destination,english,Bamenda,at,suggest_landmark,G-BAM-0178,destination,true
+Q2077,I want go Mr Baker,BAM-0178,,BAM-0178,destination,english,Bamenda,at,suggest_landmark,G-BAM-0178,destination,true
+Q2071,Come carry me for Mr Baker,BAM-0178,BAM-0178,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0178,pickup,true
+Q2069,I dey for Mr Baker,BAM-0178,BAM-0178,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0178,pickup,true
+Q2073,I dey near Mr Baker,BAM-0178,BAM-0178,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0178,pickup,true
+Q2079,Drop me for Mr Baker,BAM-0178,,BAM-0178,destination,english,Bamenda,at,suggest_landmark,G-BAM-0178,destination,true
+Q2072,My pickup is at Mr Baker,BAM-0178,BAM-0178,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0178,pickup,true
+Q2511,Come carry me for Alakuma Street,BAM-0218,BAM-0218,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0218,pickup,true
+Q2510,Come pick me for Alakuma Street,BAM-0218,BAM-0218,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0218,pickup,true
+Q2516,Drop me at Alakuma Street,BAM-0218,,BAM-0218,destination,english,Bamenda,at,suggest_landmark,G-BAM-0218,destination,true
+Q2512,My pickup is at Alakuma Street,BAM-0218,BAM-0218,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0218,pickup,true
+Q2509,I dey for Alakuma Street,BAM-0218,BAM-0218,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0218,pickup,true
+Q2514,Pick me up at Alakuma Street,BAM-0218,BAM-0218,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0218,pickup,true
+Q2519,Drop me for Alakuma Street,BAM-0218,,BAM-0218,destination,english,Bamenda,at,suggest_landmark,G-BAM-0218,destination,true
+Q2513,I dey near Alakuma Street,BAM-0218,BAM-0218,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0218,pickup,true
+Q2518,Go to Alakuma Street,BAM-0218,,BAM-0218,destination,english,Bamenda,at,suggest_landmark,G-BAM-0218,destination,true
+Q2517,I want go Alakuma Street,BAM-0218,,BAM-0218,destination,english,Bamenda,at,suggest_landmark,G-BAM-0218,destination,true
+Q2515,Take me to Alakuma Street,BAM-0218,,BAM-0218,destination,english,Bamenda,at,suggest_landmark,G-BAM-0218,destination,true
+Q1613,Take me to Mbengwi Car Park,BAM-0136,,BAM-0136,destination,english,Bamenda,at,suggest_landmark,G-BAM-0136,destination,true
+Q1611,I dey near Mbengwi Car Park,BAM-0136,BAM-0136,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0136,pickup,true
+Q1614,Drop me at Mbengwi Car Park,BAM-0136,,BAM-0136,destination,english,Bamenda,at,suggest_landmark,G-BAM-0136,destination,true
+Q1608,Come pick me for Mbengwi Car Park,BAM-0136,BAM-0136,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0136,pickup,true
+Q1617,Drop me for Mbengwi Car Park,BAM-0136,,BAM-0136,destination,english,Bamenda,at,suggest_landmark,G-BAM-0136,destination,true
+Q1609,Come carry me for Mbengwi Car Park,BAM-0136,BAM-0136,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0136,pickup,true
+Q1610,My pickup is at Mbengwi Car Park,BAM-0136,BAM-0136,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0136,pickup,true
+Q1607,I dey for Mbengwi Car Park,BAM-0136,BAM-0136,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0136,pickup,true
+Q1616,Go to Mbengwi Car Park,BAM-0136,,BAM-0136,destination,english,Bamenda,at,suggest_landmark,G-BAM-0136,destination,true
+Q1612,Pick me up at Mbengwi Car Park,BAM-0136,BAM-0136,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0136,pickup,true
+Q1615,I want go Mbengwi Car Park,BAM-0136,,BAM-0136,destination,english,Bamenda,at,suggest_landmark,G-BAM-0136,destination,true
+Q0685,Come carry me for Blue Moon,BAM-0052,BAM-0052,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0052,pickup,true
+Q0688,Pick me up at Blue Moon,BAM-0052,BAM-0052,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0052,pickup,true
+Q0692,Go to Blue Moon,BAM-0052,,BAM-0052,destination,english,Bamenda,at,suggest_landmark,G-BAM-0052,destination,true
+Q0690,Drop me at Blue Moon,BAM-0052,,BAM-0052,destination,english,Bamenda,at,suggest_landmark,G-BAM-0052,destination,true
+Q0686,My pickup is at Blue Moon,BAM-0052,BAM-0052,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0052,pickup,true
+Q0689,Take me to Blue Moon,BAM-0052,,BAM-0052,destination,english,Bamenda,at,suggest_landmark,G-BAM-0052,destination,true
+Q0683,I dey for Blue Moon,BAM-0052,BAM-0052,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0052,pickup,true
+Q0691,I want go Blue Moon,BAM-0052,,BAM-0052,destination,english,Bamenda,at,suggest_landmark,G-BAM-0052,destination,true
+Q0687,I dey near Blue Moon,BAM-0052,BAM-0052,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0052,pickup,true
+Q0684,Come pick me for Blue Moon,BAM-0052,BAM-0052,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0052,pickup,true
+Q0693,Drop me for Blue Moon,BAM-0052,,BAM-0052,destination,english,Bamenda,at,suggest_landmark,G-BAM-0052,destination,true
+Q1070,Come carry me for Baptist Comprehensive High School Nkwen,BAM-0087,BAM-0087,,pickup,pidgin,Nkwen,at,suggest_landmark,G-BAM-0087,pickup,true
+Q1077,Go to Baptist Comprehensive High School Nkwen,BAM-0087,,BAM-0087,destination,english,Nkwen,at,suggest_landmark,G-BAM-0087,destination,true
+Q1069,Come pick me for Baptist Comprehensive High School Nkwen,BAM-0087,BAM-0087,,pickup,pidgin,Nkwen,at,suggest_landmark,G-BAM-0087,pickup,true
+Q1072,I dey near Baptist Comprehensive High School Nkwen,BAM-0087,BAM-0087,,pickup,pidgin,Nkwen,near,suggest_landmark,G-BAM-0087,pickup,true
+Q1075,Drop me at Baptist Comprehensive High School Nkwen,BAM-0087,,BAM-0087,destination,english,Nkwen,at,suggest_landmark,G-BAM-0087,destination,true
+Q1076,I want go Baptist Comprehensive High School Nkwen,BAM-0087,,BAM-0087,destination,english,Nkwen,at,suggest_landmark,G-BAM-0087,destination,true
+Q1078,Drop me for Baptist Comprehensive High School Nkwen,BAM-0087,,BAM-0087,destination,english,Nkwen,at,suggest_landmark,G-BAM-0087,destination,true
+Q1071,My pickup is at Baptist Comprehensive High School Nkwen,BAM-0087,BAM-0087,,pickup,english,Nkwen,at,suggest_landmark,G-BAM-0087,pickup,true
+Q1068,I dey for Baptist Comprehensive High School Nkwen,BAM-0087,BAM-0087,,pickup,pidgin,Nkwen,at,suggest_landmark,G-BAM-0087,pickup,true
+Q1074,Take me to Baptist Comprehensive High School Nkwen,BAM-0087,,BAM-0087,destination,english,Nkwen,at,suggest_landmark,G-BAM-0087,destination,true
+Q1073,Pick me up at Baptist Comprehensive High School Nkwen,BAM-0087,BAM-0087,,pickup,english,Nkwen,at,suggest_landmark,G-BAM-0087,pickup,true
+Q1944,Drop me at NWT Head Office,BAM-0166,,BAM-0166,destination,english,Bamenda,at,suggest_landmark,G-BAM-0166,destination,true
+Q1940,My pickup is at NWT Head Office,BAM-0166,BAM-0166,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0166,pickup,true
+Q1946,Go to NWT Head Office,BAM-0166,,BAM-0166,destination,english,Bamenda,at,suggest_landmark,G-BAM-0166,destination,true
+Q1943,Take me to NWT Head Office,BAM-0166,,BAM-0166,destination,english,Bamenda,at,suggest_landmark,G-BAM-0166,destination,true
+Q1942,Pick me up at NWT Head Office,BAM-0166,BAM-0166,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0166,pickup,true
+Q1938,Come pick me for NWT Head Office,BAM-0166,BAM-0166,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0166,pickup,true
+Q1937,I dey for NWT Head Office,BAM-0166,BAM-0166,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0166,pickup,true
+Q1941,I dey near NWT Head Office,BAM-0166,BAM-0166,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0166,pickup,true
+Q1947,Drop me for NWT Head Office,BAM-0166,,BAM-0166,destination,english,Bamenda,at,suggest_landmark,G-BAM-0166,destination,true
+Q1939,Come carry me for NWT Head Office,BAM-0166,BAM-0166,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0166,pickup,true
+Q1945,I want go NWT Head Office,BAM-0166,,BAM-0166,destination,english,Bamenda,at,suggest_landmark,G-BAM-0166,destination,true
+Q2920,I dey near CRTV,BAM-0255,BAM-0255,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0255,pickup,true
+Q2925,Go to CRTV,BAM-0255,,BAM-0255,destination,english,Bamenda,at,suggest_landmark,G-BAM-0255,destination,true
+Q2917,Come pick me for CRTV,BAM-0255,BAM-0255,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0255,pickup,true
+Q2918,Come carry me for CRTV,BAM-0255,BAM-0255,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0255,pickup,true
+Q2916,I dey for CRTV,BAM-0255,BAM-0255,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0255,pickup,true
+Q2923,Drop me at CRTV,BAM-0255,,BAM-0255,destination,english,Bamenda,at,suggest_landmark,G-BAM-0255,destination,true
+Q2919,My pickup is at CRTV,BAM-0255,BAM-0255,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0255,pickup,true
+Q2924,I want go CRTV,BAM-0255,,BAM-0255,destination,english,Bamenda,at,suggest_landmark,G-BAM-0255,destination,true
+Q2921,Pick me up at CRTV,BAM-0255,BAM-0255,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0255,pickup,true
+Q2922,Take me to CRTV,BAM-0255,,BAM-0255,destination,english,Bamenda,at,suggest_landmark,G-BAM-0255,destination,true
+Q2926,Drop me for CRTV,BAM-0255,,BAM-0255,destination,english,Bamenda,at,suggest_landmark,G-BAM-0255,destination,true
+Q3292,Come carry me for Savana Street,BAM-0289,BAM-0289,,pickup,pidgin,Commercial Avenue,at,suggest_landmark,G-BAM-0289,pickup,true
+Q3295,Pick me up at Savana Street,BAM-0289,BAM-0289,,pickup,english,Commercial Avenue,at,suggest_landmark,G-BAM-0289,pickup,true
+Q3300,Drop me for Savana Street,BAM-0289,,BAM-0289,destination,english,Commercial Avenue,at,suggest_landmark,G-BAM-0289,destination,true
+Q3297,Drop me at Savana Street,BAM-0289,,BAM-0289,destination,english,Commercial Avenue,at,suggest_landmark,G-BAM-0289,destination,true
+Q3299,Go to Savana Street,BAM-0289,,BAM-0289,destination,english,Commercial Avenue,at,suggest_landmark,G-BAM-0289,destination,true
+Q3294,I dey near Savana Street,BAM-0289,BAM-0289,,pickup,pidgin,Commercial Avenue,near,suggest_landmark,G-BAM-0289,pickup,true
+Q3296,Take me to Savana Street,BAM-0289,,BAM-0289,destination,english,Commercial Avenue,at,suggest_landmark,G-BAM-0289,destination,true
+Q3290,I dey for Savana Street,BAM-0289,BAM-0289,,pickup,pidgin,Commercial Avenue,at,suggest_landmark,G-BAM-0289,pickup,true
+Q3298,I want go Savana Street,BAM-0289,,BAM-0289,destination,english,Commercial Avenue,at,suggest_landmark,G-BAM-0289,destination,true
+Q3291,Come pick me for Savana Street,BAM-0289,BAM-0289,,pickup,pidgin,Commercial Avenue,at,suggest_landmark,G-BAM-0289,pickup,true
+Q3293,My pickup is at Savana Street,BAM-0289,BAM-0289,,pickup,english,Commercial Avenue,at,suggest_landmark,G-BAM-0289,pickup,true
+Q2198,I want go Good News College,BAM-0189,,BAM-0189,destination,english,Bamenda,at,suggest_landmark,G-BAM-0189,destination,true
+Q2192,Come carry me for Good News College,BAM-0189,BAM-0189,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0189,pickup,true
+Q2194,I dey near Good News College,BAM-0189,BAM-0189,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0189,pickup,true
+Q2197,Drop me at Good News College,BAM-0189,,BAM-0189,destination,english,Bamenda,at,suggest_landmark,G-BAM-0189,destination,true
+Q2195,Pick me up at Good News College,BAM-0189,BAM-0189,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0189,pickup,true
+Q2199,Go to Good News College,BAM-0189,,BAM-0189,destination,english,Bamenda,at,suggest_landmark,G-BAM-0189,destination,true
+Q2190,I dey for Good News College,BAM-0189,BAM-0189,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0189,pickup,true
+Q2196,Take me to Good News College,BAM-0189,,BAM-0189,destination,english,Bamenda,at,suggest_landmark,G-BAM-0189,destination,true
+Q2200,Drop me for Good News College,BAM-0189,,BAM-0189,destination,english,Bamenda,at,suggest_landmark,G-BAM-0189,destination,true
+Q2191,Come pick me for Good News College,BAM-0189,BAM-0189,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0189,pickup,true
+Q2193,My pickup is at Good News College,BAM-0189,BAM-0189,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0189,pickup,true
+Q0595,I dey for Foncha Market,BAM-0044,BAM-0044,,pickup,pidgin,Foncha,at,suggest_landmark,G-BAM-0044,pickup,true
+Q0605,Drop me for Foncha Market,BAM-0044,,BAM-0044,destination,english,Foncha,at,suggest_landmark,G-BAM-0044,destination,true
+Q0604,Go to Foncha Market,BAM-0044,,BAM-0044,destination,english,Foncha,at,suggest_landmark,G-BAM-0044,destination,true
+Q0603,I want go Foncha Market,BAM-0044,,BAM-0044,destination,english,Foncha,at,suggest_landmark,G-BAM-0044,destination,true
+Q0596,Come pick me for Foncha Market,BAM-0044,BAM-0044,,pickup,pidgin,Foncha,at,suggest_landmark,G-BAM-0044,pickup,true
+Q0598,My pickup is at Foncha Market,BAM-0044,BAM-0044,,pickup,english,Foncha,at,suggest_landmark,G-BAM-0044,pickup,true
+Q0602,Drop me at Foncha Market,BAM-0044,,BAM-0044,destination,english,Foncha,at,suggest_landmark,G-BAM-0044,destination,true
+Q0597,Come carry me for Foncha Market,BAM-0044,BAM-0044,,pickup,pidgin,Foncha,at,suggest_landmark,G-BAM-0044,pickup,true
+Q0599,I dey near Foncha Market,BAM-0044,BAM-0044,,pickup,pidgin,Foncha,near,suggest_landmark,G-BAM-0044,pickup,true
+Q0601,Take me to Foncha Market,BAM-0044,,BAM-0044,destination,english,Foncha,at,suggest_landmark,G-BAM-0044,destination,true
+Q0600,Pick me up at Foncha Market,BAM-0044,BAM-0044,,pickup,english,Foncha,at,suggest_landmark,G-BAM-0044,pickup,true
+Q1601,Pick me up at CBC School Musang,BAM-0135,BAM-0135,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0135,pickup,true
+Q1597,Come pick me for CBC School Musang,BAM-0135,BAM-0135,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0135,pickup,true
+Q1603,Drop me at CBC School Musang,BAM-0135,,BAM-0135,destination,english,Bamenda,at,suggest_landmark,G-BAM-0135,destination,true
+Q1606,Drop me for CBC School Musang,BAM-0135,,BAM-0135,destination,english,Bamenda,at,suggest_landmark,G-BAM-0135,destination,true
+Q1600,I dey near CBC School Musang,BAM-0135,BAM-0135,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0135,pickup,true
+Q1604,I want go CBC School Musang,BAM-0135,,BAM-0135,destination,english,Bamenda,at,suggest_landmark,G-BAM-0135,destination,true
+Q1598,Come carry me for CBC School Musang,BAM-0135,BAM-0135,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0135,pickup,true
+Q1596,I dey for CBC School Musang,BAM-0135,BAM-0135,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0135,pickup,true
+Q1602,Take me to CBC School Musang,BAM-0135,,BAM-0135,destination,english,Bamenda,at,suggest_landmark,G-BAM-0135,destination,true
+Q1599,My pickup is at CBC School Musang,BAM-0135,BAM-0135,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0135,pickup,true
+Q1605,Go to CBC School Musang,BAM-0135,,BAM-0135,destination,english,Bamenda,at,suggest_landmark,G-BAM-0135,destination,true
+Q2414,I dey near Nurses Quarter,BAM-0209,BAM-0209,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0209,pickup,true
+Q2415,Pick me up at Nurses Quarter,BAM-0209,BAM-0209,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0209,pickup,true
+Q2418,I want go Nurses Quarter,BAM-0209,,BAM-0209,destination,english,Bamenda,at,suggest_landmark,G-BAM-0209,destination,true
+Q2420,Drop me for Nurses Quarter,BAM-0209,,BAM-0209,destination,english,Bamenda,at,suggest_landmark,G-BAM-0209,destination,true
+Q2412,Come carry me for Nurses Quarter,BAM-0209,BAM-0209,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0209,pickup,true
+Q2416,Take me to Nurses Quarter,BAM-0209,,BAM-0209,destination,english,Bamenda,at,suggest_landmark,G-BAM-0209,destination,true
+Q2419,Go to Nurses Quarter,BAM-0209,,BAM-0209,destination,english,Bamenda,at,suggest_landmark,G-BAM-0209,destination,true
+Q2411,Come pick me for Nurses Quarter,BAM-0209,BAM-0209,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0209,pickup,true
+Q2413,My pickup is at Nurses Quarter,BAM-0209,BAM-0209,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0209,pickup,true
+Q2410,I dey for Nurses Quarter,BAM-0209,BAM-0209,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0209,pickup,true
+Q2417,Drop me at Nurses Quarter,BAM-0209,,BAM-0209,destination,english,Bamenda,at,suggest_landmark,G-BAM-0209,destination,true
+Q2751,I dey for Ayaba Street,BAM-0240,BAM-0240,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0240,pickup,true
+Q2756,Pick me up at Ayaba Street,BAM-0240,BAM-0240,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0240,pickup,true
+Q2753,Come carry me for Ayaba Street,BAM-0240,BAM-0240,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0240,pickup,true
+Q2759,I want go Ayaba Street,BAM-0240,,BAM-0240,destination,english,Bamenda,at,suggest_landmark,G-BAM-0240,destination,true
+Q2758,Drop me at Ayaba Street,BAM-0240,,BAM-0240,destination,english,Bamenda,at,suggest_landmark,G-BAM-0240,destination,true
+Q2755,I dey near Ayaba Street,BAM-0240,BAM-0240,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0240,pickup,true
+Q2760,Go to Ayaba Street,BAM-0240,,BAM-0240,destination,english,Bamenda,at,suggest_landmark,G-BAM-0240,destination,true
+Q2761,Drop me for Ayaba Street,BAM-0240,,BAM-0240,destination,english,Bamenda,at,suggest_landmark,G-BAM-0240,destination,true
+Q2752,Come pick me for Ayaba Street,BAM-0240,BAM-0240,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0240,pickup,true
+Q2757,Take me to Ayaba Street,BAM-0240,,BAM-0240,destination,english,Bamenda,at,suggest_landmark,G-BAM-0240,destination,true
+Q2754,My pickup is at Ayaba Street,BAM-0240,BAM-0240,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0240,pickup,true
+Q1910,Take me to NFC Bank,BAM-0163,,BAM-0163,destination,english,Bamenda,at,suggest_landmark,G-BAM-0163,destination,true
+Q1906,Come carry me for NFC Bank,BAM-0163,BAM-0163,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0163,pickup,true
+Q1912,I want go NFC Bank,BAM-0163,,BAM-0163,destination,english,Bamenda,at,suggest_landmark,G-BAM-0163,destination,true
+Q1909,Pick me up at NFC Bank,BAM-0163,BAM-0163,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0163,pickup,true
+Q1911,Drop me at NFC Bank,BAM-0163,,BAM-0163,destination,english,Bamenda,at,suggest_landmark,G-BAM-0163,destination,true
+Q1907,My pickup is at NFC Bank,BAM-0163,BAM-0163,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0163,pickup,true
+Q1914,Drop me for NFC Bank,BAM-0163,,BAM-0163,destination,english,Bamenda,at,suggest_landmark,G-BAM-0163,destination,true
+Q1904,I dey for NFC Bank,BAM-0163,BAM-0163,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0163,pickup,true
+Q1913,Go to NFC Bank,BAM-0163,,BAM-0163,destination,english,Bamenda,at,suggest_landmark,G-BAM-0163,destination,true
+Q1905,Come pick me for NFC Bank,BAM-0163,BAM-0163,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0163,pickup,true
+Q1908,I dey near NFC Bank,BAM-0163,BAM-0163,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0163,pickup,true
+Q2838,Drop me for Ntaturu Street,BAM-0247,,BAM-0247,destination,english,Bamenda,at,suggest_landmark,G-BAM-0247,destination,true
+Q2828,I dey for Ntaturu Street,BAM-0247,BAM-0247,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0247,pickup,true
+Q2835,Drop me at Ntaturu Street,BAM-0247,,BAM-0247,destination,english,Bamenda,at,suggest_landmark,G-BAM-0247,destination,true
+Q2837,Go to Ntaturu Street,BAM-0247,,BAM-0247,destination,english,Bamenda,at,suggest_landmark,G-BAM-0247,destination,true
+Q2833,Pick me up at Ntaturu Street,BAM-0247,BAM-0247,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0247,pickup,true
+Q2836,I want go Ntaturu Street,BAM-0247,,BAM-0247,destination,english,Bamenda,at,suggest_landmark,G-BAM-0247,destination,true
+Q2830,Come carry me for Ntaturu Street,BAM-0247,BAM-0247,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0247,pickup,true
+Q2829,Come pick me for Ntaturu Street,BAM-0247,BAM-0247,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0247,pickup,true
+Q2834,Take me to Ntaturu Street,BAM-0247,,BAM-0247,destination,english,Bamenda,at,suggest_landmark,G-BAM-0247,destination,true
+Q2831,My pickup is at Ntaturu Street,BAM-0247,BAM-0247,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0247,pickup,true
+Q2832,I dey near Ntaturu Street,BAM-0247,BAM-0247,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0247,pickup,true
+Q1822,Take me to PMUC,BAM-0155,,BAM-0155,destination,english,Bamenda,at,suggest_landmark,G-BAM-0155,destination,true
+Q1820,I dey near PMUC,BAM-0155,BAM-0155,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0155,pickup,true
+Q1819,My pickup is at PMUC,BAM-0155,BAM-0155,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0155,pickup,true
+Q1816,I dey for PMUC,BAM-0155,BAM-0155,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0155,pickup,true
+Q1825,Go to PMUC,BAM-0155,,BAM-0155,destination,english,Bamenda,at,suggest_landmark,G-BAM-0155,destination,true
+Q1823,Drop me at PMUC,BAM-0155,,BAM-0155,destination,english,Bamenda,at,suggest_landmark,G-BAM-0155,destination,true
+Q1817,Come pick me for PMUC,BAM-0155,BAM-0155,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0155,pickup,true
+Q1824,I want go PMUC,BAM-0155,,BAM-0155,destination,english,Bamenda,at,suggest_landmark,G-BAM-0155,destination,true
+Q1821,Pick me up at PMUC,BAM-0155,BAM-0155,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0155,pickup,true
+Q1818,Come carry me for PMUC,BAM-0155,BAM-0155,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0155,pickup,true
+Q1826,Drop me for PMUC,BAM-0155,,BAM-0155,destination,english,Bamenda,at,suggest_landmark,G-BAM-0155,destination,true
+Q0934,Go to Saint Joseph Metropolitan Cathedral,BAM-0074,,BAM-0074,destination,english,Bamenda,at,suggest_landmark,G-BAM-0074,destination,true
+Q0933,I want go Saint Joseph Metropolitan Cathedral,BAM-0074,,BAM-0074,destination,english,Bamenda,at,suggest_landmark,G-BAM-0074,destination,true
+Q0927,Come carry me for Saint Joseph Metropolitan Cathedral,BAM-0074,BAM-0074,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0074,pickup,true
+Q0935,Drop me for Saint Joseph Metropolitan Cathedral,BAM-0074,,BAM-0074,destination,english,Bamenda,at,suggest_landmark,G-BAM-0074,destination,true
+Q0932,Drop me at Saint Joseph Metropolitan Cathedral,BAM-0074,,BAM-0074,destination,english,Bamenda,at,suggest_landmark,G-BAM-0074,destination,true
+Q0930,Pick me up at Saint Joseph Metropolitan Cathedral,BAM-0074,BAM-0074,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0074,pickup,true
+Q0925,I dey for Saint Joseph Metropolitan Cathedral,BAM-0074,BAM-0074,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0074,pickup,true
+Q0926,Come pick me for Saint Joseph Metropolitan Cathedral,BAM-0074,BAM-0074,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0074,pickup,true
+Q0929,I dey near Saint Joseph Metropolitan Cathedral,BAM-0074,BAM-0074,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0074,pickup,true
+Q0931,Take me to Saint Joseph Metropolitan Cathedral,BAM-0074,,BAM-0074,destination,english,Bamenda,at,suggest_landmark,G-BAM-0074,destination,true
+Q0928,My pickup is at Saint Joseph Metropolitan Cathedral,BAM-0074,BAM-0074,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0074,pickup,true
+Q3390,Come pick me for Bamenda University of Science and Technology (BUST),BAM-0298,BAM-0298,,pickup,pidgin,Nkwen,at,suggest_landmark,G-BAM-0298,pickup,true
+Q3392,My pickup is at Bamenda University of Science and Technology (BUST),BAM-0298,BAM-0298,,pickup,english,Nkwen,at,suggest_landmark,G-BAM-0298,pickup,true
+Q3389,I dey for Bamenda University of Science and Technology (BUST),BAM-0298,BAM-0298,,pickup,pidgin,Nkwen,at,suggest_landmark,G-BAM-0298,pickup,true
+Q3394,Pick me up at Bamenda University of Science and Technology (BUST),BAM-0298,BAM-0298,,pickup,english,Nkwen,at,suggest_landmark,G-BAM-0298,pickup,true
+Q3396,Drop me at Bamenda University of Science and Technology (BUST),BAM-0298,,BAM-0298,destination,english,Nkwen,at,suggest_landmark,G-BAM-0298,destination,true
+Q3397,I want go Bamenda University of Science and Technology (BUST),BAM-0298,,BAM-0298,destination,english,Nkwen,at,suggest_landmark,G-BAM-0298,destination,true
+Q3399,Drop me for Bamenda University of Science and Technology (BUST),BAM-0298,,BAM-0298,destination,english,Nkwen,at,suggest_landmark,G-BAM-0298,destination,true
+Q3395,Take me to Bamenda University of Science and Technology (BUST),BAM-0298,,BAM-0298,destination,english,Nkwen,at,suggest_landmark,G-BAM-0298,destination,true
+Q3398,Go to Bamenda University of Science and Technology (BUST),BAM-0298,,BAM-0298,destination,english,Nkwen,at,suggest_landmark,G-BAM-0298,destination,true
+Q3391,Come carry me for Bamenda University of Science and Technology (BUST),BAM-0298,BAM-0298,,pickup,pidgin,Nkwen,at,suggest_landmark,G-BAM-0298,pickup,true
+Q3393,I dey near Bamenda University of Science and Technology (BUST),BAM-0298,BAM-0298,,pickup,pidgin,Nkwen,near,suggest_landmark,G-BAM-0298,pickup,true
+Q3513,My pickup is at Commercial Avenue Roundabout,BAM-0309,BAM-0309,,pickup,english,Commercial Avenue,at,suggest_landmark,G-BAM-0309,pickup,true
+Q3512,Come carry me for Commercial Avenue Roundabout,BAM-0309,BAM-0309,,pickup,pidgin,Commercial Avenue,at,suggest_landmark,G-BAM-0309,pickup,true
+Q3520,Drop me for Commercial Avenue Roundabout,BAM-0309,,BAM-0309,destination,english,Commercial Avenue,at,suggest_landmark,G-BAM-0309,destination,true
+Q3514,I dey near Commercial Avenue Roundabout,BAM-0309,BAM-0309,,pickup,pidgin,Commercial Avenue,near,suggest_landmark,G-BAM-0309,pickup,true
+Q3516,Take me to Commercial Avenue Roundabout,BAM-0309,,BAM-0309,destination,english,Commercial Avenue,at,suggest_landmark,G-BAM-0309,destination,true
+Q3519,Go to Commercial Avenue Roundabout,BAM-0309,,BAM-0309,destination,english,Commercial Avenue,at,suggest_landmark,G-BAM-0309,destination,true
+Q3511,Come pick me for Commercial Avenue Roundabout,BAM-0309,BAM-0309,,pickup,pidgin,Commercial Avenue,at,suggest_landmark,G-BAM-0309,pickup,true
+Q3515,Pick me up at Commercial Avenue Roundabout,BAM-0309,BAM-0309,,pickup,english,Commercial Avenue,at,suggest_landmark,G-BAM-0309,pickup,true
+Q3517,Drop me at Commercial Avenue Roundabout,BAM-0309,,BAM-0309,destination,english,Commercial Avenue,at,suggest_landmark,G-BAM-0309,destination,true
+Q3518,I want go Commercial Avenue Roundabout,BAM-0309,,BAM-0309,destination,english,Commercial Avenue,at,suggest_landmark,G-BAM-0309,destination,true
+Q3510,I dey for Commercial Avenue Roundabout,BAM-0309,BAM-0309,,pickup,pidgin,Commercial Avenue,at,suggest_landmark,G-BAM-0309,pickup,true
+Q2007,"I dey near Alatakoh, Bamenda",BAM-0172,BAM-0172,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0172,pickup,true
+Q2010,"Drop me at Alatakoh, Bamenda",BAM-0172,,BAM-0172,destination,english,Bamenda,at,suggest_landmark,G-BAM-0172,destination,true
+Q2005,"Come carry me for Alatakoh, Bamenda",BAM-0172,BAM-0172,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0172,pickup,true
+Q2011,"I want go Alatakoh, Bamenda",BAM-0172,,BAM-0172,destination,english,Bamenda,at,suggest_landmark,G-BAM-0172,destination,true
+Q2013,"Drop me for Alatakoh, Bamenda",BAM-0172,,BAM-0172,destination,english,Bamenda,at,suggest_landmark,G-BAM-0172,destination,true
+Q2009,"Take me to Alatakoh, Bamenda",BAM-0172,,BAM-0172,destination,english,Bamenda,at,suggest_landmark,G-BAM-0172,destination,true
+Q2008,"Pick me up at Alatakoh, Bamenda",BAM-0172,BAM-0172,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0172,pickup,true
+Q2006,"My pickup is at Alatakoh, Bamenda",BAM-0172,BAM-0172,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0172,pickup,true
+Q2004,"Come pick me for Alatakoh, Bamenda",BAM-0172,BAM-0172,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0172,pickup,true
+Q2003,"I dey for Alatakoh, Bamenda",BAM-0172,BAM-0172,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0172,pickup,true
+Q2012,"Go to Alatakoh, Bamenda",BAM-0172,,BAM-0172,destination,english,Bamenda,at,suggest_landmark,G-BAM-0172,destination,true
+Q3177,I want go Jua Hotel,BAM-0278,,BAM-0278,destination,english,Bamenda,at,suggest_landmark,G-BAM-0278,destination,true
+Q3171,Come carry me for Jua Hotel,BAM-0278,BAM-0278,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0278,pickup,true
+Q3173,I dey near Jua Hotel,BAM-0278,BAM-0278,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0278,pickup,true
+Q3178,Go to Jua Hotel,BAM-0278,,BAM-0278,destination,english,Bamenda,at,suggest_landmark,G-BAM-0278,destination,true
+Q3172,My pickup is at Jua Hotel,BAM-0278,BAM-0278,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0278,pickup,true
+Q3174,Pick me up at Jua Hotel,BAM-0278,BAM-0278,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0278,pickup,true
+Q3176,Drop me at Jua Hotel,BAM-0278,,BAM-0278,destination,english,Bamenda,at,suggest_landmark,G-BAM-0278,destination,true
+Q3179,Drop me for Jua Hotel,BAM-0278,,BAM-0278,destination,english,Bamenda,at,suggest_landmark,G-BAM-0278,destination,true
+Q3170,Come pick me for Jua Hotel,BAM-0278,BAM-0278,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0278,pickup,true
+Q3175,Take me to Jua Hotel,BAM-0278,,BAM-0278,destination,english,Bamenda,at,suggest_landmark,G-BAM-0278,destination,true
+Q3169,I dey for Jua Hotel,BAM-0278,BAM-0278,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0278,pickup,true
+Q1586,Come pick me for Nursery Primary School,BAM-0134,BAM-0134,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0134,pickup,true
+Q1585,I dey for Nursery Primary School,BAM-0134,BAM-0134,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0134,pickup,true
+Q1594,Go to Nursery Primary School,BAM-0134,,BAM-0134,destination,english,Bamenda,at,suggest_landmark,G-BAM-0134,destination,true
+Q1593,I want go Nursery Primary School,BAM-0134,,BAM-0134,destination,english,Bamenda,at,suggest_landmark,G-BAM-0134,destination,true
+Q1587,Come carry me for Nursery Primary School,BAM-0134,BAM-0134,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0134,pickup,true
+Q1595,Drop me for Nursery Primary School,BAM-0134,,BAM-0134,destination,english,Bamenda,at,suggest_landmark,G-BAM-0134,destination,true
+Q1588,My pickup is at Nursery Primary School,BAM-0134,BAM-0134,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0134,pickup,true
+Q1589,I dey near Nursery Primary School,BAM-0134,BAM-0134,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0134,pickup,true
+Q1590,Pick me up at Nursery Primary School,BAM-0134,BAM-0134,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0134,pickup,true
+Q1592,Drop me at Nursery Primary School,BAM-0134,,BAM-0134,destination,english,Bamenda,at,suggest_landmark,G-BAM-0134,destination,true
+Q1591,Take me to Nursery Primary School,BAM-0134,,BAM-0134,destination,english,Bamenda,at,suggest_landmark,G-BAM-0134,destination,true
+Q0671,Drop me for Cattle Market,BAM-0050,,BAM-0050,destination,english,Bamenda,at,suggest_landmark,G-BAM-0050,destination,true
+Q0662,Come pick me for Cattle Market,BAM-0050,BAM-0050,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0050,pickup,true
+Q0664,My pickup is at Cattle Market,BAM-0050,BAM-0050,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0050,pickup,true
+Q0668,Drop me at Cattle Market,BAM-0050,,BAM-0050,destination,english,Bamenda,at,suggest_landmark,G-BAM-0050,destination,true
+Q0669,I want go Cattle Market,BAM-0050,,BAM-0050,destination,english,Bamenda,at,suggest_landmark,G-BAM-0050,destination,true
+Q0661,I dey for Cattle Market,BAM-0050,BAM-0050,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0050,pickup,true
+Q0670,Go to Cattle Market,BAM-0050,,BAM-0050,destination,english,Bamenda,at,suggest_landmark,G-BAM-0050,destination,true
+Q0666,Pick me up at Cattle Market,BAM-0050,BAM-0050,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0050,pickup,true
+Q0663,Come carry me for Cattle Market,BAM-0050,BAM-0050,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0050,pickup,true
+Q0667,Take me to Cattle Market,BAM-0050,,BAM-0050,destination,english,Bamenda,at,suggest_landmark,G-BAM-0050,destination,true
+Q0665,I dey near Cattle Market,BAM-0050,BAM-0050,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0050,pickup,true
+Q0455,My pickup is at Pastoral Junction,BAM-0033,BAM-0033,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0033,pickup,true
+Q0461,Go to Pastoral Junction,BAM-0033,,BAM-0033,destination,english,Bamenda,at,suggest_landmark,G-BAM-0033,destination,true
+Q0453,Come pick me for Pastoral Junction,BAM-0033,BAM-0033,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0033,pickup,true
+Q0458,Take me to Pastoral Junction,BAM-0033,,BAM-0033,destination,english,Bamenda,at,suggest_landmark,G-BAM-0033,destination,true
+Q0462,Drop me for Pastoral Junction,BAM-0033,,BAM-0033,destination,english,Bamenda,at,suggest_landmark,G-BAM-0033,destination,true
+Q0457,Pick me up at Pastoral Junction,BAM-0033,BAM-0033,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0033,pickup,true
+Q0456,I dey near Pastoral Junction,BAM-0033,BAM-0033,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0033,pickup,true
+Q0452,I dey for Pastoral Junction,BAM-0033,BAM-0033,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0033,pickup,true
+Q0459,Drop me at Pastoral Junction,BAM-0033,,BAM-0033,destination,english,Bamenda,at,suggest_landmark,G-BAM-0033,destination,true
+Q0454,Come carry me for Pastoral Junction,BAM-0033,BAM-0033,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0033,pickup,true
+Q0460,I want go Pastoral Junction,BAM-0033,,BAM-0033,destination,english,Bamenda,at,suggest_landmark,G-BAM-0033,destination,true
+Q3217,I dey near Azire,BAM-0282,BAM-0282,,pickup,pidgin,Azire,near,suggest_landmark,G-BAM-0282,pickup,true
+Q3219,Take me to Azire,BAM-0282,,BAM-0282,destination,english,Azire,at,suggest_landmark,G-BAM-0282,destination,true
+Q3214,Come pick me for Azire,BAM-0282,BAM-0282,,pickup,pidgin,Azire,at,suggest_landmark,G-BAM-0282,pickup,true
+Q3223,Drop me for Azire,BAM-0282,,BAM-0282,destination,english,Azire,at,suggest_landmark,G-BAM-0282,destination,true
+Q3221,I want go Azire,BAM-0282,,BAM-0282,destination,english,Azire,at,suggest_landmark,G-BAM-0282,destination,true
+Q3220,Drop me at Azire,BAM-0282,,BAM-0282,destination,english,Azire,at,suggest_landmark,G-BAM-0282,destination,true
+Q3222,Go to Azire,BAM-0282,,BAM-0282,destination,english,Azire,at,suggest_landmark,G-BAM-0282,destination,true
+Q3216,My pickup is at Azire,BAM-0282,BAM-0282,,pickup,english,Azire,at,suggest_landmark,G-BAM-0282,pickup,true
+Q3218,Pick me up at Azire,BAM-0282,BAM-0282,,pickup,english,Azire,at,suggest_landmark,G-BAM-0282,pickup,true
+Q3213,I dey for Azire,BAM-0282,BAM-0282,,pickup,pidgin,Azire,at,suggest_landmark,G-BAM-0282,pickup,true
+Q3215,Come carry me for Azire,BAM-0282,BAM-0282,,pickup,pidgin,Azire,at,suggest_landmark,G-BAM-0282,pickup,true
+Q1828,Come pick me for La Clé des Châteaux,BAM-0156,BAM-0156,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0156,pickup,true
+Q1835,I want go La Clé des Châteaux,BAM-0156,,BAM-0156,destination,english,Bamenda,at,suggest_landmark,G-BAM-0156,destination,true
+Q1834,Drop me at La Clé des Châteaux,BAM-0156,,BAM-0156,destination,english,Bamenda,at,suggest_landmark,G-BAM-0156,destination,true
+Q1836,Go to La Clé des Châteaux,BAM-0156,,BAM-0156,destination,english,Bamenda,at,suggest_landmark,G-BAM-0156,destination,true
+Q1827,I dey for La Clé des Châteaux,BAM-0156,BAM-0156,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0156,pickup,true
+Q1832,Pick me up at La Clé des Châteaux,BAM-0156,BAM-0156,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0156,pickup,true
+Q1837,Drop me for La Clé des Châteaux,BAM-0156,,BAM-0156,destination,english,Bamenda,at,suggest_landmark,G-BAM-0156,destination,true
+Q1831,I dey near La Clé des Châteaux,BAM-0156,BAM-0156,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0156,pickup,true
+Q1829,Come carry me for La Clé des Châteaux,BAM-0156,BAM-0156,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0156,pickup,true
+Q1833,Take me to La Clé des Châteaux,BAM-0156,,BAM-0156,destination,english,Bamenda,at,suggest_landmark,G-BAM-0156,destination,true
+Q1830,My pickup is at La Clé des Châteaux,BAM-0156,BAM-0156,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0156,pickup,true
+Q3600,Come carry me for Mankon Fon's Palace,BAM-0317,BAM-0317,,pickup,pidgin,Mankon,at,suggest_landmark,G-BAM-0317,pickup,true
+Q3606,I want go Mankon Fon's Palace,BAM-0317,,BAM-0317,destination,english,Mankon,at,suggest_landmark,G-BAM-0317,destination,true
+Q3608,Drop me for Mankon Fon's Palace,BAM-0317,,BAM-0317,destination,english,Mankon,at,suggest_landmark,G-BAM-0317,destination,true
+Q3601,My pickup is at Mankon Fon's Palace,BAM-0317,BAM-0317,,pickup,english,Mankon,at,suggest_landmark,G-BAM-0317,pickup,true
+Q3605,Drop me at Mankon Fon's Palace,BAM-0317,,BAM-0317,destination,english,Mankon,at,suggest_landmark,G-BAM-0317,destination,true
+Q3602,I dey near Mankon Fon's Palace,BAM-0317,BAM-0317,,pickup,pidgin,Mankon,near,suggest_landmark,G-BAM-0317,pickup,true
+Q3599,Come pick me for Mankon Fon's Palace,BAM-0317,BAM-0317,,pickup,pidgin,Mankon,at,suggest_landmark,G-BAM-0317,pickup,true
+Q3607,Go to Mankon Fon's Palace,BAM-0317,,BAM-0317,destination,english,Mankon,at,suggest_landmark,G-BAM-0317,destination,true
+Q3598,I dey for Mankon Fon's Palace,BAM-0317,BAM-0317,,pickup,pidgin,Mankon,at,suggest_landmark,G-BAM-0317,pickup,true
+Q3604,Take me to Mankon Fon's Palace,BAM-0317,,BAM-0317,destination,english,Mankon,at,suggest_landmark,G-BAM-0317,destination,true
+Q3603,Pick me up at Mankon Fon's Palace,BAM-0317,BAM-0317,,pickup,english,Mankon,at,suggest_landmark,G-BAM-0317,pickup,true
+Q2446,My pickup is at Church Center,BAM-0212,BAM-0212,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0212,pickup,true
+Q2445,Come carry me for Church Center,BAM-0212,BAM-0212,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0212,pickup,true
+Q2450,Drop me at Church Center,BAM-0212,,BAM-0212,destination,english,Bamenda,at,suggest_landmark,G-BAM-0212,destination,true
+Q2447,I dey near Church Center,BAM-0212,BAM-0212,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0212,pickup,true
+Q2452,Go to Church Center,BAM-0212,,BAM-0212,destination,english,Bamenda,at,suggest_landmark,G-BAM-0212,destination,true
+Q2453,Drop me for Church Center,BAM-0212,,BAM-0212,destination,english,Bamenda,at,suggest_landmark,G-BAM-0212,destination,true
+Q2443,I dey for Church Center,BAM-0212,BAM-0212,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0212,pickup,true
+Q2449,Take me to Church Center,BAM-0212,,BAM-0212,destination,english,Bamenda,at,suggest_landmark,G-BAM-0212,destination,true
+Q2448,Pick me up at Church Center,BAM-0212,BAM-0212,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0212,pickup,true
+Q2451,I want go Church Center,BAM-0212,,BAM-0212,destination,english,Bamenda,at,suggest_landmark,G-BAM-0212,destination,true
+Q2444,Come pick me for Church Center,BAM-0212,BAM-0212,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0212,pickup,true
+Q2722,I dey near Ngomgham Street,BAM-0237,BAM-0237,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0237,pickup,true
+Q2723,Pick me up at Ngomgham Street,BAM-0237,BAM-0237,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0237,pickup,true
+Q2720,Come carry me for Ngomgham Street,BAM-0237,BAM-0237,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0237,pickup,true
+Q2727,Go to Ngomgham Street,BAM-0237,,BAM-0237,destination,english,Bamenda,at,suggest_landmark,G-BAM-0237,destination,true
+Q2718,I dey for Ngomgham Street,BAM-0237,BAM-0237,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0237,pickup,true
+Q2726,I want go Ngomgham Street,BAM-0237,,BAM-0237,destination,english,Bamenda,at,suggest_landmark,G-BAM-0237,destination,true
+Q2724,Take me to Ngomgham Street,BAM-0237,,BAM-0237,destination,english,Bamenda,at,suggest_landmark,G-BAM-0237,destination,true
+Q2725,Drop me at Ngomgham Street,BAM-0237,,BAM-0237,destination,english,Bamenda,at,suggest_landmark,G-BAM-0237,destination,true
+Q2721,My pickup is at Ngomgham Street,BAM-0237,BAM-0237,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0237,pickup,true
+Q2719,Come pick me for Ngomgham Street,BAM-0237,BAM-0237,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0237,pickup,true
+Q2728,Drop me for Ngomgham Street,BAM-0237,,BAM-0237,destination,english,Bamenda,at,suggest_landmark,G-BAM-0237,destination,true
+Q1410,Come pick me for Mezam Clinic,BAM-0118,BAM-0118,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0118,pickup,true
+Q1419,Drop me for Mezam Clinic,BAM-0118,,BAM-0118,destination,english,Bamenda,at,suggest_landmark,G-BAM-0118,destination,true
+Q1418,Go to Mezam Clinic,BAM-0118,,BAM-0118,destination,english,Bamenda,at,suggest_landmark,G-BAM-0118,destination,true
+Q1414,Pick me up at Mezam Clinic,BAM-0118,BAM-0118,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0118,pickup,true
+Q1411,Come carry me for Mezam Clinic,BAM-0118,BAM-0118,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0118,pickup,true
+Q1413,I dey near Mezam Clinic,BAM-0118,BAM-0118,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0118,pickup,true
+Q1409,I dey for Mezam Clinic,BAM-0118,BAM-0118,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0118,pickup,true
+Q1416,Drop me at Mezam Clinic,BAM-0118,,BAM-0118,destination,english,Bamenda,at,suggest_landmark,G-BAM-0118,destination,true
+Q1412,My pickup is at Mezam Clinic,BAM-0118,BAM-0118,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0118,pickup,true
+Q1415,Take me to Mezam Clinic,BAM-0118,,BAM-0118,destination,english,Bamenda,at,suggest_landmark,G-BAM-0118,destination,true
+Q1417,I want go Mezam Clinic,BAM-0118,,BAM-0118,destination,english,Bamenda,at,suggest_landmark,G-BAM-0118,destination,true
+Q3246,I dey for Bayelle,BAM-0285,BAM-0285,,pickup,pidgin,Bayelle,at,suggest_landmark,G-BAM-0285,pickup,true
+Q3252,Take me to Bayelle,BAM-0285,,BAM-0285,destination,english,Bayelle,at,suggest_landmark,G-BAM-0285,destination,true
+Q3256,Drop me for Bayelle,BAM-0285,,BAM-0285,destination,english,Bayelle,at,suggest_landmark,G-BAM-0285,destination,true
+Q3254,I want go Bayelle,BAM-0285,,BAM-0285,destination,english,Bayelle,at,suggest_landmark,G-BAM-0285,destination,true
+Q3248,Come carry me for Bayelle,BAM-0285,BAM-0285,,pickup,pidgin,Bayelle,at,suggest_landmark,G-BAM-0285,pickup,true
+Q3253,Drop me at Bayelle,BAM-0285,,BAM-0285,destination,english,Bayelle,at,suggest_landmark,G-BAM-0285,destination,true
+Q3251,Pick me up at Bayelle,BAM-0285,BAM-0285,,pickup,english,Bayelle,at,suggest_landmark,G-BAM-0285,pickup,true
+Q3255,Go to Bayelle,BAM-0285,,BAM-0285,destination,english,Bayelle,at,suggest_landmark,G-BAM-0285,destination,true
+Q3247,Come pick me for Bayelle,BAM-0285,BAM-0285,,pickup,pidgin,Bayelle,at,suggest_landmark,G-BAM-0285,pickup,true
+Q3250,I dey near Bayelle,BAM-0285,BAM-0285,,pickup,pidgin,Bayelle,near,suggest_landmark,G-BAM-0285,pickup,true
+Q3249,My pickup is at Bayelle,BAM-0285,BAM-0285,,pickup,english,Bayelle,at,suggest_landmark,G-BAM-0285,pickup,true
+Q1527,I want go Mulang,BAM-0128,,BAM-0128,destination,english,Mulang,at,suggest_landmark,G-BAM-0128,destination,true
+Q1524,Pick me up at Mulang,BAM-0128,BAM-0128,,pickup,english,Mulang,at,suggest_landmark,G-BAM-0128,pickup,true
+Q1528,Go to Mulang,BAM-0128,,BAM-0128,destination,english,Mulang,at,suggest_landmark,G-BAM-0128,destination,true
+Q1525,Take me to Mulang,BAM-0128,,BAM-0128,destination,english,Mulang,at,suggest_landmark,G-BAM-0128,destination,true
+Q1521,Come carry me for Mulang,BAM-0128,BAM-0128,,pickup,pidgin,Mulang,at,suggest_landmark,G-BAM-0128,pickup,true
+Q1520,Come pick me for Mulang,BAM-0128,BAM-0128,,pickup,pidgin,Mulang,at,suggest_landmark,G-BAM-0128,pickup,true
+Q1519,I dey for Mulang,BAM-0128,BAM-0128,,pickup,pidgin,Mulang,at,suggest_landmark,G-BAM-0128,pickup,true
+Q1526,Drop me at Mulang,BAM-0128,,BAM-0128,destination,english,Mulang,at,suggest_landmark,G-BAM-0128,destination,true
+Q1522,My pickup is at Mulang,BAM-0128,BAM-0128,,pickup,english,Mulang,at,suggest_landmark,G-BAM-0128,pickup,true
+Q1529,Drop me for Mulang,BAM-0128,,BAM-0128,destination,english,Mulang,at,suggest_landmark,G-BAM-0128,destination,true
+Q1523,I dey near Mulang,BAM-0128,BAM-0128,,pickup,pidgin,Mulang,near,suggest_landmark,G-BAM-0128,pickup,true
+Q3498,Drop me for Full Gospel Mission Bamenda,BAM-0307,,BAM-0307,destination,english,Nkwen,at,suggest_landmark,G-BAM-0307,destination,true
+Q3491,My pickup is at Full Gospel Mission Bamenda,BAM-0307,BAM-0307,,pickup,english,Nkwen,at,suggest_landmark,G-BAM-0307,pickup,true
+Q3493,Pick me up at Full Gospel Mission Bamenda,BAM-0307,BAM-0307,,pickup,english,Nkwen,at,suggest_landmark,G-BAM-0307,pickup,true
+Q3495,Drop me at Full Gospel Mission Bamenda,BAM-0307,,BAM-0307,destination,english,Nkwen,at,suggest_landmark,G-BAM-0307,destination,true
+Q3496,I want go Full Gospel Mission Bamenda,BAM-0307,,BAM-0307,destination,english,Nkwen,at,suggest_landmark,G-BAM-0307,destination,true
+Q3490,Come carry me for Full Gospel Mission Bamenda,BAM-0307,BAM-0307,,pickup,pidgin,Nkwen,at,suggest_landmark,G-BAM-0307,pickup,true
+Q3489,Come pick me for Full Gospel Mission Bamenda,BAM-0307,BAM-0307,,pickup,pidgin,Nkwen,at,suggest_landmark,G-BAM-0307,pickup,true
+Q3494,Take me to Full Gospel Mission Bamenda,BAM-0307,,BAM-0307,destination,english,Nkwen,at,suggest_landmark,G-BAM-0307,destination,true
+Q3488,I dey for Full Gospel Mission Bamenda,BAM-0307,BAM-0307,,pickup,pidgin,Nkwen,at,suggest_landmark,G-BAM-0307,pickup,true
+Q3497,Go to Full Gospel Mission Bamenda,BAM-0307,,BAM-0307,destination,english,Nkwen,at,suggest_landmark,G-BAM-0307,destination,true
+Q3492,I dey near Full Gospel Mission Bamenda,BAM-0307,BAM-0307,,pickup,pidgin,Nkwen,near,suggest_landmark,G-BAM-0307,pickup,true
+Q3635,From Nkwen Junction to Full Gospel Mission Mile 4,,BAM-0009,BAM-0010,route,english,,at,suggest_landmark,ROUTE-4,route,true
+Q3741,From Rue Mulang to New Layout Mbinfibieh,,BAM-0221,BAM-0222,route,english,,at,suggest_landmark,ROUTE-110,route,true
+Q3539,Drop me at Mile 2 Junction (Nkwen Park),BAM-0311,,BAM-0311,destination,english,Mile 2 Nkwen,at,suggest_landmark,G-BAM-0311,destination,true
+Q3535,My pickup is at Mile 2 Junction (Nkwen Park),BAM-0311,BAM-0311,,pickup,english,Mile 2 Nkwen,at,suggest_landmark,G-BAM-0311,pickup,true
+Q3532,I dey for Mile 2 Junction (Nkwen Park),BAM-0311,BAM-0311,,pickup,pidgin,Mile 2 Nkwen,at,suggest_landmark,G-BAM-0311,pickup,true
+Q3542,Drop me for Mile 2 Junction (Nkwen Park),BAM-0311,,BAM-0311,destination,english,Mile 2 Nkwen,at,suggest_landmark,G-BAM-0311,destination,true
+Q3538,Take me to Mile 2 Junction (Nkwen Park),BAM-0311,,BAM-0311,destination,english,Mile 2 Nkwen,at,suggest_landmark,G-BAM-0311,destination,true
+Q3540,I want go Mile 2 Junction (Nkwen Park),BAM-0311,,BAM-0311,destination,english,Mile 2 Nkwen,at,suggest_landmark,G-BAM-0311,destination,true
+Q3534,Come carry me for Mile 2 Junction (Nkwen Park),BAM-0311,BAM-0311,,pickup,pidgin,Mile 2 Nkwen,at,suggest_landmark,G-BAM-0311,pickup,true
+Q3533,Come pick me for Mile 2 Junction (Nkwen Park),BAM-0311,BAM-0311,,pickup,pidgin,Mile 2 Nkwen,at,suggest_landmark,G-BAM-0311,pickup,true
+Q3536,I dey near Mile 2 Junction (Nkwen Park),BAM-0311,BAM-0311,,pickup,pidgin,Mile 2 Nkwen,near,suggest_landmark,G-BAM-0311,pickup,true
+Q3537,Pick me up at Mile 2 Junction (Nkwen Park),BAM-0311,BAM-0311,,pickup,english,Mile 2 Nkwen,at,suggest_landmark,G-BAM-0311,pickup,true
+Q3541,Go to Mile 2 Junction (Nkwen Park),BAM-0311,,BAM-0311,destination,english,Mile 2 Nkwen,at,suggest_landmark,G-BAM-0311,destination,true
+Q3231,Drop me at Mile 90,BAM-0283,,BAM-0283,destination,english,Mile 90,at,suggest_landmark,G-BAM-0283,destination,true
+Q3227,My pickup is at Mile 90,BAM-0283,BAM-0283,,pickup,english,Mile 90,at,suggest_landmark,G-BAM-0283,pickup,true
+Q3232,I want go Mile 90,BAM-0283,,BAM-0283,destination,english,Mile 90,at,suggest_landmark,G-BAM-0283,destination,true
+Q3234,Drop me for Mile 90,BAM-0283,,BAM-0283,destination,english,Mile 90,at,suggest_landmark,G-BAM-0283,destination,true
+Q3226,Come carry me for Mile 90,BAM-0283,BAM-0283,,pickup,pidgin,Mile 90,at,suggest_landmark,G-BAM-0283,pickup,true
+Q3229,Pick me up at Mile 90,BAM-0283,BAM-0283,,pickup,english,Mile 90,at,suggest_landmark,G-BAM-0283,pickup,true
+Q3225,Come pick me for Mile 90,BAM-0283,BAM-0283,,pickup,pidgin,Mile 90,at,suggest_landmark,G-BAM-0283,pickup,true
+Q3224,I dey for Mile 90,BAM-0283,BAM-0283,,pickup,pidgin,Mile 90,at,suggest_landmark,G-BAM-0283,pickup,true
+Q3233,Go to Mile 90,BAM-0283,,BAM-0283,destination,english,Mile 90,at,suggest_landmark,G-BAM-0283,destination,true
+Q3230,Take me to Mile 90,BAM-0283,,BAM-0283,destination,english,Mile 90,at,suggest_landmark,G-BAM-0283,destination,true
+Q3228,I dey near Mile 90,BAM-0283,BAM-0283,,pickup,pidgin,Mile 90,near,suggest_landmark,G-BAM-0283,pickup,true
+Q1146,Come pick me for Awanwu Street,BAM-0094,BAM-0094,,pickup,pidgin,Bamenda Central,at,suggest_landmark,G-BAM-0094,pickup,true
+Q1151,Take me to Awanwu Street,BAM-0094,,BAM-0094,destination,english,Bamenda Central,at,suggest_landmark,G-BAM-0094,destination,true
+Q1150,Pick me up at Awanwu Street,BAM-0094,BAM-0094,,pickup,english,Bamenda Central,at,suggest_landmark,G-BAM-0094,pickup,true
+Q1147,Come carry me for Awanwu Street,BAM-0094,BAM-0094,,pickup,pidgin,Bamenda Central,at,suggest_landmark,G-BAM-0094,pickup,true
+Q1149,I dey near Awanwu Street,BAM-0094,BAM-0094,,pickup,pidgin,Bamenda Central,near,suggest_landmark,G-BAM-0094,pickup,true
+Q1154,Go to Awanwu Street,BAM-0094,,BAM-0094,destination,english,Bamenda Central,at,suggest_landmark,G-BAM-0094,destination,true
+Q1153,I want go Awanwu Street,BAM-0094,,BAM-0094,destination,english,Bamenda Central,at,suggest_landmark,G-BAM-0094,destination,true
+Q1145,I dey for Awanwu Street,BAM-0094,BAM-0094,,pickup,pidgin,Bamenda Central,at,suggest_landmark,G-BAM-0094,pickup,true
+Q1152,Drop me at Awanwu Street,BAM-0094,,BAM-0094,destination,english,Bamenda Central,at,suggest_landmark,G-BAM-0094,destination,true
+Q1155,Drop me for Awanwu Street,BAM-0094,,BAM-0094,destination,english,Bamenda Central,at,suggest_landmark,G-BAM-0094,destination,true
+Q1148,My pickup is at Awanwu Street,BAM-0094,BAM-0094,,pickup,english,Bamenda Central,at,suggest_landmark,G-BAM-0094,pickup,true
+Q3759,From Oilibya to Total Nkwen,,BAM-0257,BAM-0258,route,english,,at,suggest_landmark,ROUTE-128,route,true
+Q0588,I dey near Nkwen Main Market,BAM-0043,BAM-0043,,pickup,pidgin,Nkwen,near,suggest_landmark,G-BAM-0043,pickup,true
+Q0589,Pick me up at Nkwen Main Market,BAM-0043,BAM-0043,,pickup,english,Nkwen,at,suggest_landmark,G-BAM-0043,pickup,true
+Q0594,Drop me for Nkwen Main Market,BAM-0043,,BAM-0043,destination,english,Nkwen,at,suggest_landmark,G-BAM-0043,destination,true
+Q0585,Come pick me for Nkwen Main Market,BAM-0043,BAM-0043,,pickup,pidgin,Nkwen,at,suggest_landmark,G-BAM-0043,pickup,true
+Q0584,I dey for Nkwen Main Market,BAM-0043,BAM-0043,,pickup,pidgin,Nkwen,at,suggest_landmark,G-BAM-0043,pickup,true
+Q0591,Drop me at Nkwen Main Market,BAM-0043,,BAM-0043,destination,english,Nkwen,at,suggest_landmark,G-BAM-0043,destination,true
+Q0593,Go to Nkwen Main Market,BAM-0043,,BAM-0043,destination,english,Nkwen,at,suggest_landmark,G-BAM-0043,destination,true
+Q0590,Take me to Nkwen Main Market,BAM-0043,,BAM-0043,destination,english,Nkwen,at,suggest_landmark,G-BAM-0043,destination,true
+Q0586,Come carry me for Nkwen Main Market,BAM-0043,BAM-0043,,pickup,pidgin,Nkwen,at,suggest_landmark,G-BAM-0043,pickup,true
+Q0592,I want go Nkwen Main Market,BAM-0043,,BAM-0043,destination,english,Nkwen,at,suggest_landmark,G-BAM-0043,destination,true
+Q0587,My pickup is at Nkwen Main Market,BAM-0043,BAM-0043,,pickup,english,Nkwen,at,suggest_landmark,G-BAM-0043,pickup,true
+Q3705,From MRS to Nchoubu Junction,,BAM-0149,BAM-0150,route,english,,at,suggest_landmark,ROUTE-74,route,true
+Q2706,Drop me for St Michael's Parish,BAM-0235,,BAM-0235,destination,english,Bamenda,at,suggest_landmark,G-BAM-0235,destination,true
+Q2701,Pick me up at St Michael's Parish,BAM-0235,BAM-0235,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0235,pickup,true
+Q2697,Come pick me for St Michael's Parish,BAM-0235,BAM-0235,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0235,pickup,true
+Q2702,Take me to St Michael's Parish,BAM-0235,,BAM-0235,destination,english,Bamenda,at,suggest_landmark,G-BAM-0235,destination,true
+Q2696,I dey for St Michael's Parish,BAM-0235,BAM-0235,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0235,pickup,true
+Q2699,My pickup is at St Michael's Parish,BAM-0235,BAM-0235,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0235,pickup,true
+Q2698,Come carry me for St Michael's Parish,BAM-0235,BAM-0235,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0235,pickup,true
+Q2700,I dey near St Michael's Parish,BAM-0235,BAM-0235,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0235,pickup,true
+Q2705,Go to St Michael's Parish,BAM-0235,,BAM-0235,destination,english,Bamenda,at,suggest_landmark,G-BAM-0235,destination,true
+Q2703,Drop me at St Michael's Parish,BAM-0235,,BAM-0235,destination,english,Bamenda,at,suggest_landmark,G-BAM-0235,destination,true
+Q2704,I want go St Michael's Parish,BAM-0235,,BAM-0235,destination,english,Bamenda,at,suggest_landmark,G-BAM-0235,destination,true
+Q2134,Drop me for Ambuscarde,BAM-0183,,BAM-0183,destination,english,Bamenda,at,suggest_landmark,G-BAM-0183,destination,true
+Q2128,I dey near Ambuscarde,BAM-0183,BAM-0183,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0183,pickup,true
+Q2126,Come carry me for Ambuscarde,BAM-0183,BAM-0183,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0183,pickup,true
+Q2129,Pick me up at Ambuscarde,BAM-0183,BAM-0183,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0183,pickup,true
+Q2133,Go to Ambuscarde,BAM-0183,,BAM-0183,destination,english,Bamenda,at,suggest_landmark,G-BAM-0183,destination,true
+Q2132,I want go Ambuscarde,BAM-0183,,BAM-0183,destination,english,Bamenda,at,suggest_landmark,G-BAM-0183,destination,true
+Q2130,Take me to Ambuscarde,BAM-0183,,BAM-0183,destination,english,Bamenda,at,suggest_landmark,G-BAM-0183,destination,true
+Q2124,I dey for Ambuscarde,BAM-0183,BAM-0183,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0183,pickup,true
+Q2125,Come pick me for Ambuscarde,BAM-0183,BAM-0183,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0183,pickup,true
+Q2131,Drop me at Ambuscarde,BAM-0183,,BAM-0183,destination,english,Bamenda,at,suggest_landmark,G-BAM-0183,destination,true
+Q2127,My pickup is at Ambuscarde,BAM-0183,BAM-0183,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0183,pickup,true
+Q3703,From Bayele to Museum,,BAM-0145,BAM-0146,route,english,,at,suggest_landmark,ROUTE-72,route,true
+Q3680,From Fundzon Street to Ghana Street,,BAM-0099,BAM-0100,route,english,,at,suggest_landmark,ROUTE-49,route,true
+Q3362,Take me to City Chemist Pharmacy,BAM-0295,,BAM-0295,destination,english,City Chemist,at,suggest_landmark,G-BAM-0295,destination,true
+Q3361,Pick me up at City Chemist Pharmacy,BAM-0295,BAM-0295,,pickup,english,City Chemist,at,suggest_landmark,G-BAM-0295,pickup,true
+Q3358,Come carry me for City Chemist Pharmacy,BAM-0295,BAM-0295,,pickup,pidgin,City Chemist,at,suggest_landmark,G-BAM-0295,pickup,true
+Q3360,I dey near City Chemist Pharmacy,BAM-0295,BAM-0295,,pickup,pidgin,City Chemist,near,suggest_landmark,G-BAM-0295,pickup,true
+Q3364,I want go City Chemist Pharmacy,BAM-0295,,BAM-0295,destination,english,City Chemist,at,suggest_landmark,G-BAM-0295,destination,true
+Q3366,Drop me for City Chemist Pharmacy,BAM-0295,,BAM-0295,destination,english,City Chemist,at,suggest_landmark,G-BAM-0295,destination,true
+Q3357,Come pick me for City Chemist Pharmacy,BAM-0295,BAM-0295,,pickup,pidgin,City Chemist,at,suggest_landmark,G-BAM-0295,pickup,true
+Q3365,Go to City Chemist Pharmacy,BAM-0295,,BAM-0295,destination,english,City Chemist,at,suggest_landmark,G-BAM-0295,destination,true
+Q3363,Drop me at City Chemist Pharmacy,BAM-0295,,BAM-0295,destination,english,City Chemist,at,suggest_landmark,G-BAM-0295,destination,true
+Q3356,I dey for City Chemist Pharmacy,BAM-0295,BAM-0295,,pickup,pidgin,City Chemist,at,suggest_landmark,G-BAM-0295,pickup,true
+Q3359,My pickup is at City Chemist Pharmacy,BAM-0295,BAM-0295,,pickup,english,City Chemist,at,suggest_landmark,G-BAM-0295,pickup,true
+Q1868,I want go SCB Cameroun,BAM-0159,,BAM-0159,destination,english,Bamenda,at,suggest_landmark,G-BAM-0159,destination,true
+Q1861,Come pick me for SCB Cameroun,BAM-0159,BAM-0159,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0159,pickup,true
+Q1870,Drop me for SCB Cameroun,BAM-0159,,BAM-0159,destination,english,Bamenda,at,suggest_landmark,G-BAM-0159,destination,true
+Q1869,Go to SCB Cameroun,BAM-0159,,BAM-0159,destination,english,Bamenda,at,suggest_landmark,G-BAM-0159,destination,true
+Q1865,Pick me up at SCB Cameroun,BAM-0159,BAM-0159,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0159,pickup,true
+Q1864,I dey near SCB Cameroun,BAM-0159,BAM-0159,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0159,pickup,true
+Q1862,Come carry me for SCB Cameroun,BAM-0159,BAM-0159,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0159,pickup,true
+Q1866,Take me to SCB Cameroun,BAM-0159,,BAM-0159,destination,english,Bamenda,at,suggest_landmark,G-BAM-0159,destination,true
+Q1867,Drop me at SCB Cameroun,BAM-0159,,BAM-0159,destination,english,Bamenda,at,suggest_landmark,G-BAM-0159,destination,true
+Q1860,I dey for SCB Cameroun,BAM-0159,BAM-0159,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0159,pickup,true
+Q1863,My pickup is at SCB Cameroun,BAM-0159,BAM-0159,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0159,pickup,true
+Q3715,From Doctor Azang to Ebua's Residence,,BAM-0169,BAM-0170,route,english,,at,suggest_landmark,ROUTE-84,route,true
+Q3576,I dey for Bamenda Main Market / Food Market,BAM-0315,BAM-0315,,pickup,pidgin,Food Market,at,suggest_landmark,G-BAM-0315,pickup,true
+Q3577,Come pick me for Bamenda Main Market / Food Market,BAM-0315,BAM-0315,,pickup,pidgin,Food Market,at,suggest_landmark,G-BAM-0315,pickup,true
+Q3585,Go to Bamenda Main Market / Food Market,BAM-0315,,BAM-0315,destination,english,Food Market,at,suggest_landmark,G-BAM-0315,destination,true
+Q3580,I dey near Bamenda Main Market / Food Market,BAM-0315,BAM-0315,,pickup,pidgin,Food Market,near,suggest_landmark,G-BAM-0315,pickup,true
+Q3586,Drop me for Bamenda Main Market / Food Market,BAM-0315,,BAM-0315,destination,english,Food Market,at,suggest_landmark,G-BAM-0315,destination,true
+Q3579,My pickup is at Bamenda Main Market / Food Market,BAM-0315,BAM-0315,,pickup,english,Food Market,at,suggest_landmark,G-BAM-0315,pickup,true
+Q3584,I want go Bamenda Main Market / Food Market,BAM-0315,,BAM-0315,destination,english,Food Market,at,suggest_landmark,G-BAM-0315,destination,true
+Q3582,Take me to Bamenda Main Market / Food Market,BAM-0315,,BAM-0315,destination,english,Food Market,at,suggest_landmark,G-BAM-0315,destination,true
+Q3583,Drop me at Bamenda Main Market / Food Market,BAM-0315,,BAM-0315,destination,english,Food Market,at,suggest_landmark,G-BAM-0315,destination,true
+Q3581,Pick me up at Bamenda Main Market / Food Market,BAM-0315,BAM-0315,,pickup,english,Food Market,at,suggest_landmark,G-BAM-0315,pickup,true
+Q3578,Come carry me for Bamenda Main Market / Food Market,BAM-0315,BAM-0315,,pickup,pidgin,Food Market,at,suggest_landmark,G-BAM-0315,pickup,true
+Q0507,I dey for Mile 8 Motor Park,BAM-0038,BAM-0038,,pickup,pidgin,Mile 8,at,suggest_landmark,G-BAM-0038,pickup,true
+Q0513,Take me to Mile 8 Motor Park,BAM-0038,,BAM-0038,destination,english,Mile 8,at,suggest_landmark,G-BAM-0038,destination,true
+Q0514,Drop me at Mile 8 Motor Park,BAM-0038,,BAM-0038,destination,english,Mile 8,at,suggest_landmark,G-BAM-0038,destination,true
+Q0512,Pick me up at Mile 8 Motor Park,BAM-0038,BAM-0038,,pickup,english,Mile 8,at,suggest_landmark,G-BAM-0038,pickup,true
+Q0515,I want go Mile 8 Motor Park,BAM-0038,,BAM-0038,destination,english,Mile 8,at,suggest_landmark,G-BAM-0038,destination,true
+Q0516,Go to Mile 8 Motor Park,BAM-0038,,BAM-0038,destination,english,Mile 8,at,suggest_landmark,G-BAM-0038,destination,true
+Q0511,I dey near Mile 8 Motor Park,BAM-0038,BAM-0038,,pickup,pidgin,Mile 8,near,suggest_landmark,G-BAM-0038,pickup,true
+Q0508,Come pick me for Mile 8 Motor Park,BAM-0038,BAM-0038,,pickup,pidgin,Mile 8,at,suggest_landmark,G-BAM-0038,pickup,true
+Q0509,Come carry me for Mile 8 Motor Park,BAM-0038,BAM-0038,,pickup,pidgin,Mile 8,at,suggest_landmark,G-BAM-0038,pickup,true
+Q0510,My pickup is at Mile 8 Motor Park,BAM-0038,BAM-0038,,pickup,english,Mile 8,at,suggest_landmark,G-BAM-0038,pickup,true
+Q0517,Drop me for Mile 8 Motor Park,BAM-0038,,BAM-0038,destination,english,Mile 8,at,suggest_landmark,G-BAM-0038,destination,true
+Q2870,Go to Nchoubu Street,BAM-0250,,BAM-0250,destination,english,Bamenda,at,suggest_landmark,G-BAM-0250,destination,true
+Q2862,Come pick me for Nchoubu Street,BAM-0250,BAM-0250,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0250,pickup,true
+Q2868,Drop me at Nchoubu Street,BAM-0250,,BAM-0250,destination,english,Bamenda,at,suggest_landmark,G-BAM-0250,destination,true
+Q2871,Drop me for Nchoubu Street,BAM-0250,,BAM-0250,destination,english,Bamenda,at,suggest_landmark,G-BAM-0250,destination,true
+Q2865,I dey near Nchoubu Street,BAM-0250,BAM-0250,,pickup,pidgin,Bamenda,near,suggest_landmark,G-BAM-0250,pickup,true
+Q2869,I want go Nchoubu Street,BAM-0250,,BAM-0250,destination,english,Bamenda,at,suggest_landmark,G-BAM-0250,destination,true
+Q2866,Pick me up at Nchoubu Street,BAM-0250,BAM-0250,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0250,pickup,true
+Q2864,My pickup is at Nchoubu Street,BAM-0250,BAM-0250,,pickup,english,Bamenda,at,suggest_landmark,G-BAM-0250,pickup,true
+Q2863,Come carry me for Nchoubu Street,BAM-0250,BAM-0250,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0250,pickup,true
+Q2867,Take me to Nchoubu Street,BAM-0250,,BAM-0250,destination,english,Bamenda,at,suggest_landmark,G-BAM-0250,destination,true
+Q2861,I dey for Nchoubu Street,BAM-0250,BAM-0250,,pickup,pidgin,Bamenda,at,suggest_landmark,G-BAM-0250,pickup,true
+Q3687,From Wum Road to Foncha Street,,BAM-0113,BAM-0114,route,english,,at,suggest_landmark,ROUTE-56,route,true
+Q3721,From Hotel Blue Pearl to École primaire privée St Agnes,,BAM-0181,BAM-0182,route,english,,at,suggest_landmark,ROUTE-90,route,true
+Q3716,"From My house Bamenda, Nitob 1 to Alatakoh, Bamenda",,BAM-0171,BAM-0172,route,english,,at,suggest_landmark,ROUTE-85,route,true
+Q3729,From Savannah Street to GGTC Road,,BAM-0197,BAM-0198,route,english,,at,suggest_landmark,ROUTE-98,route,true
+Q3747,From Bamenda food market to Bamenda III Townhall,,BAM-0233,BAM-0234,route,english,,at,suggest_landmark,ROUTE-116,route,true
+Q3749,From Ngomgham Street to Bamenda Urban Council,,BAM-0237,BAM-0238,route,english,,at,suggest_landmark,ROUTE-118,route,true
+Q3665,From Abangoh to Menka,,BAM-0069,BAM-0070,route,english,,at,suggest_landmark,ROUTE-34,route,true
+Q3763,From Jubilee Gospel Centre to Saint Joseph's Cathedral,,BAM-0265,BAM-0266,route,english,,at,suggest_landmark,ROUTE-132,route,true
+Q3723,From DeGrace to Pa Ngo Residence,,BAM-0185,BAM-0186,route,english,,at,suggest_landmark,ROUTE-92,route,true
+Q3787,From Mile 1 Junction Up Station to Governor's Junction Up Station,,BAM-0313,BAM-0314,route,english,,at,suggest_landmark,ROUTE-156,route,true
+Q3776,From Road to Bafut (Mankon-Bafut Axis) to Military Hospital Up Station,,BAM-0291,BAM-0292,route,english,,at,suggest_landmark,ROUTE-145,route,true
+Q3728,From Déchargement N2 to Cow Street,,BAM-0195,BAM-0196,route,english,,at,suggest_landmark,ROUTE-97,route,true
+Q3657,"From Moyo Corner to Hot Spot, Ntenefor",,BAM-0053,BAM-0054,route,english,,at,suggest_landmark,ROUTE-26,route,true
+Q3792,Where is the junction,,,,unknown,english,,,no_match,UNKNOWN-2,unknown,true
+Q3700,From Balewa to Chomba,,BAM-0139,BAM-0140,route,english,,at,suggest_landmark,ROUTE-69,route,true
+Q3779,From National Polytechnic University Institute (NPUI) to Bamenda University of Science and Technology (BUST),,BAM-0297,BAM-0298,route,english,,at,suggest_landmark,ROUTE-148,route,true
+Q3640,From Governor's Junction to Noble Man Junction,,BAM-0019,BAM-0020,route,english,,at,suggest_landmark,ROUTE-9,route,true
+Q3756,From Taniform University Bamenda to PC Ngomgham,,BAM-0251,BAM-0252,route,english,,at,suggest_landmark,ROUTE-125,route,true
+Q3694,From Musang to Mulang,,BAM-0127,BAM-0128,route,english,,at,suggest_landmark,ROUTE-63,route,true
+Q3701,From Mboutou to Nsongwa,,BAM-0141,BAM-0142,route,english,,at,suggest_landmark,ROUTE-70,route,true
+Q3769,From Upstation to Jua Hotel,,BAM-0277,BAM-0278,route,english,,at,suggest_landmark,ROUTE-138,route,true
+Q3709,From Tecno to Afriland First Bank,,BAM-0157,BAM-0158,route,english,,at,suggest_landmark,ROUTE-78,route,true
+Q3781,From PS Ntamulung (Presbyterian School) to Government Primary School Old Town,,BAM-0301,BAM-0302,route,english,,at,suggest_landmark,ROUTE-150,route,true
+Q3688,From Bamenda to VATICAN EXPRESS,,BAM-0115,BAM-0116,route,english,,at,suggest_landmark,ROUTE-57,route,true
+Q3784,From Full Gospel Mission Bamenda to Bamenda Central Mosque (Old Town),,BAM-0307,BAM-0308,route,english,,at,suggest_landmark,ROUTE-153,route,true
+Q3685,From Tangwani Street to Treasury Street,,BAM-0109,BAM-0110,route,english,,at,suggest_landmark,ROUTE-54,route,true

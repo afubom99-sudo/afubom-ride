@@ -1,0 +1,20 @@
+alias_id,landmark_id,alias,language,alias_status,source_url
+AL-0001,BAM-0002,Mile Three Guinness,en,candidate,
+AL-0002,BAM-0002,M3 Guinness,en,candidate,
+AL-0003,BAM-0006,Mile Four Nkwen,en,candidate,
+AL-0004,BAM-0006,M4 Nkwen,en,candidate,
+AL-0005,BAM-0003,Foncha Jct,en,candidate,
+AL-0006,BAM-0004,La Liga Mile 4,en,candidate,
+AL-0007,BAM-0004,Laliga M4,en,candidate,
+AL-0008,BAM-0010,FGM Mile 4,en,candidate,
+AL-0009,BAM-0010,Full Gospel Mile Four,en,candidate,
+AL-0010,BAM-0041,Main Market,en,candidate,
+AL-0011,BAM-0041,Big Market,en,candidate,
+AL-0012,BAM-0064,Commercial Ave,en,candidate,
+AL-0013,BAM-0063,Upstation,en,candidate,
+AL-0014,BAM-0025,Hospital Round About,en,candidate,
+AL-0015,BAM-0018,Governor's Junction,en,candidate,
+AL-0016,BAM-0175,Y'ems Group Incorporated,name-tag,source-listed,https://www.openstreetmap.org/node/5293767121
+AL-0017,BAM-0188,UN OCHA,name-tag,source-listed,https://www.openstreetmap.org/node/8375418468
+AL-0018,BAM-0210,"Ministère de l'Economie, de la Planification et de l'Aménagement du Territoire",name-tag,source-listed,https://www.openstreetmap.org/way/279093479
+AL-0019,BAM-0276,UN Common Office,name-tag,source-listed,https://www.openstreetmap.org/way/901610177

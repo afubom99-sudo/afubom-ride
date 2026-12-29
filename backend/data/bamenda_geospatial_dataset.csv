@@ -1,0 +1,67 @@
+id,name,category,sub_category,quarter,subdivision,latitude,longitude,accessibility,traffic_level,notes
+qtr_001,Up Station,quarter,administrative_residential,Up Station,Bamenda I,5.9515,10.1535,paved_hill_road,low,"Elevated administrative center above escarpment; Governor's Office, Ayaba Hotel"
+qtr_002,Bamendankwe,quarter,village_suburb,Bamendankwe,Bamenda I,5.942,10.168,paved_to_graded,low,Historic Bamendankwe fondom and residential hillside quarter
+qtr_003,Commercial Avenue,quarter,commercial_hub,Commercial Avenue,Bamenda II,5.96,10.146,paved_main_road,very_high,"Main business strip, banks, markets, shops"
+qtr_004,Old Town,quarter,residential_commercial,Old Town,Bamenda II,5.9635,10.152,paved_and_narrow_lanes,high,Historic neighborhood with strong Muslim community and central mosque
+qtr_005,Ntamulung,quarter,residential_commercial,Ntamulung,Bamenda II,5.9648,10.1425,paved_to_graded,medium,Dense residential zone near Hospital Roundabout and Azire
+qtr_006,Azire,quarter,residential_commercial,Azire,Bamenda II,5.9618,10.139,paved_to_graded,medium,Home to Azire Cooperative Credit Union and residential compounds
+qtr_007,Ntarinkon,quarter,residential_commercial,Ntarinkon,Bamenda II,5.9685,10.1355,paved_to_graded,medium,Known for Ntarinkon Market and Ntarinkon Cooperative Credit Union
+qtr_008,Mankon,quarter,suburb_fondom,Mankon,Bamenda II,5.975,10.125,paved_to_graded,medium,Major suburb hosting Mankon Fon's Palace and historic colleges
+qtr_009,Mile 90,quarter,transport_residential,Mile 90,Bamenda II,5.9742,10.1365,paved_main_road,high,"Major transit hub connecting Bafut, Wum, and Batibo routes"
+qtr_010,Mulang,quarter,residential,Mulang,Bamenda II,5.968,10.1415,graded_secondary_road,medium,Residential quarter bordering Ntarinkon and Mile 90
+qtr_011,Musang,quarter,residential,Musang,Bamenda II,5.9605,10.136,graded_secondary_road,low,Residential quarter near Bamenda II Council area
+qtr_012,Nitop,quarter,residential,Nitop,Bamenda II,5.971,10.145,graded_secondary_road,low,Quiet residential area inside Mankon/Bamenda II
+qtr_013,Nkwen (Mile 2 - Mile 4),quarter,commercial_residential,Nkwen,Bamenda III,5.972,10.172,paved_main_road,high,Fast-growing corridor along the Ring Road toward Bambili
+qtr_014,Mile 4 Nkwen,quarter,commercial_residential,Mile 4 Nkwen,Bamenda III,5.9805,10.1812,paved_main_road,high,"Major junction, market, and commercial center in Bamenda III"
+qtr_015,Bayelle,quarter,residential,Bayelle,Bamenda III,5.9735,10.165,paved_to_graded,medium,Notable for Bayelle Catholic Church and residential streets
+qtr_016,Ndobo / Mile 7 Nkwen,quarter,university_residential,Mile 7 Nkwen,Bamenda III,6.001,10.201,paved_main_road,medium,Student housing and technical university corridor
+qtr_017,Bambili,quarter,university_town,Bambili,Tubah,6.0125,10.2581,paved_highway,high,University of Bamenda hub; dense student hostels and commercial strip
+str_001,Commercial Avenue,street,arterial_road,Commercial Avenue,Bamenda II,5.9602,10.1462,paved_main_road,very_high,2.5 km primary commercial corridor in front of Main Market
+str_002,Sonac Street,street,commercial_street,Commercial Avenue,Bamenda II,5.9615,10.1475,paved_main_road,high,Connects toward Food Market and Main Market
+str_003,Savana Street,street,commercial_street,Commercial Avenue,Bamenda II,5.962,10.1488,paved_main_road,high,Parallel commercial street near Main Market
+str_004,Longla Street,street,secondary_road,Nkwen,Bamenda III,5.9688,10.1602,paved_main_road,medium,2.1 km connecting street in central Bamenda
+str_005,Ndamukong Street,street,secondary_road,Nkwen,Bamenda III,5.9695,10.163,paved_main_road,medium,2.1 km urban connector road
+str_006,Foncha Street,street,secondary_road,Nkwen,Bamenda III,5.9698,10.1615,paved_main_road,medium,1.9 km major Nkwen access street
+str_007,St. Paul's Road,street,secondary_road,Nkwen,Bamenda III,5.9712,10.166,paved_to_graded,medium,1.3 km road serving St. Paul's area in Nkwen
+str_008,Mafo Street,street,residential_street,Nkwen,Bamenda III,5.9675,10.159,graded_secondary_road,low,1.1 km residential street
+str_009,Angwafo Street,street,residential_street,Mankon,Bamenda II,5.966,10.138,graded_secondary_road,low,Named street in Mankon/Bamenda urban grid
+str_010,Awanwu Street,street,residential_street,Bamenda Central,Bamenda II,5.964,10.144,graded_secondary_road,low,Urban street in central Bamenda
+str_011,Azire Street,street,residential_street,Azire,Bamenda II,5.962,10.1395,paved_to_graded,medium,Main access street through Azire quarter
+str_012,New Access Road,street,arterial_road,Up Station / Nkwen,Bamenda I,5.956,10.16,paved_main_road,medium,6.5 km bypass/access corridor
+str_013,Road to Bafut (Mankon-Bafut Axis),street,highway,Mile 90 / Mankon,Bamenda II,5.978,10.134,paved_highway,high,5.5 km urban stretch leading north toward Bafut
+hsp_001,Bamenda Regional Hospital,hospital,public_hospital,Hospital Roundabout,Bamenda II,5.9585,10.1432,paved_main_road,high,Primary referral hospital for the Northwest Region
+hsp_002,Military Hospital Up Station,hospital,military_hospital,Up Station,Bamenda I,5.951,10.1518,paved_hill_road,low,Historic military medical facility in Up Station
+hsp_003,Nkwen Baptist Health Centre,hospital,mission_clinic,Nkwen,Bamenda III,5.9728,10.1715,paved_main_road,medium,CBC Health Services clinic in Nkwen
+hsp_004,Mbingo / St. Mary Soledad Hospital (Nkwen),hospital,mission_hospital,Nkwen,Bamenda III,5.979,10.178,paved_main_road,medium,Major faith-based hospital facility
+hsp_005,City Chemist Pharmacy,hospital,pharmacy,City Chemist,Bamenda II,5.9612,10.1495,paved_main_road,high,Iconic landmark pharmacy at City Chemist Roundabout
+sch_001,University of Bamenda (UBa),school,public_university,Bambili,Tubah,6.0125,10.2581,paved_highway,high,Main public university serving the Northwest Region
+sch_002,National Polytechnic University Institute (NPUI),school,private_university,Mile 7 Nkwen,Bamenda III,6.0012,10.2015,paved_main_road,medium,Major private higher education institute
+sch_003,Bamenda University of Science and Technology (BUST),school,private_university,Nkwen,Bamenda III,5.9775,10.1755,paved_main_road,medium,Private university operational since 1998
+sch_004,GBHS Bamenda (Up Station),school,secondary_school,Up Station,Bamenda I,5.9488,10.1552,paved_hill_road,medium,Government Bilingual High School
+sch_005,Sacred Heart College Mankon,school,secondary_school,Mankon,Bamenda II,5.9731,10.1258,paved_to_graded,medium,Prominent Catholic boys' boarding college
+sch_006,Our Lady of Lourdes College Mankon,school,secondary_school,Mankon,Bamenda II,5.9665,10.1302,graded_secondary_road,low,Prominent Catholic girls' boarding college
+sch_007,PS Ntamulung (Presbyterian School),school,primary_school,Ntamulung,Bamenda II,5.9652,10.1418,graded_secondary_road,low,Historic primary school in Ntamulung
+sch_008,Government Primary School Old Town,school,primary_school,Old Town,Bamenda II,5.9638,10.1515,paved_to_graded,medium,Well-known historic government primary school
+chr_001,St. Joseph's Metropolitan Cathedral,church,catholic,Big Mankon,Bamenda II,5.9702,10.1325,paved_main_road,medium,Seat of the Roman Catholic Archdiocese of Bamenda
+chr_002,Bayelle Catholic Church,church,catholic,Bayelle,Bamenda III,5.9738,10.1652,paved_to_graded,medium,Popular Catholic church notable for its adjacent cemetery
+chr_003,Presbyterian Church (PC) Ntamulung,church,presbyterian,Ntamulung,Bamenda II,5.9645,10.1412,paved_to_graded,medium,Historic PCC congregation with bell tower and hall
+chr_004,Cameroon Baptist Convention (CBC) Church Center Nkwen,church,baptist,Nkwen,Bamenda III,5.9705,10.167,paved_main_road,medium,CBC administrative and worship center
+chr_005,Full Gospel Mission Bamenda,church,pentecostal,Nkwen,Bamenda III,5.969,10.1645,paved_main_road,medium,Major Pentecostal congregation
+chr_006,Bamenda Central Mosque (Old Town),church,mosque,Old Town,Bamenda II,5.9632,10.1528,paved_and_narrow_lanes,high,Primary mosque serving Old Town's Muslim community
+pub_001,Commercial Avenue Roundabout,public_place,junction_hub,Commercial Avenue,Bamenda II,5.9597,10.1459,paved_main_road,very_high,Central transit and dispatch landmark
+pub_002,Hospital Roundabout,public_place,junction_hub,Mankon,Bamenda II,5.9591,10.1425,paved_main_road,high,"Major junction connecting Hospital, Mankon, and Commercial Ave"
+pub_003,City Chemist Roundabout,public_place,junction_hub,City Chemist,Bamenda II,5.9612,10.1495,paved_main_road,high,Core downtown junction and motorcycle pickup hub
+pub_004,Finance Junction,public_place,junction_hub,Commercial Avenue,Bamenda II,5.9628,10.1465,paved_main_road,high,Busy commercial junction near banks
+pub_005,Mile 2 Junction (Nkwen Park),public_place,transport_hub,Mile 2 Nkwen,Bamenda III,5.9682,10.1688,paved_main_road,high,Key intercity park and dispatch hub
+pub_006,Mile 4 Nkwen Junction,public_place,junction_hub,Mile 4 Nkwen,Bamenda III,5.9805,10.1812,paved_main_road,high,Major transit junction in Bamenda III
+pub_007,Veterinary Junction,public_place,junction_hub,Nkwen,Bamenda III,5.9718,10.1695,paved_main_road,high,Well-known Nkwen landmark junction
+pub_008,Nangah Junction,public_place,junction_hub,Nkwen,Bamenda III,5.975,10.174,paved_main_road,medium,Known landmark junction along Nkwen corridor
+pub_009,Ngeng Junction,public_place,junction_hub,Up Station,Bamenda I,5.9535,10.148,paved_hill_road,medium,Key junction linking Up Station hill to downtown
+pub_010,Mile 1 Junction Up Station,public_place,junction_hub,Up Station,Bamenda I,5.9525,10.151,paved_hill_road,medium,Gateway junction at the top of Station Hill
+pub_011,Governor's Junction Up Station,public_place,government_landmark,Up Station,Bamenda I,5.9501,10.1539,paved_hill_road,low,Near Northwest Regional Governor's Office
+pub_012,Bamenda Main Market / Food Market,public_place,market,Food Market,Bamenda II,5.9634,10.1481,congested_mixed,very_high,Primary retail and food market in Bamenda
+pub_013,Ntarinkon Market,public_place,market,Ntarinkon,Bamenda II,5.9682,10.1362,paved_to_graded,high,Major neighborhood market in Bamenda II
+pub_014,Ayaba Hotel,building,hospitality,Up Station,Bamenda I,5.9522,10.1528,paved_hill_road,low,Iconic hillside hotel overlooking the city
+pub_015,Mankon Fon's Palace,building,cultural_site,Mankon,Bamenda II,5.9845,10.1211,paved_to_graded,low,Traditional palace and museum
+pub_016,Bafut / Mile 90 Motor Park,public_place,transport_hub,Mile 90,Bamenda II,5.9742,10.1365,paved_main_road,high,Intercity transport hub
+pub_017,NTACCUL (Up Station),building,financial_landmark,Up Station,Bamenda I,5.9508,10.1532,paved_hill_road,low,Ntarinkon Cooperative Credit Union HQ building / landmark

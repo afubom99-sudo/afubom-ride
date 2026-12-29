@@ -8,7 +8,7 @@ from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
 from backend.app.core.config import get_settings
 
-from backend.app.api.v1 import admin, auth, bookings, complaints, notifications, payments, reviews, riders, tracking, users
+from backend.app.api.v1 import admin, auth, bookings, complaints, locations, notifications, payments, reviews, riders, tracking, users
 from backend.app.db.session import Base, engine
 from backend.app.models import (
     Booking,
@@ -75,6 +75,7 @@ app.include_router(payments.router, prefix="/api/v1")
 app.include_router(reviews.router, prefix="/api/v1")
 app.include_router(complaints.router, prefix="/api/v1")
 app.include_router(notifications.router, prefix="/api/v1")
+app.include_router(locations.router, prefix="/api")
 
 
 @app.get("/api/v1/health")

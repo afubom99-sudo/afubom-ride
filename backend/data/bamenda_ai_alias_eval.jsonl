@@ -1,0 +1,136 @@
+{"query": "Up Station", "expected_id": "qtr_001", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Up Station", "expected_id": "qtr_001", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Bamendankwe", "expected_id": "qtr_002", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Bamendankwe", "expected_id": "qtr_002", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Commercial Avenue", "expected_id": "qtr_003", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Commercial Avenue", "expected_id": "qtr_003", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Old Town", "expected_id": "qtr_004", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Old Town", "expected_id": "qtr_004", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Ntamulung", "expected_id": "qtr_005", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Ntamulung", "expected_id": "qtr_005", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Azire", "expected_id": "qtr_006", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Azire", "expected_id": "qtr_006", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Ntarinkon", "expected_id": "qtr_007", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Ntarinkon", "expected_id": "qtr_007", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Mankon", "expected_id": "qtr_008", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Mankon", "expected_id": "qtr_008", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Mile 90", "expected_id": "qtr_009", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Mile 90", "expected_id": "qtr_009", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Mulang", "expected_id": "qtr_010", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Mulang", "expected_id": "qtr_010", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Musang", "expected_id": "qtr_011", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Musang", "expected_id": "qtr_011", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Nitop", "expected_id": "qtr_012", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Nitop", "expected_id": "qtr_012", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Nkwen (Mile 2 - Mile 4)", "expected_id": "qtr_013", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Nkwen (Mile 2 - Mile 4)", "expected_id": "qtr_013", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Mile 4 Nkwen", "expected_id": "qtr_014", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Mile 4 Nkwen", "expected_id": "qtr_014", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Bayelle", "expected_id": "qtr_015", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Bayelle", "expected_id": "qtr_015", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Ndobo / Mile 7 Nkwen", "expected_id": "qtr_016", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Ndobo / Mile 7 Nkwen", "expected_id": "qtr_016", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Bambili", "expected_id": "qtr_017", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Bambili", "expected_id": "qtr_017", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Commercial Avenue", "expected_id": "str_001", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Commercial Avenue", "expected_id": "str_001", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Sonac Street", "expected_id": "str_002", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Sonac Street", "expected_id": "str_002", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Savana Street", "expected_id": "str_003", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Savana Street", "expected_id": "str_003", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Longla Street", "expected_id": "str_004", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Longla Street", "expected_id": "str_004", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Ndamukong Street", "expected_id": "str_005", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Ndamukong Street", "expected_id": "str_005", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Foncha Street", "expected_id": "str_006", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Foncha Street", "expected_id": "str_006", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "St. Paul's Road", "expected_id": "str_007", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "St. Paul's Road", "expected_id": "str_007", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Mafo Street", "expected_id": "str_008", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Mafo Street", "expected_id": "str_008", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Angwafo Street", "expected_id": "str_009", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Angwafo Street", "expected_id": "str_009", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Awanwu Street", "expected_id": "str_010", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Awanwu Street", "expected_id": "str_010", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Azire Street", "expected_id": "str_011", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Azire Street", "expected_id": "str_011", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "New Access Road", "expected_id": "str_012", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "New Access Road", "expected_id": "str_012", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Road to Bafut (Mankon-Bafut Axis)", "expected_id": "str_013", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Road to Bafut (Mankon-Bafut Axis)", "expected_id": "str_013", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Bamenda Regional Hospital", "expected_id": "hsp_001", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Bamenda Regional Hospital", "expected_id": "hsp_001", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Military Hospital Up Station", "expected_id": "hsp_002", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Military Hospital Up Station", "expected_id": "hsp_002", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Nkwen Baptist Health Centre", "expected_id": "hsp_003", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Nkwen Baptist Health Centre", "expected_id": "hsp_003", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Mbingo / St. Mary Soledad Hospital (Nkwen)", "expected_id": "hsp_004", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Mbingo / St. Mary Soledad Hospital (Nkwen)", "expected_id": "hsp_004", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "City Chemist Pharmacy", "expected_id": "hsp_005", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "City Chemist Pharmacy", "expected_id": "hsp_005", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "University of Bamenda (UBa)", "expected_id": "sch_001", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Uni of Bamenda (UBa)", "expected_id": "sch_001", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "National Polytechnic University Institute (NPUI)", "expected_id": "sch_002", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "National Polytechnic Uni Institute (NPUI)", "expected_id": "sch_002", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Bamenda University of Science and Technology (BUST)", "expected_id": "sch_003", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Bamenda Uni of Science and Technology (BUST)", "expected_id": "sch_003", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "GBHS Bamenda (Up Station)", "expected_id": "sch_004", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "GBHS Bamenda (Up Station)", "expected_id": "sch_004", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Sacred Heart College Mankon", "expected_id": "sch_005", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Sacred Heart College Mankon", "expected_id": "sch_005", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Our Lady of Lourdes College Mankon", "expected_id": "sch_006", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Our Lady of Lourdes College Mankon", "expected_id": "sch_006", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "PS Ntamulung (Presbyterian School)", "expected_id": "sch_007", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "PS Ntamulung (Presbyterian School)", "expected_id": "sch_007", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Government Primary School Old Town", "expected_id": "sch_008", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Government Primary School Old Town", "expected_id": "sch_008", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "St. Joseph's Metropolitan Cathedral", "expected_id": "chr_001", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "St. Joseph's Metropolitan Cathedral", "expected_id": "chr_001", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Bayelle Catholic Church", "expected_id": "chr_002", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Bayelle Catholic Church", "expected_id": "chr_002", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Presbyterian Church (PC) Ntamulung", "expected_id": "chr_003", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Presbyterian Church (PC) Ntamulung", "expected_id": "chr_003", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Cameroon Baptist Convention (CBC) Church Center Nkwen", "expected_id": "chr_004", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Cameroon Baptist Convention (CBC) Church Center Nkwen", "expected_id": "chr_004", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Full Gospel Mission Bamenda", "expected_id": "chr_005", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Full Gospel Mission Bamenda", "expected_id": "chr_005", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Bamenda Central Mosque (Old Town)", "expected_id": "chr_006", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Bamenda Central Mosque (Old Town)", "expected_id": "chr_006", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Commercial Avenue Roundabout", "expected_id": "pub_001", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Commercial Avenue Roundabout", "expected_id": "pub_001", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Hospital Roundabout", "expected_id": "pub_002", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Hospital Roundabout", "expected_id": "pub_002", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "City Chemist Roundabout", "expected_id": "pub_003", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "City Chemist Roundabout", "expected_id": "pub_003", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Finance Junction", "expected_id": "pub_004", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Finance Junction", "expected_id": "pub_004", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Mile 2 Junction (Nkwen Park)", "expected_id": "pub_005", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Mile 2 Junction (Nkwen Park)", "expected_id": "pub_005", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Mile 4 Nkwen Junction", "expected_id": "pub_006", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Mile 4 Nkwen Junction", "expected_id": "pub_006", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Veterinary Junction", "expected_id": "pub_007", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Veterinary Junction", "expected_id": "pub_007", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Nangah Junction", "expected_id": "pub_008", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Nangah Junction", "expected_id": "pub_008", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Ngeng Junction", "expected_id": "pub_009", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Ngeng Junction", "expected_id": "pub_009", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Mile 1 Junction Up Station", "expected_id": "pub_010", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Mile 1 Junction Up Station", "expected_id": "pub_010", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Governor's Junction Up Station", "expected_id": "pub_011", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Governor's Junction Up Station", "expected_id": "pub_011", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Bamenda Main Market / Food Market", "expected_id": "pub_012", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Bamenda Main Market / Food Market", "expected_id": "pub_012", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Ntarinkon Market", "expected_id": "pub_013", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Ntarinkon Market", "expected_id": "pub_013", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Ayaba Hotel", "expected_id": "pub_014", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Ayaba Hotel", "expected_id": "pub_014", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Mankon Fon's Palace", "expected_id": "pub_015", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Mankon Fon's Palace", "expected_id": "pub_015", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "Bafut / Mile 90 Motor Park", "expected_id": "pub_016", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "Bafut / Mile 90 Motor Park", "expected_id": "pub_016", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "NTACCUL (Up Station)", "expected_id": "pub_017", "split": "eval", "language": "english", "example_type": "exact"}
+{"query": "NTACCUL (Up Station)", "expected_id": "pub_017", "split": "train", "language": "english", "example_type": "short_name"}
+{"query": "mile 2 park", "expected_id": "pub_005", "split": "eval", "language": "pidgin", "example_type": "ambiguous"}
+{"query": "food market", "expected_id": "pub_012", "split": "eval", "language": "pidgin", "example_type": "ambiguous"}
+{"query": "gbhs up station", "expected_id": "sch_004", "split": "eval", "language": "pidgin", "example_type": "alias"}
+{"query": "near the hospital", "expected_id": null, "split": "eval", "language": "pidgin", "example_type": "abstain"}
