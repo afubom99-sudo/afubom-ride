@@ -322,6 +322,7 @@ img { max-width: 100%; }
 .field { display: grid; gap: 8px; margin-bottom: 16px; }
 .field label { font-size: 14px; line-height: 20px; font-weight: 600; }
 .location-field { position: relative; z-index: 4; }
+.location-field:focus-within { z-index: 20; }
 .location-input-wrap {
   display: grid;
   grid-template-columns: 32px minmax(0, 1fr) auto;
@@ -356,6 +357,13 @@ img { max-width: 100%; }
   box-shadow: 0 16px 32px rgba(18, 55, 42, 0.16);
 }
 .suggestion-heading { padding: 8px 12px 6px; color: var(--muted); font-size: 10px; line-height: 14px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+.suggestion-source { display: flex; align-items: center; gap: 8px; padding: 9px 12px; border-bottom: 1px solid #eef1ef; letter-spacing: 0; text-transform: none; }
+.suggestion-source > i { color: var(--green-700); font-size: 16px; }
+.suggestion-source strong { color: var(--ink); font-size: 11px; line-height: 16px; font-weight: 600; }
+.suggestion-source span { margin-left: auto; color: var(--muted); font-size: 10px; line-height: 14px; font-weight: 400; text-align: right; }
+@media (max-width: 480px) {
+  .suggestion-source span { flex: 1 0 100%; margin-left: 24px; text-align: left; }
+}
 .suggestion-item {
   display: flex;
   align-items: center;
@@ -370,10 +378,14 @@ img { max-width: 100%; }
   cursor: pointer;
 }
 .suggestion-item:hover, .suggestion-item:focus-visible { background: var(--green-100); outline: 0; }
+.suggestion-item > i { width: 30px; height: 30px; flex: 0 0 30px; display: grid; place-items: center; border-radius: 8px; background: var(--green-100); color: var(--green-700); font-size: 16px; }
 .recommendation-item > i { width: 34px; height: 34px; flex: 0 0 34px; display: grid; place-items: center; border-radius: 8px; background: var(--green-100); color: var(--green-700); font-size: 17px; }
 .suggestion-copy { display: grid; gap: 2px; }
 .suggestion-copy strong { color: var(--ink); font-size: 13px; line-height: 18px; font-weight: 600; }
 .suggestion-copy small { color: var(--muted); font-size: 11px; line-height: 15px; }
+.suggestion-loading { display: flex; align-items: center; gap: 9px; padding: 13px 12px; color: var(--muted); font-size: 12px; line-height: 18px; }
+.suggestion-spinner { width: 15px; height: 15px; flex: 0 0 15px; border: 2px solid #dce9df; border-top-color: var(--green-700); border-radius: 50%; animation: suggestion-spin 700ms linear infinite; }
+@keyframes suggestion-spin { to { transform: rotate(360deg); } }
 .suggestion-empty { padding: 12px; color: var(--muted); font-size: 14px; line-height: 20px; }
 .location-hint { margin: -4px 0 16px; color: var(--muted); font-size: 12px; line-height: 16px; }
 

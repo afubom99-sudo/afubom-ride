@@ -919,7 +919,11 @@ async function initializeLocationPicker() {
   let routeTimer;
 
   const setStatus = (message) => { status.textContent = message; };
-  const closeSuggestions = (type) => { suggestions[type].hidden = true; suggestions[type].replaceChildren(); };
+  const closeSuggestions = (type) => {
+    suggestions[type].hidden = true;
+    suggestions[type].setAttribute("aria-busy", "false");
+    suggestions[type].replaceChildren();
+  };
   const mapSource = (style) => style === "satellite" && state.provider !== "Google Maps" ? "Esri" : state.provider;
 
   function readLocation(type) {
@@ -1119,34 +1123,13 @@ async function initializeLocationPicker() {
     scheduleRouteTrace();
   }
 
-  function attachGoogleAutocomplete() {
-    for (const type of ["pickup", "destination"]) {
-      const autocomplete = new google.maps.places.Autocomplete(inputs[type], {
-        fields: ["formatted_address", "geometry", "name"],
-        componentRestrictions: { country: "cm" },
-        bounds: new google.maps.LatLngBounds(
-          { lat: 5.82, lng: 10.05 },
-          { lat: 6.08, lng: 10.27 },
-        ),
-      });
-      autocomplete.addListener("place_changed", () => {
-        const place = autocomplete.getPlace();
-        const location = place.geometry?.location;
-        if (!location) {
-          setStatus("Choose a suggested street or landmark to place it on the map.");
-          return;
-        }
-        selectLocation(type, { lat: location.lat(), lng: location.lng() }, place.formatted_address || place.name);
-      });
-    }
-  }
-
   function showRecommendedLocations(type, query = "") {
     const normalizedQuery = query.toLowerCase();
     const matches = BAMENDA_RECOMMENDATIONS.filter(({ name, detail }) =>
       `${name} ${detail}`.toLowerCase().includes(normalizedQuery));
     const list = suggestions[type];
     list.replaceChildren();
+    list.setAttribute("aria-busy", "false");
     if (!matches.length) {
       closeSuggestions(type);
       return;
@@ -1179,7 +1162,7 @@ async function initializeLocationPicker() {
         inputs[type].value = recommendation.name;
         setActiveLocation(type);
         setStatus(`Searching for ${recommendation.name}…`);
-        searchOpenStreetMap(type, recommendation.name)
+        searchLocations(type, recommendation.name)
           .then(() => setStatus("Choose a search result or tap the map."))
           .catch((error) => {
             if (error.name !== "AbortError") setStatus(error.message);
@@ -1190,9 +1173,113 @@ async function initializeLocationPicker() {
     list.hidden = false;
   }
 
-  async function searchOpenStreetMap(type, query) {
-    if (searchController) searchController.abort();
-    searchController = new AbortController();
+  function addSuggestionHeading(list, source, detail, iconName) {
+    const heading = document.createElement("div");
+    heading.className = "suggestion-heading suggestion-source";
+    const icon = document.createElement("i");
+    icon.className = `ph ${iconName}`;
+    icon.setAttribute("aria-hidden", "true");
+    const label = document.createElement("strong");
+    label.textContent = source;
+    const stateLabel = document.createElement("span");
+    stateLabel.textContent = detail;
+    heading.append(icon, label, stateLabel);
+    list.appendChild(heading);
+  }
+
+  async function searchLocations(type, query) {
+    searchController?.abort();
+    const controller = new AbortController();
+    searchController = controller;
+    const list = suggestions[type];
+    list.replaceChildren();
+    list.setAttribute("aria-busy", "true");
+    list.hidden = false;
+    addSuggestionHeading(list, "AfuRide local search", "Bamenda places", "ph-sparkle");
+    const loading = document.createElement("div");
+    loading.className = "suggestion-loading";
+    loading.setAttribute("role", "status");
+    const spinner = document.createElement("span");
+    spinner.className = "suggestion-spinner";
+    spinner.setAttribute("aria-hidden", "true");
+    loading.append(spinner, document.createTextNode("Matching local place names…"));
+    list.appendChild(loading);
+
+    try {
+      const resolverResponse = await fetch("/api/locations/resolve", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ query, limit: 5 }),
+        signal: controller.signal,
+      });
+      if (resolverResponse.ok) {
+        const resolved = await resolverResponse.json();
+        const resolverItems = resolved.canonical
+          ? [resolved.canonical, ...(resolved.alternatives || [])]
+          : (resolved.alternatives || []);
+        if (resolverItems.length) {
+          list.replaceChildren();
+          const resolvedConfidently = resolved.status === "resolved";
+          addSuggestionHeading(
+            list,
+            "AfuRide local search",
+            resolvedConfidently ? "Suggested match" : "Choose a possible match",
+            "ph-sparkle",
+          );
+          for (const item of resolverItems.slice(0, 5)) {
+            const hasCoordinates = item.latitude != null && item.longitude != null
+              && Number.isFinite(Number(item.latitude)) && Number.isFinite(Number(item.longitude));
+            const needsPin = !resolvedConfidently || resolved.needs_pin_confirmation || !hasCoordinates;
+            const button = document.createElement("button");
+            button.className = "suggestion-item";
+            button.type = "button";
+            button.setAttribute("role", "option");
+            const icon = document.createElement("i");
+            icon.className = `ph ${needsPin ? "ph-map-pin" : "ph-check-circle"}`;
+            icon.setAttribute("aria-hidden", "true");
+            const copy = document.createElement("span");
+            copy.className = "suggestion-copy";
+            const title = document.createElement("strong");
+            title.textContent = item.name;
+            const detail = document.createElement("small");
+            const area = item.quarter || item.subdivision || "Bamenda";
+            detail.textContent = `${area} · ${needsPin ? "Confirm point on map" : "Suggested location"}`;
+            copy.append(title, detail);
+            button.append(icon, copy);
+            button.addEventListener("click", () => {
+              inputs[type].value = item.name;
+              if (needsPin) {
+                state.locationSelected[type] = false;
+                cancelRouteTrace();
+                removeMarker(type);
+                setActiveLocation(type);
+                closeSuggestions(type);
+                if (hasCoordinates && state.map) {
+                  const point = { lat: Number(item.latitude), lng: Number(item.longitude) };
+                  if (state.provider === "Google Maps") {
+                    state.map.panTo(point);
+                    state.map.setZoom(16);
+                  } else {
+                    state.map.setView([point.lat, point.lng], 16);
+                  }
+                }
+                setStatus("Possible local match shown. Set the exact pickup point on the map to continue.");
+                return;
+              }
+              selectLocation(type, { lat: Number(item.latitude), lng: Number(item.longitude) }, item.name);
+            });
+            list.appendChild(button);
+          }
+          list.setAttribute("aria-busy", "false");
+          list.hidden = false;
+          return;
+        }
+      }
+    } catch (error) {
+      if (error.name === "AbortError") throw error;
+      console.warn("Bamenda resolver unavailable; using map search.", error);
+    }
+
     const params = new URLSearchParams({
       q: `${query}, Bamenda, Cameroon`,
       lat: String(BAMENDA_CENTER.lat),
@@ -1200,77 +1287,46 @@ async function initializeLocationPicker() {
       limit: "6",
       lang: "en",
     });
-    const response = await fetch(`https://photon.komoot.io/api/?${params}`, {
-      signal: searchController.signal,
-      headers: { Accept: "application/json" },
-    });
-    if (!response.ok) throw new Error("Street search is temporarily unavailable.");
+    let response;
+    try {
+      response = await fetch(`https://photon.komoot.io/api/?${params}`, {
+        signal: controller.signal,
+        headers: { Accept: "application/json" },
+      });
+      if (!response.ok) throw new Error("Street search is temporarily unavailable.");
+    } catch (error) {
+      if (error.name === "AbortError") throw error;
+      list.replaceChildren();
+      list.setAttribute("aria-busy", "false");
+      const unavailable = document.createElement("div");
+      unavailable.className = "suggestion-empty";
+      unavailable.textContent = "Search is unavailable. Try again or choose the point on the map.";
+      list.appendChild(unavailable);
+      list.hidden = false;
+      return;
+    }
     const data = await response.json();
     const features = (data.features || []).filter((feature) => {
       const countryCode = String(feature.properties?.countrycode || "").toLowerCase();
       const country = String(feature.properties?.country || "").toLowerCase();
       return countryCode === "cm" || country === "cameroon";
     });
-    suggestions[type].replaceChildren();
-
-    try {
-      const resolverResponse = await fetch("/api/locations/resolve", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ query, limit: 5 }),
-      });
-      if (resolverResponse.ok) {
-        const resolved = await resolverResponse.json();
-        const resolverItems = resolved.canonical ? [resolved.canonical, ...(resolved.alternatives || [])] : (resolved.alternatives || []);
-        for (const item of resolverItems.slice(0, 5)) {
-          const button = document.createElement("button");
-          button.className = "suggestion-item";
-          button.type = "button";
-          button.setAttribute("role", "option");
-          const copy = document.createElement("span");
-          copy.className = "suggestion-copy";
-          const title = document.createElement("strong");
-          title.textContent = item.name;
-          const detail = document.createElement("small");
-          const confidence = Math.round(Number(item.confidence || 0) * 100);
-          detail.textContent = `${item.quarter || "Bamenda"} · ${confidence}% · ${resolved.status}`;
-          copy.append(title, detail);
-          button.append(copy);
-          button.addEventListener("click", () => {
-            if (resolved.status !== "resolved" || resolved.needs_pin_confirmation) {
-              setStatus("Choose the exact pickup point on the map. This result is a landmark reference, not a confirmed pin.");
-              setActiveLocation(type);
-              inputs[type].value = item.name;
-              if (item.latitude != null && item.longitude != null) {
-                updateMarker(type, { lat: Number(item.latitude), lng: Number(item.longitude) });
-              }
-              return;
-            }
-            selectLocation(type, { lat: Number(item.latitude), lng: Number(item.longitude) }, item.name);
-          });
-          suggestions[type].appendChild(button);
-        }
-        if (resolverItems.length) {
-          suggestions[type].hidden = false;
-          return;
-        }
-      }
-    } catch (error) {
-      console.warn("Bamenda resolver unavailable; using external map search.", error);
-    }
-
+    list.replaceChildren();
+    list.setAttribute("aria-busy", "false");
     if (!features.length) {
       const empty = document.createElement("div");
       empty.className = "suggestion-empty";
-      empty.textContent = "No Bamenda matches. Try a nearby landmark or pick the point on the map.";
-      suggestions[type].appendChild(empty);
-      suggestions[type].hidden = false;
+      empty.textContent = "No match found. Try another local name or choose the point on the map.";
+      list.appendChild(empty);
+      list.hidden = false;
       return;
     }
+
+    addSuggestionHeading(list, "Map search", "OpenStreetMap results", "ph-map-pin");
     for (const feature of features) {
       const props = feature.properties;
       const title = [props.name, props.street, props.district, props.city, props.state]
-        .filter((part, index, list) => part && list.indexOf(part) === index)
+        .filter((part, index, values) => part && values.indexOf(part) === index)
         .join(", ");
       const button = document.createElement("button");
       button.className = "suggestion-item";
@@ -1283,9 +1339,9 @@ async function initializeLocationPicker() {
           lng: feature.geometry.coordinates[0],
         }, title || "Selected Bamenda location");
       });
-      suggestions[type].appendChild(button);
+      list.appendChild(button);
     }
-    suggestions[type].hidden = false;
+    list.hidden = false;
   }
 
   async function reverseLookup(lat, lng) {
@@ -1312,10 +1368,9 @@ async function initializeLocationPicker() {
     }
     if (config.google_maps_browser_key) {
       await loadScript(
-        `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(config.google_maps_browser_key)}&libraries=places&loading=async`,
+        `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(config.google_maps_browser_key)}&loading=async`,
         "google-maps-script",
       );
-      if (!window.google?.maps?.places) throw new Error("Google Maps Places is unavailable.");
       state.provider = "Google Maps";
       state.map = new google.maps.Map(mapElement, {
         center: BAMENDA_CENTER,
@@ -1332,7 +1387,6 @@ async function initializeLocationPicker() {
         const label = await reverseLookup(event.latLng.lat(), event.latLng.lng());
         selectLocation(type, { lat: event.latLng.lat(), lng: event.latLng.lng() }, label);
       });
-      attachGoogleAutocomplete();
       setStatus("Google Maps · select both locations to trace a road route.");
     } else {
       await Promise.all([
@@ -1381,19 +1435,16 @@ async function initializeLocationPicker() {
       removeMarker(type);
       setStatus("Select both pickup and destination to trace a road route.");
       setActiveLocation(type);
+      searchController?.abort();
       const query = inputs[type].value.trim();
       clearTimeout(searchTimer);
       if (query.length < 3) {
         showRecommendedLocations(type, query);
         return;
       }
-      if (state.provider === "Google Maps") {
-        closeSuggestions(type);
-        return;
-      }
-      setStatus("Searching Bamenda streets and landmarks…");
+      setStatus("Searching AfuRide local places…");
       searchTimer = setTimeout(() => {
-        searchOpenStreetMap(type, query)
+        searchLocations(type, query)
           .then(() => setStatus("Choose a search result or tap the map."))
           .catch((error) => {
             if (error.name !== "AbortError") setStatus(error.message);
