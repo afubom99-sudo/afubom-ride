@@ -426,6 +426,7 @@ img { max-width: 100%; }
 .map-toggle.active { border-color: #b6d6c3; background: var(--green-100); color: var(--green-900); }
 .map-location-button { width: 36px; padding: 0; font-size: 18px; color: var(--green-700); }
 .booking-map { height: 315px; width: 100%; background: #edf3ee; }
+.booking-map:focus-visible { outline: 3px solid var(--green-700); outline-offset: 2px; }
 .map-status { min-height: 32px; padding: 8px 12px; background: #fff; color: var(--muted); font-size: 12px; line-height: 16px; }
 .leaflet-container { z-index: 1; font: inherit; }
 .leaflet-control-attribution { font-size: 10px !important; }
@@ -566,6 +567,10 @@ td { font-size: 14px; line-height: 20px; }
 .fare strong { font-size: 30px; line-height: 36px; color: var(--green-900); }
 
 .toast-region { position: fixed; right: 16px; bottom: 16px; z-index: 100; }
+.floating-whatsapp { position: fixed; right: 18px; bottom: calc(18px + env(safe-area-inset-bottom)); z-index: 120; min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 0 16px; border: 1px solid #087f5b; border-radius: 8px; background: #087f5b; color: #fff; box-shadow: 0 6px 18px rgba(8, 67, 48, .24); font-size: 14px; line-height: 20px; font-weight: 600; text-decoration: none; visibility: visible; opacity: 1; pointer-events: auto; }
+.floating-whatsapp i { font-size: 21px; }
+.floating-whatsapp:hover { background: #066b4d; }
+.floating-whatsapp:focus-visible { outline: 3px solid #f4b544; outline-offset: 3px; }
 .toast {
   min-width: 260px;
   max-width: 380px;
@@ -1981,7 +1986,10 @@ td { font-size: 14px; line-height: 20px; }
   .map-toggle { flex: 1; }
   .map-layer-toggle { width: 100%; }
   .map-layer-button { flex: 1; }
-  .booking-map { height: 205px; }
+  .booking-map { height: 260px; }
+  .map-toggle, .map-location-button { min-height: 44px; }
+  .map-location-button { width: 44px; }
+  .floating-whatsapp { right: 12px; bottom: calc(132px + env(safe-area-inset-bottom)); min-height: 46px; padding: 0 13px; }
   .coordinate-grid { grid-template-columns: 1fr 1fr; gap: 9px; }
   .coordinate-grid input { min-height: 39px; font-size: 11px; }
   .booking-actions { bottom: calc(61px + env(safe-area-inset-bottom)); gap: 8px; padding: 8px 11px; }

@@ -679,12 +679,12 @@ async function customerBook() {
               <div class="booking-section-title"><span class="booking-section-number">02</span><div><h2>Set your locations</h2><p>Choose pickup and destination to trace a road route on the map.</p></div></div>
               <div class="field location-field">
                 <label for="pickup">Pickup</label>
-                <div class="location-input-wrap"><span class="location-marker pickup-marker" aria-hidden="true">A</span><input id="pickup" placeholder="Search a street, quarter, or landmark" autocomplete="off" required /><button class="button secondary pin-button" type="button" data-select-location="pickup"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Set on map</span></button></div>
+                <div class="location-input-wrap"><span class="location-marker pickup-marker" aria-hidden="true">A</span><input id="pickup" placeholder="Search a Bamenda place" autocomplete="off" required /><button class="button secondary pin-button" type="button" data-select-location="pickup" aria-label="Choose pickup on map" title="Choose pickup on map"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Set on map</span></button></div>
                 <div class="location-suggestions" id="pickup-suggestions" role="listbox" hidden></div>
               </div>
               <div class="field location-field">
                 <label for="destination">Destination</label>
-                <div class="location-input-wrap"><span class="location-marker destination-marker" aria-hidden="true">B</span><input id="destination" placeholder="Where should you go?" autocomplete="off" required /><button class="button secondary pin-button" type="button" data-select-location="destination"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Set on map</span></button></div>
+                <div class="location-input-wrap"><span class="location-marker destination-marker" aria-hidden="true">B</span><input id="destination" placeholder="Search a destination" autocomplete="off" required /><button class="button secondary pin-button" type="button" data-select-location="destination" aria-label="Choose destination on map" title="Choose destination on map"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Set on map</span></button></div>
                 <div class="location-suggestions" id="destination-suggestions" role="listbox" hidden></div>
               </div>
               <div class="map-picker">
@@ -694,13 +694,14 @@ async function customerBook() {
                     <button class="map-toggle active" type="button" data-select-location="pickup"><span class="map-toggle-letter">A</span><span>Pickup</span></button>
                     <button class="map-toggle" type="button" data-select-location="destination"><span class="map-toggle-letter">B</span><span>Destination</span></button>
                     <button class="map-location-button" type="button" id="use-my-location" aria-label="Use my current location" title="Use my current location"><i class="ph ph-crosshair" aria-hidden="true"></i></button>
+                      <button class="map-location-button" type="button" id="center-bamenda" aria-label="Center map on Bamenda" title="Center map on Bamenda"><i class="ph ph-map-trifold" aria-hidden="true"></i></button>
                   </div>
                   <div class="map-layer-toggle" role="group" aria-label="Map view">
                     <button class="map-layer-button active" type="button" data-map-style="street" aria-pressed="true" disabled>Street</button>
                     <button class="map-layer-button" type="button" data-map-style="satellite" aria-pressed="false" disabled>Satellite</button>
                   </div>
                 </div>
-                <div id="booking-map" class="booking-map" role="application" aria-label="Map for choosing pickup and destination"></div>
+                <div id="booking-map" class="booking-map" role="application" aria-label="Map for choosing pickup and destination" tabindex="0"></div>
                 <div id="map-status" class="map-status" aria-live="polite">Loading map…</div>
               </div>
               <details class="manual-coordinates">
@@ -1091,6 +1092,20 @@ async function initializeLocationPicker() {
     button.addEventListener("click", () => setMapStyle(button.dataset.mapStyle));
   });
 
+  document.querySelector("#center-bamenda").addEventListener("click", () => {
+    if (!state.map) {
+      setStatus("The map is still loading.");
+      return;
+    }
+    if (state.provider === "Google Maps") {
+      state.map.panTo(BAMENDA_CENTER);
+      state.map.setZoom(14);
+    } else {
+      state.map.setView([BAMENDA_CENTER.lat, BAMENDA_CENTER.lng], 14);
+    }
+    setStatus("Map centered on Bamenda. Choose pickup or destination, then tap the map.");
+  });
+
   function setActiveLocation(type) {
     state.active = type;
     document.querySelectorAll("[data-select-location]").forEach((button) => {
@@ -1123,21 +1138,18 @@ async function initializeLocationPicker() {
     scheduleRouteTrace();
   }
 
-  function showRecommendedLocations(type, query = "") {
+  function showRecommendedLocations(type, query = "", headingLabel = "Popular around Bamenda", append = false) {
     const normalizedQuery = query.toLowerCase();
-    const matches = BAMENDA_RECOMMENDATIONS.filter(({ name, detail }) =>
+    const matchingRecommendations = BAMENDA_RECOMMENDATIONS.filter(({ name, detail }) =>
       `${name} ${detail}`.toLowerCase().includes(normalizedQuery));
+    const matches = matchingRecommendations.length ? matchingRecommendations : BAMENDA_RECOMMENDATIONS;
     const list = suggestions[type];
-    list.replaceChildren();
-    list.setAttribute("aria-busy", "false");
-    if (!matches.length) {
-      closeSuggestions(type);
-      return;
-    }
+    if (!append) list.replaceChildren();
+    if (!append) list.setAttribute("aria-busy", "false");
 
     const heading = document.createElement("div");
     heading.className = "suggestion-heading";
-    heading.textContent = "Popular around Bamenda";
+    heading.textContent = headingLabel;
     list.appendChild(heading);
     for (const recommendation of matches) {
       const button = document.createElement("button");
@@ -1204,6 +1216,7 @@ async function initializeLocationPicker() {
     spinner.setAttribute("aria-hidden", "true");
     loading.append(spinner, document.createTextNode("Matching local place names…"));
     list.appendChild(loading);
+    showRecommendedLocations(type, query, "Bamenda recommendations", true);
 
     try {
       const resolverResponse = await fetch("/api/locations/resolve", {
@@ -1218,7 +1231,7 @@ async function initializeLocationPicker() {
           ? [resolved.canonical, ...(resolved.alternatives || [])]
           : (resolved.alternatives || []);
         if (resolverItems.length) {
-          list.replaceChildren();
+          list.querySelector(".suggestion-loading")?.remove();
           const resolvedConfidently = resolved.status === "resolved";
           addSuggestionHeading(
             list,
@@ -1296,7 +1309,7 @@ async function initializeLocationPicker() {
       if (!response.ok) throw new Error("Street search is temporarily unavailable.");
     } catch (error) {
       if (error.name === "AbortError") throw error;
-      list.replaceChildren();
+      list.querySelector(".suggestion-loading")?.remove();
       list.setAttribute("aria-busy", "false");
       const unavailable = document.createElement("div");
       unavailable.className = "suggestion-empty";
@@ -1311,14 +1324,13 @@ async function initializeLocationPicker() {
       const country = String(feature.properties?.country || "").toLowerCase();
       return countryCode === "cm" || country === "cameroon";
     });
-    list.replaceChildren();
+    list.querySelector(".suggestion-loading")?.remove();
     list.setAttribute("aria-busy", "false");
     if (!features.length) {
       const empty = document.createElement("div");
       empty.className = "suggestion-empty";
-      empty.textContent = "No match found. Try another local name or choose the point on the map.";
+      empty.textContent = "No map matches yet. Try a Bamenda recommendation or choose a point on the map.";
       list.appendChild(empty);
-      list.hidden = false;
       return;
     }
 
@@ -1442,6 +1454,7 @@ async function initializeLocationPicker() {
         showRecommendedLocations(type, query);
         return;
       }
+      showRecommendedLocations(type, query, "Bamenda recommendations");
       setStatus("Searching AfuRide local places…");
       searchTimer = setTimeout(() => {
         searchLocations(type, query)
@@ -1466,6 +1479,10 @@ async function initializeLocationPicker() {
       closeSuggestions("pickup");
       closeSuggestions("destination");
       setActiveLocation(button.dataset.selectLocation);
+      if (button.classList.contains("pin-button")) {
+        mapElement.scrollIntoView({ behavior: "smooth", block: "center" });
+        mapElement.focus({ preventScroll: true });
+      }
     });
   });
 
