@@ -565,6 +565,7 @@ td { font-size: 14px; line-height: 20px; }
 }
 .fare { display: flex; justify-content: space-between; align-items: end; gap: 16px; }
 .fare strong { font-size: 30px; line-height: 36px; color: var(--green-900); }
+.fare-distance-source { color: var(--muted); font-size: 11px; line-height: 16px; }
 
 .toast-region { position: fixed; right: 16px; bottom: 16px; z-index: 100; }
 .floating-whatsapp { position: fixed; right: 18px; bottom: calc(18px + env(safe-area-inset-bottom)); z-index: 120; min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 0 16px; border: 1px solid #087f5b; border-radius: 8px; background: #087f5b; color: #fff; box-shadow: 0 6px 18px rgba(8, 67, 48, .24); font-size: 14px; line-height: 20px; font-weight: 600; text-decoration: none; visibility: visible; opacity: 1; pointer-events: auto; }

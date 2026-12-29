@@ -773,11 +773,13 @@ async function customerBook() {
       if (requestRevision !== estimateRevision) return;
       estimate = result;
       fareResult.className = "fare-result fare-ready";
+      const distanceSource = estimate.distance_source === "road" ? "Road route" : "Direct-distance fallback";
       fareResult.innerHTML = `
         <span class="fare-total-label">Estimated total</span>
         <strong class="fare-total">${Number(estimate.total).toLocaleString()} <small>XAF</small></strong>
         <div class="fare-meta"><span><i class="ph ph-path" aria-hidden="true"></i>${escapeHtml(estimate.distance_km)} km</span><span><i class="ph ph-clock" aria-hidden="true"></i>${escapeHtml(estimate.duration_minutes)} min</span></div>
-        <details class="fare-breakdown"><summary>Fare breakdown</summary><div><span>Base fare</span><strong>${Number(estimate.base_fare).toLocaleString()} XAF</strong><span>Distance</span><strong>${Number(estimate.distance_charge).toLocaleString()} XAF</strong></div></details>`;
+        <small class="fare-distance-source">${distanceSource} · ${estimate.distance_source === "road" ? "route-based fare" : "approximate fare"}</small>
+        <details class="fare-breakdown"><summary>Fare breakdown</summary><div><span>Base fare</span><strong>${Number(estimate.base_fare).toLocaleString()} XAF</strong><span>Distance</span><strong>${Number(estimate.distance_charge).toLocaleString()} XAF</strong><span>Minimum fare</span><strong>${Number(estimate.minimum_fare).toLocaleString()} XAF</strong></div></details>`;
       confirmButton.disabled = false;
       estimateButton.querySelector("span").textContent = "Update estimate";
     } catch (error) {
@@ -935,6 +937,10 @@ async function initializeLocationPicker() {
     const lng = Number(longitude);
     if (!Number.isFinite(lat) || lat < -90 || lat > 90 || !Number.isFinite(lng) || lng < -180 || lng > 180) return null;
     return { lat, lng };
+  }
+
+  function clearLocationCoordinates(type) {
+    coordinates[type].forEach((input) => { input.value = ""; });
   }
 
   function removeRouteLine() {
@@ -1171,7 +1177,9 @@ async function initializeLocationPicker() {
         state.locationSelected[type] = false;
         cancelRouteTrace();
         removeMarker(type);
+        clearLocationCoordinates(type);
         inputs[type].value = recommendation.name;
+        document.querySelector("#booking-form").dispatchEvent(new Event("bookinglocationchange"));
         setActiveLocation(type);
         setStatus(`Searching for ${recommendation.name}…`);
         searchLocations(type, recommendation.name)
@@ -1260,26 +1268,20 @@ async function initializeLocationPicker() {
             copy.append(title, detail);
             button.append(icon, copy);
             button.addEventListener("click", () => {
-              inputs[type].value = item.name;
-              if (needsPin) {
-                state.locationSelected[type] = false;
-                cancelRouteTrace();
-                removeMarker(type);
-                setActiveLocation(type);
-                closeSuggestions(type);
-                if (hasCoordinates && state.map) {
-                  const point = { lat: Number(item.latitude), lng: Number(item.longitude) };
-                  if (state.provider === "Google Maps") {
-                    state.map.panTo(point);
-                    state.map.setZoom(16);
-                  } else {
-                    state.map.setView([point.lat, point.lng], 16);
-                  }
-                }
-                setStatus("Possible local match shown. Set the exact pickup point on the map to continue.");
+              if (hasCoordinates) {
+                selectLocation(type, { lat: Number(item.latitude), lng: Number(item.longitude) }, item.name);
+                if (needsPin) setStatus("Possible match selected on the map. Check or adjust the pin before estimating.");
                 return;
               }
-              selectLocation(type, { lat: Number(item.latitude), lng: Number(item.longitude) }, item.name);
+              state.locationSelected[type] = false;
+              cancelRouteTrace();
+              removeMarker(type);
+              clearLocationCoordinates(type);
+              inputs[type].value = item.name;
+              document.querySelector("#booking-form").dispatchEvent(new Event("bookinglocationchange"));
+              setActiveLocation(type);
+              closeSuggestions(type);
+              setStatus("This match has no map coordinates yet. Tap the map to set the exact point.");
             });
             list.appendChild(button);
           }
@@ -1436,6 +1438,13 @@ async function initializeLocationPicker() {
     setStatus("The interactive map is unavailable. You can still search Bamenda locations or enter coordinates.");
   }
 
+  if (state.map) {
+    for (const type of ["pickup", "destination"]) {
+      if (state.locationSelected[type]) updateMarker(type, readLocation(type));
+    }
+    if (state.locationSelected.pickup && state.locationSelected.destination) scheduleRouteTrace();
+  }
+
   for (const type of ["pickup", "destination"]) {
     inputs[type].addEventListener("focus", () => {
       setActiveLocation(type);
@@ -1445,6 +1454,7 @@ async function initializeLocationPicker() {
       state.locationSelected[type] = false;
       cancelRouteTrace();
       removeMarker(type);
+      clearLocationCoordinates(type);
       setStatus("Select both pickup and destination to trace a road route.");
       setActiveLocation(type);
       searchController?.abort();

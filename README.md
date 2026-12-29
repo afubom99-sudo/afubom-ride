@@ -98,7 +98,7 @@ Open `http://127.0.0.1:8000/docs` for interactive OpenAPI documentation.
 The booking form searches AfuRide's Bamenda location resolver first, then falls back to map-provider data for streets and landmarks it does not recognize. Users may also choose points on the map, use their current location after granting browser permission, or enter coordinates manually.
 
 - By default, the map uses Leaflet with OpenStreetMap street tiles and Esri World Imagery for satellite view; required map attribution is displayed. Search terms are sent to the public Photon service. These external map and geocoding endpoints are best-effort, not an SLA-backed production service. Review provider terms for production traffic and configure commercial or hosted providers as needed.
-- After pickup and destination are selected, the map traces a driving route with the public OSRM demo service using OpenStreetMap road data. Route geometry and travel time are estimates; the demo service is best-effort and should be replaced with a dedicated routing provider for production traffic.
+- Fare estimates and booking totals use the server-side OSRM road distance and duration when available. If routing is unavailable, the estimate falls back to straight-line distance and is labeled approximate. The public OSRM demo service is best-effort and should be replaced with a dedicated routing provider for production traffic.
 - To use Google Maps, set `GOOGLE_MAPS_BROWSER_KEY` in `backend/.env`. Enable the Maps JavaScript API and configure billing in Google Cloud. Location suggestions continue to use AfuRide's Bamenda resolver, with Photon as a fallback. The browser key is necessarily visible to users; restrict it by website referrer and API allowlist. Do not use a server API key here.
 - No provider can guarantee a complete list of every street or informal local landmark. Place coverage and spelling may vary. Users can select a point directly or enter coordinates when a match is missing.
 - Browser geolocation requires the user’s permission and a secure context (HTTPS in production; localhost is allowed for development).
@@ -109,4 +109,4 @@ The booking form searches AfuRide's Bamenda location resolver first, then falls 
 - Use HTTPS and a restricted CORS origin list.
 - Do not commit `.env` files or payment credentials.
 - Use managed PostgreSQL and private object storage for rider documents.
-- The test fare values are development prices and must be replaced after business approval.
+- The configured XAF base, per-kilometre, and minimum fares are development prices, not approved market rates. Replace them with the business-approved fare schedule before production.

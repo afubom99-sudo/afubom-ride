@@ -89,6 +89,7 @@ class FareResponse(BaseModel):
     currency: str = "XAF"
     distance_km: float
     duration_minutes: int
+    distance_source: str
     base_fare: int
     distance_charge: int
     minimum_fare: int
